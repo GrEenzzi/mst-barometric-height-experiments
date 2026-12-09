@@ -1,0 +1,15 @@
+{
+  "processing_code_commit": "201ec890e5959bb72b8a0acae5905b15352a4ccd",
+  "paths_config_sha256": "9ee7194746841325f9f12575270184190368488d6ecd7b94b0f09a120878a083",
+  "sampler_audit_seed": 20260728,
+  "advio_protocol": "deterministic_manual_balanced_5fold",
+  "advio_fold_count": 5,
+  "perfloc_protocol": "leave_one_collection_run_out_4fold",
+  "perfloc_fold_count": 4,
+  "paired_device_fold_count": 8,
+  "joint_mapping_fold_count": 20,
+  "normalizer_count": 13,
+  "candidate_annotations_ground_truth": false,
+  "all_pairs_independent": false,
+  "phase6_started": false
+}

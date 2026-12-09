@@ -1,0 +1,14 @@
+{
+  "stage": "screening",
+  "fold_id": "advio_outer_2",
+  "variant": "full_no_multihorizon",
+  "seed": 260730,
+  "epochs_completed": 33,
+  "best_epoch": 20,
+  "best_validation_composite": 0.0032633497224499783,
+  "parameter_count": 50833,
+  "checkpoint_resume_load_verified": false,
+  "prediction_rows": 772,
+  "prediction_path": "/root/autodl-tmp/baro_height_fusion/outputs/predictions/phase6/screening__full_no_multihorizon__advio_outer_2__seed_260730.csv",
+  "test_labels_used_after_selection_only": true
+}

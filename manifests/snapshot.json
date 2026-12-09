@@ -1,0 +1,34 @@
+{
+  "snapshot": "2026-12-09",
+  "paper_revision": "2026-12-08",
+  "server_project_git_head": "f47947d07b8c3689d68c5b2c5b4b65058d69b642",
+  "logical_file_count": 12295,
+  "logical_bytes": 2291034364,
+  "contents": {
+    "server_project": {
+      "files": 12195,
+      "bytes": 2279553289,
+      "pt_files": 1010
+    },
+    "local_extras": {
+      "files": 99,
+      "bytes": 11433871,
+      "pt_files": 0
+    },
+    "upstream": {
+      "files": 1,
+      "bytes": 47204,
+      "pt_files": 0
+    }
+  },
+  "direct_files": 1806,
+  "archive_part_count": 57,
+  "archive_part_bytes": 1121627357,
+  "source_project_regular_files_inventory": 12407,
+  "project_selected_files": 12195,
+  "scanner_omissions": {},
+  "outside_inventory": "raw dataset roots, environments, Git history, interpreter caches, symlink targets and external services were not inventoried as experiment files",
+  "third_party_data": "raw datasets and sequence-level sensor/reference streams are not uploaded; retained outputs may include derived model inputs and reference values for scoring",
+  "accuracy_check": "Saved CSV result replay, not a training or sensor-level reproduction",
+  "optional_local_GUM_cache": "23 ADVIO inputs, tar.gz SHA-256 1eb6ce4c51f793818be672a3dd92d1f81e06e0e9ea8ef592552a3fe4e2b7dacd"
+}

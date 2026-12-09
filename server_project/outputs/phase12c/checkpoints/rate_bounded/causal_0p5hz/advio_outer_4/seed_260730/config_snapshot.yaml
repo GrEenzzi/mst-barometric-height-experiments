@@ -1,0 +1,150 @@
+phase12c:
+  schema_version: 1
+  phase: 12C
+  protocol: residual_rate_confound_removal_and_fusion_completion
+  frozen_base_commit: a5c584f3eeb825d629d193a1bac16e97427ede20
+  frozen_split: splits/advio_grouped_cv.yaml
+  frozen_split_sha256: 2f4413579815f4a5ed3769a98ff0df63d561246c38cb430b5ba8d343fb466012
+  seeds:
+  - 260730
+  - 20260731
+  - 314159
+  folds:
+  - advio_outer_0
+  - advio_outer_1
+  - advio_outer_2
+  - advio_outer_3
+  - advio_outer_4
+  conditions:
+  - direct_unbounded
+  - direct_bounded
+  - rate_unbounded
+  - rate_bounded
+  train_rates:
+  - native
+  - causal_0p5hz
+  test_rates:
+  - native
+  - causal_0p5hz
+  - causal_0p25hz
+  rate_views:
+    native:
+      strategy: native
+    causal_0p5hz:
+      strategy: causal_last_observation
+    causal_0p25hz:
+      strategy: causal_last_observation
+  model_config: configs/models/residual_mean.yaml
+  training: &id001
+    batch_unit: complete_sequence
+    batch_size_sequences: 2
+    shuffle: false
+    maximum_epochs: 80
+    patience: 12
+    early_stopping_metric: validation_total_multihorizon_huber
+    optimizer: AdamW
+    learning_rate: 0.001
+    weight_decay: 0.0001
+    gradient_clip_norm: 5.0
+    loss:
+      event: 1.0
+      event_horizon: 0.5
+      time_horizon: 0.5
+      huber_delta_m: 0.1
+  bound_rules:
+    direct_bounded:
+      source: source_training_sequences_only
+      target: absolute_event_residual_m
+      quantile: 0.95
+      quantile_method: linear
+      clipping: none
+    rate_bounded:
+      source: matching_native_source_training_fold
+      target: absolute_event_residual_over_max_delta_t_mps
+      denominator_floor_s: 0.001
+      quantile: 0.95
+      quantile_method: linear
+      clip_min_mps: 0.01
+      clip_max_mps: 0.5
+      causal_0p5hz_policy: reuse_matching_native_fold_bound
+  legacy_direct_reuse:
+    enabled: true
+    native_template: outputs/checkpoints/phase6/screening/barometer_mlp/{fold}/seed_{seed}/best_checkpoint.pt
+    causal_0p5hz_template: outputs/checkpoints/phase11_7/causal_0p5hz/barometer_mlp_direct/{fold}/seed_{seed}/best_checkpoint.pt
+    required_training_match: true
+  evaluation:
+    primary_tau_s: 16.0
+    auxiliary_tau_s:
+    - 2.0
+    - 4.0
+    - 8.0
+    catastrophic_error_threshold_m: 2.0
+    negative_transfer_relative_threshold: 0.1
+  statistics:
+    bootstrap_repetitions: 20000
+    bootstrap_seed: 12012026
+  fusion:
+    source_config: configs/experiments/phase10a_advio_fusion.yaml
+    valid_sequence_count: 22
+    stress_sequences:
+    - advio-23
+    confirmatory_methods:
+    - physics_static
+    - rate_bounded_static
+provenance:
+  phase: 12C
+  condition: rate_bounded
+  time_scaled: true
+  bounded: true
+  fold_id: advio_outer_4
+  seed: 260730
+  train_rate: causal_0p5hz
+  train_groups:
+  - advio-02
+  - advio-03
+  - advio-04
+  - advio-06
+  - advio-07
+  - advio-08
+  - advio-11
+  - advio-12
+  - advio-13
+  - advio-14
+  - advio-16
+  - advio-18
+  - advio-20
+  - advio-21
+  validation_groups:
+  - advio-01
+  - advio-05
+  - advio-15
+  - advio-22
+  test_groups_not_loaded: true
+  test_labels_used_for_selection: false
+  output_bound: 0.1986163011063435
+  output_bound_unit: m/s
+  bound_rule:
+    source: matching_native_source_training_fold
+    target: absolute_event_residual_over_max_delta_t_mps
+    denominator_floor_s: 0.001
+    quantile: 0.95
+    quantile_method: linear
+    clip_min_mps: 0.01
+    clip_max_mps: 0.5
+    causal_0p5hz_policy: reuse_matching_native_fold_bound
+  bound_source_hash: 15d6460e4dde5375bc199474605063f712c3472e627cab494fca5b236d8a71a9
+  normalizer_path: /root/autodl-tmp/baro_height_fusion/outputs/audits/normalizers_phase11_7/causal_0p5hz/advio_outer_4.json
+  normalizer_state_hash: bbeeb51876761c36db3d0d024f8b3b6d999ba9b411a5075a3857f9d50eb6bfd6
+  architecture_sha256: f3279b675d57a2075f445aaac8cbf636a82e746dfe4a960b7a31da917f058767
+  parameter_count: 3625
+  training_settings: *id001
+  training_signature_sha256: cfeeba57cc775b6b6cb23d33e668b1d407e4f020f78eaeeefdae036dbd8cdfcb
+  seed_metadata:
+    seed: 260730
+    deterministic_requested: true
+    torch_available: true
+    cuda_available: true
+    torch_version: 2.5.1+cu124
+  frozen_base_commit: a5c584f3eeb825d629d193a1bac16e97427ede20
+  code_commit: ed7188fe868d58e4268f7d59c71f420097b15084
+  reused_legacy_checkpoint: false

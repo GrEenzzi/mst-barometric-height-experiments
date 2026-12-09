@@ -1,0 +1,20 @@
+{
+  "fold": "advio_outer_0",
+  "experiment": "dynamic_scale__independent_event",
+  "parameterization": "dynamic_scale",
+  "centered_training_target": false,
+  "feature_ablation": "",
+  "best_epoch": 2,
+  "epochs_completed": 8,
+  "validation_composite": 0.020634185522794724,
+  "validation_event_mae_m": 0.0488481393610301,
+  "validation_event_mae_bias_corrected_m": 0.048985184382829144,
+  "alpha": 1.0,
+  "b_max_mps": 0.1943076808156376,
+  "validation_bias_rate_mps": -0.0031353288502136757,
+  "parameter_count": 14353,
+  "seed_count": 1,
+  "backbone": "independent_event",
+  "eligible_for_main_selection": false,
+  "perfloc_labels_used": false
+}

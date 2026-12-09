@@ -1,0 +1,7 @@
+{
+  "epochs_completed": 18,
+  "best_epoch": 12,
+  "best_validation_composite": 0.027528375387191772,
+  "validation_prediction_rows": 399,
+  "test_split_loaded": false
+}

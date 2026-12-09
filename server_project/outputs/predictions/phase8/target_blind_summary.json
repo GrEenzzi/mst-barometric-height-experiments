@@ -1,0 +1,9 @@
+{
+  "target_labels_read": false,
+  "source_fold_count": 5,
+  "target_sequence_count_with_barometer": 8,
+  "interval_predictions_blind_rows": 496714,
+  "target_blind_audit_rows": 430,
+  "feature_count": 20,
+  "oneplus_predictions_created": false
+}

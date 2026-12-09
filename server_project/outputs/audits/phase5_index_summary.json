@@ -1,0 +1,12 @@
+{
+  "processing_code_commit": "201ec890e5959bb72b8a0acae5905b15352a4ccd",
+  "paths_config_sha256": "9ee7194746841325f9f12575270184190368488d6ecd7b94b0f09a120878a083",
+  "baro_event_rows": 116980,
+  "advio_event_horizon_rows": 14063,
+  "advio_time_horizon_rows": 13741,
+  "perfloc_anchor_interval_rows": 82170,
+  "oneplus_event_rows": 0,
+  "candidate_annotations_used": false,
+  "physics_calibration_used": false,
+  "canonical_sources_unchanged": true
+}

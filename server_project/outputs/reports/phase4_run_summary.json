@@ -1,0 +1,28 @@
+{
+  "phase": 4,
+  "physics_runs": 1,
+  "bootstrap_seed_count": 1,
+  "bootstrap_seed": 20260728,
+  "git_commit_at_run_start": "9f07f8440eabc3f4f361a492c6af45c04c040ebf",
+  "processed_tree_sha256": "3895ef4a0f1d1986d41f27523e43599dba23f2f7831ef06ecf25632655f85e7b",
+  "processed_file_count": 187,
+  "processed_total_bytes": 162790356,
+  "advio_sequence_count": 23,
+  "advio_main_eligible_count": 23,
+  "perfloc_sequence_count": 10,
+  "perfloc_barometer_sequence_count": 8,
+  "oneplus_excluded_count": 2,
+  "nexus_raw_anomaly_count": 4,
+  "advio_detail_rows": 219842,
+  "perfloc_detail_rows": 73188,
+  "all_pairs_detail_rows": 64548,
+  "all_pairs_used_as_independent": false,
+  "candidate_annotations_used": false,
+  "processed_unchanged": true,
+  "output_files": {
+    "advio_metrics": "/root/autodl-tmp/baro_height_fusion/outputs/metrics/physics_baselines_advio.csv",
+    "perfloc_metrics": "/root/autodl-tmp/baro_height_fusion/outputs/metrics/physics_baselines_perfloc.csv",
+    "cross_dataset": "/root/autodl-tmp/baro_height_fusion/outputs/metrics/physics_cross_dataset.csv",
+    "residual_analysis": "/root/autodl-tmp/baro_height_fusion/outputs/metrics/physics_residual_analysis.csv"
+  }
+}

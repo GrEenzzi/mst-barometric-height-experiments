@@ -30,10 +30,14 @@ def main():
         data[name]=(digest,int(size),kind)
     def verify(f,d,n):
         if not f.is_file() or f.stat().st_size!=n or sha(f)!=d:raise ValueError('Missing or corrupt file: '+str(f))
+    exe=set((BASE/'manifests/executable-paths.txt').read_text().splitlines())
+    if not exe.issubset(data): raise ValueError('Unknown executable path')
     trg=args.target.resolve() if args.target else None
     if args.verify_tree:
         if not trg:ap.error('--verify-tree needs the restored target')
-        for k,(d,n,kind) in data.items(): verify(checked(trg,k),d,n)
+        for k,(d,n,kind) in data.items():
+            f=checked(trg,k); verify(f,d,n)
+            if os.name=='posix' and bool(f.stat().st_mode&0o111)!=(k in exe):raise ValueError('Unexpected execute permission: '+k)
         print('Verified',len(data),'restored files'); return
     if not args.verify_archives:
         if not trg:ap.error('Supply an empty target directory')
@@ -44,7 +48,7 @@ def main():
         if kind!='direct': continue
         orig=checked(BASE,k); verify(orig,d,n)
         if not args.verify_archives:
-            dst=checked(trg,k);dst.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(orig,dst)
+            dst=checked(trg,k);dst.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(orig,dst);dst.chmod(0o755 if k in exe else 0o644)
         done.add(k)
     for group in archive:
         for p in group['parts']: verify(checked(BASE,p['path']),p['sha256'],p['bytes'])
@@ -60,7 +64,7 @@ def main():
                         raise ValueError('Invalid archive member '+k)
                     dst=checked(trg,k);dst.parent.mkdir(parents=True,exist_ok=True)
                     with ar.extractfile(member) as src, dst.open('xb') as out: shutil.copyfileobj(src,out,1024*1024)
-                    dst.chmod(0o755 if member.mode & 0o111 else 0o644)
+                    dst.chmod(0o755 if k in exe else 0o644)
                     verify(dst,*data[k][:2]);done.add(k)
     if not args.verify_archives and done!=set(data):raise ValueError('Incomplete restoration')
     print('Verified archive parts and direct files' if args.verify_archives else 'Restored and verified '+str(len(done))+' files',flush=True)

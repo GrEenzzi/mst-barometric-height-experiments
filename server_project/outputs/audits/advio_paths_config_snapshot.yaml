@@ -1,0 +1,14 @@
+access_policy:
+  advio_annotations_file: read_only
+  advio_root: read_only
+  derived_roots: write_allowed
+  never_copy_raw_into_git: true
+  perfloc_root: unresolved
+advio_annotations_file: /root/advio_repro/annotations/all_candidates_20260615/annotation_final_all_candidates.csv
+advio_root: /root/autodl-tmp/datasets/ADVIO
+annotations_root: /root/autodl-tmp/baro_height_fusion/data/annotations
+interim_root: /root/autodl-tmp/baro_height_fusion/data/interim
+output_root: /root/autodl-tmp/baro_height_fusion/outputs
+perfloc_root: /path/to/read_only_datasets/PerfLoc
+processed_root: /root/autodl-tmp/baro_height_fusion/data/processed
+schema_version: 1

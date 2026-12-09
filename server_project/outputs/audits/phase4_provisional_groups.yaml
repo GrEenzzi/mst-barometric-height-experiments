@@ -1,0 +1,34 @@
+advio:
+  fold_assignment:
+    advio-01: 4
+    advio-02: 2
+    advio-03: 2
+    advio-04: 3
+    advio-05: 0
+    advio-06: 3
+    advio-07: 3
+    advio-08: 0
+    advio-09: 4
+    advio-10: 4
+    advio-11: 4
+    advio-12: 2
+    advio-13: 3
+    advio-14: 1
+    advio-15: 2
+    advio-16: 1
+    advio-17: 4
+    advio-18: 1
+    advio-19: 0
+    advio-20: 2
+    advio-21: 1
+    advio-22: 0
+    advio-23: 3
+  group: complete_sequence_id
+  method: GroupKFold
+  n_splits: 5
+perfloc:
+  all_pairs_independent: false
+  interval_random_split: false
+  leave_one_collection_run_out: true
+  paired_leave_one_device_out_within_run: true
+status: provisional_phase4_not_frozen_for_phase5

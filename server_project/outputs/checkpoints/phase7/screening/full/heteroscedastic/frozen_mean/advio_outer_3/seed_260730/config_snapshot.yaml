@@ -1,0 +1,155 @@
+mean_model:
+  event_feature_dim: 13
+  inputs:
+    candidate_annotation_input: false
+    dense_reference_input: false
+    future_pressure_input: false
+    local_first_pressure_reference_allowed: true
+    sequence_or_device_embedding: false
+    target_input: false
+  model:
+    barometer_hidden: 40
+    event_gru_hidden: 64
+    head_hidden: 32
+    imu_channels:
+    - 24
+    - 32
+    - 48
+    imu_dropout: 0.05
+    imu_kernel_size: 3
+    parameter_target_max: 500000
+  outputs_variance: false
+  phase: 6
+  physics:
+    dry_air_constant_j_kg_k: 287.05
+    fixed_temperature_k: 288.15
+    gravity_m_s2: 9.80665
+    learned_scale_or_drift_in_target: false
+  schema_version: 1
+  target: fixed_physics_residual_mean
+phase7:
+  backbones:
+  - barometer_mlp
+  - independent_event
+  - full
+  batch_size_sequences: 2
+  calibration:
+    alpha_bounds:
+    - 0.05
+    - 20.0
+    event_count_horizon_specific:
+    - 1
+    - 2
+    - 4
+    - 8
+    event_global: true
+    objective: gaussian_nll
+    time_duration_horizon_specific_s:
+    - 2
+    - 4
+    - 8
+    - 16
+  conditional_three_seeds:
+  - 260730
+  - 260731
+  - 260732
+  deterministic: true
+  device: cuda
+  diagnostic_backbones:
+  - full_zero_imu
+  epochs: 60
+  fold_ids:
+  - advio_outer_0
+  - advio_outer_1
+  - advio_outer_2
+  - advio_outer_3
+  - advio_outer_4
+  gradient_clip_norm: 5.0
+  high_error_threshold:
+    source: validation_absolute_error_p90
+  learning_rate: 0.001
+  loss:
+    direct_horizon: 0.25
+    event: 1.0
+    event_horizon: 0.5
+    time_horizon: 0.5
+  max_train_batches: null
+  max_validation_batches: null
+  mean_rmse_tolerance_relative: 0.01
+  patience: 10
+  phase: 7
+  resume_validation: false
+  schema_version: 1
+  screening_strategy: frozen_mean
+  seeds:
+  - 260730
+  stage: screening
+  staged_frozen_epochs: 12
+  staged_mean_lr_multiplier: 0.1
+  strategy_candidates:
+  - joint_scratch
+  - frozen_mean
+  - staged_finetune
+  strategy_screen_fold: advio_outer_0
+  three_seed_gate:
+    mean_rmse_relative_tolerance: 0.01
+    nll_improved_folds_required: 4
+    require_auroc_improvement: true
+    require_coverage95_closer: true
+    require_no_long_horizon_collapse: true
+    run_five_seeds: false
+  uncertainty:
+    horizon_hidden: 32
+    log_variance_max: 8.0
+    log_variance_min: -12.0
+    sigma_min_m: 0.01
+    variance_hidden: 32
+  variance_types:
+  - fixed
+  - heteroscedastic
+  weight_decay: 0.0001
+resolved:
+  backbone: full
+  fold_id: advio_outer_3
+  git_commit: ffdfd08cca02405513c6464d92ef32fed1d1f745
+  imu_mode: real
+  normalizer_state_hash: afbd78aab599a5f9391ce3eef090d6d69bc3319b281e23c07a333a5e5ee5e790
+  phase6_mean_checkpoint: /root/autodl-tmp/baro_height_fusion/outputs/checkpoints/phase6/screening/full/advio_outer_3/seed_260730/best_checkpoint.pt
+  seed: 260730
+  seed_metadata:
+    cuda_available: true
+    deterministic_requested: true
+    seed: 260730
+    torch_available: true
+    torch_version: 2.5.1+cu124
+  split_sha256: 2f4413579815f4a5ed3769a98ff0df63d561246c38cb430b5ba8d343fb466012
+  test_groups:
+  - advio-03
+  - advio-08
+  - advio-11
+  - advio-16
+  - advio-18
+  test_labels_used_for_training_selection_or_calibration: false
+  train_groups:
+  - advio-01
+  - advio-02
+  - advio-04
+  - advio-05
+  - advio-06
+  - advio-07
+  - advio-12
+  - advio-13
+  - advio-14
+  - advio-15
+  - advio-20
+  - advio-21
+  - advio-22
+  training_strategy: frozen_mean
+  validation_groups:
+  - advio-09
+  - advio-10
+  - advio-17
+  - advio-19
+  - advio-23
+  variance_type: heteroscedastic
+  variance_unit: m^2

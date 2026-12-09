@@ -1,0 +1,13 @@
+{
+  "processing_code_commit": "201ec890e5959bb72b8a0acae5905b15352a4ccd",
+  "paths_config_sha256": "9ee7194746841325f9f12575270184190368488d6ecd7b94b0f09a120878a083",
+  "sampler_seed": 20260728,
+  "device": "cpu",
+  "gpu_required": false,
+  "dataset_class_count": 3,
+  "batches_per_dataset": 2,
+  "total_batches": 6,
+  "advio_fold_id": "advio_outer_0",
+  "perfloc_fold_id": "perfloc_test_perfloc-additional-as4-2017101603",
+  "oneplus_in_core_batches": false
+}

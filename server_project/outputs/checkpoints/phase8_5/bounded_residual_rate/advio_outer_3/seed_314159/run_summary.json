@@ -1,0 +1,21 @@
+{
+  "fold": "advio_outer_3",
+  "experiment": "bounded_residual_rate",
+  "parameterization": "bounded_residual_rate",
+  "centered_training_target": false,
+  "feature_ablation": "",
+  "best_epoch": 19,
+  "epochs_completed": 20,
+  "validation_composite": 0.014981254935264587,
+  "validation_event_mae_m": 0.051825966529600226,
+  "validation_event_mae_bias_corrected_m": 0.051850467408752966,
+  "alpha": 1.0,
+  "b_max_mps": 0.1781328000958642,
+  "validation_bias_rate_mps": 0.0004800297986743451,
+  "parameter_count": 3625,
+  "seed": 314159,
+  "seed_count": 1,
+  "backbone": "barometer_mlp",
+  "eligible_for_main_selection": true,
+  "perfloc_labels_used": false
+}

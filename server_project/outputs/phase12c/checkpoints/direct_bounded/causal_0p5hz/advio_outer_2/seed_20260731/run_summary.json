@@ -1,0 +1,15 @@
+{
+  "condition": "direct_bounded",
+  "train_rate": "causal_0p5hz",
+  "fold": "advio_outer_2",
+  "seed": 20260731,
+  "epochs_completed": 76,
+  "best_epoch": 75,
+  "best_validation_total": 0.019325328369935352,
+  "output_bound": 0.27365991472409995,
+  "output_bound_unit": "m/event-indexed increment",
+  "parameter_count": 3625,
+  "validation_prediction_rows": 395,
+  "test_loaded_for_selection": false,
+  "reused_legacy_checkpoint": false
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "seed": 260730,
+    "sequence_metrics": "/root/autodl-tmp/baro_height_fusion/outputs/metrics/phase11_fusion_seed_260730_sequence_metrics.csv",
+    "sequence_metrics_sha256": "0402754e72a0d0c59dfd71e8cfb2d305234d5c4a539920349ceb81d0aa3f22ba",
+    "phase10a_solver_config_sha256": "f6bb54bfeb345f9ceb13bfc11d7f75f24b9f252a263eda83c0e2f575260ab9f1",
+    "test_reference_covariance_fit": false,
+    "advio23_main_eligible": false
+  },
+  {
+    "seed": 20260731,
+    "sequence_metrics": "/root/autodl-tmp/baro_height_fusion/outputs/metrics/phase11_fusion_seed_20260731_sequence_metrics.csv",
+    "sequence_metrics_sha256": "3b4dbd74a7fe6d4a40fc8a1ca5bb0eb2867b2910377760a04e42d59733fe1fa8",
+    "phase10a_solver_config_sha256": "7da4a851b16a5d7268196e78794b01150807e2d80fad4838eddc284ec3cfbe51",
+    "test_reference_covariance_fit": false,
+    "advio23_main_eligible": false
+  },
+  {
+    "seed": 314159,
+    "sequence_metrics": "/root/autodl-tmp/baro_height_fusion/outputs/metrics/phase11_fusion_seed_314159_sequence_metrics.csv",
+    "sequence_metrics_sha256": "b4bfefca10904825e1ec5ac2d1a9b3384c9e1874eedfeaca90645bd5a31029d3",
+    "phase10a_solver_config_sha256": "63d668cbe9ba82292dc7a3f57d1120d80d7cf2db2f296f9f4f3cd72a32c15fb8",
+    "test_reference_covariance_fit": false,
+    "advio23_main_eligible": false
+  }
+]

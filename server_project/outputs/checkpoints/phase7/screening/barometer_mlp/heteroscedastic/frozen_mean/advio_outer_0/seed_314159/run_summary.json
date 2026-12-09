@@ -1,0 +1,11 @@
+{
+  "experiment": "barometer_mlp__heteroscedastic__frozen_mean__advio_outer_0__seed_314159",
+  "epochs_completed": 30,
+  "best_epoch": 19,
+  "best_validation_composite": -2.0268878192673587,
+  "pre_heteroscedastic_validation_mean_rmse_m": 0.09460620582103729,
+  "post_training_validation_mean_rmse_m": 0.09460620582103729,
+  "checkpoint_resume_load_verified": false,
+  "parameter_count": 7659,
+  "test_split_loaded": true
+}

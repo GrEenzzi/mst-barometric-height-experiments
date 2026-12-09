@@ -1,0 +1,24 @@
+{
+  "archive_md5": "e2d7c6101e9565d857abf228d52c93f4",
+  "archive_sha256": "120049c79f0e75bb8de5cb01ce50e299b7b0c29e5b75bad7d88655bd167f2d77",
+  "archive_size_bytes": 148299059,
+  "collection_runs": 40,
+  "cross_floor_runs": 16,
+  "devices": "SM-A520F, SM-S928B, from-log-header",
+  "download_recovery_summary": "## Download recovery\n\n- API metadata SHA-256: `f6d9c50c359e74f0770e446d415ab7133bafc7a3d8010aba40436c3d244c44ad`\n- API link field observed: `self`\n- Content URL: `https://zenodo.org/api/records/17087349/files/2025_IPIN_Competition_Track03.zip/content`\n- Final HTTP status: `HTTP/1.1 200 OK`\n- Content-Type: `application/octet-stream`\n- Content-Length: `148299059`\n- Response-header SHA-256: `4e7334a50496fefa3ee3d6aebc909aa88c1c2b50a708bbea950b1cd3e0a33f00`\n- ZIP signature: `50 4b 03 04`\n- ZIP CRC/path-safety tests: passed\n- Invalid artifact retained: `/root/autodl-tmp/datasets/IPIN2025_Track3/2025_IPIN_Competition_Track03.zip`\n- Invalid artifact size/MD5/SHA-256: `149577011` / `8eeb3a1cefc71f339ea00adb0ff83d17` / `bed567179833f5ee39ffdfb1ca31c365174cc0e33ece7d8a58bce3f1e609e755`\n- Canonical official archive: `/root/autodl-tmp/datasets/IPIN2025_Track3/2025_IPIN_Competition_Track03.retry1.zip`\n",
+  "file_count": 155,
+  "file_manifest_sha256": "43e4a40320a709ee47d7bfb8d2d89e63b8ff50cb7024fdcb4cf87f3b5dd71580",
+  "log_count": 76,
+  "logs_with_pressure": 76,
+  "max_pressure_rate_hz": 25.000000000022737,
+  "median_pressure_rate_hz": 15.262430939227633,
+  "min_pressure_rate_hz": 5.49450549450543,
+  "pressure_max_mbar": 1024.3818,
+  "pressure_min_mbar": 987.6606,
+  "reasons": [
+    "no_trustworthy_metric_vertical_reference",
+    "fewer_than_ten_metric_intervals"
+  ],
+  "reference_count": 996,
+  "verdict": "Not Eligible"
+}

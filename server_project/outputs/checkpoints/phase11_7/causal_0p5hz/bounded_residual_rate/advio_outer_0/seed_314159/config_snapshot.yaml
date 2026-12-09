@@ -1,0 +1,168 @@
+phase11_7:
+  schema_version: 1
+  phase: 11.7
+  protocol: sampling_rate_transfer_and_event_count_accumulation
+  required_start_commit: 492282a23be9f425642ac4ac61ca99a7724e8584
+  frozen_split: splits/advio_grouped_cv.yaml
+  frozen_split_sha256: 2f4413579815f4a5ed3769a98ff0df63d561246c38cb430b5ba8d343fb466012
+  seeds:
+  - 260730
+  - 20260731
+  - 314159
+  folds:
+  - advio_outer_0
+  - advio_outer_1
+  - advio_outer_2
+  - advio_outer_3
+  - advio_outer_4
+  models:
+  - barometer_mlp_direct
+  - bounded_residual_rate
+  rate_views:
+    native:
+      rate_hz: null
+      train: true
+      test: true
+      strategy: native
+    causal_0p5hz:
+      rate_hz: 0.5
+      train: true
+      test: true
+      strategy: causal_last_observation
+    causal_0p25hz:
+      rate_hz: 0.25
+      train: false
+      test: true
+      strategy: causal_last_observation
+  primary_train_rates:
+  - native
+  - causal_0p5hz
+  primary_test_rates:
+  - native
+  - causal_0p5hz
+  stress_test_rates:
+  - causal_0p25hz
+  time_horizons_s:
+  - 2
+  - 4
+  - 8
+  - 16
+  event_horizons_auxiliary_only:
+  - 1
+  - 2
+  - 4
+  - 8
+  primary_cross_rate_metric_horizons_s:
+  - 8
+  - 16
+  fixed_physics_endpoint_rule: frozen_native_raw_start_end_pressure
+  fixed_physics_tolerance_m: 1.0e-09
+  normalizer_policy: train_fold_and_train_rate_only
+  cross_rate_refit_normalizer: false
+  q_max_policy: fixed_from_matching_native_fold_checkpoint
+  source_configs:
+    phase6: configs/experiments/phase6_advio_cv.yaml
+    phase8_5: configs/experiments/phase8_5_domain_diagnostics.yaml
+    residual_model: configs/models/residual_mean.yaml
+  training:
+    direct:
+      epochs: 80
+      patience: 12
+      batch_size_sequences: 2
+      learning_rate: 0.001
+      weight_decay: 0.0001
+      gradient_clip_norm: 5.0
+      loss:
+        event: 1.0
+        event_horizon: 0.5
+        time_horizon: 0.5
+        huber_delta_m: 0.1
+    bounded_residual_rate:
+      epochs: 20
+      patience: 5
+      batch_size_sequences: 16
+      learning_rate: 0.001
+      weight_decay: 0.0001
+      gradient_clip_norm: 5.0
+      loss:
+        event: 1.0
+        event_horizon: 0.5
+        time_horizon: 0.5
+        huber_delta_m: 0.1
+    deterministic: true
+    test_used_for_selection: false
+  budget:
+    new_train_rate: causal_0p5hz
+    model_count: 2
+    fold_count: 5
+    seed_count: 3
+    maximum_new_fold_seed_jobs: 30
+  native_reuse:
+    manifest: outputs/manifests/phase11_experiment_manifest.csv
+    canonical_signature_sha256: 295af7e1971092e1650ad44f7eeff3db290638adb1d1abca85396ee13747166a
+    retraining_allowed: false
+  forbidden:
+  - pressure_upsampling
+  - pressure_interpolation
+  - future_pressure
+  - test_rate_normalizer_refit
+  - event_count_horizon_cross_rate_primary
+  - event_level_primary_inference
+  - full_tcn_gru_training
+  - phase12
+  - paper_main_tex_edit
+provenance:
+  phase: '11.7'
+  model: bounded_residual_rate
+  parameterization: bounded_residual_rate
+  backbone: barometer_mlp
+  train_rate: causal_0p5hz
+  sampling_strategy: causal_last_observation
+  fold_id: advio_outer_0
+  train_groups:
+  - advio-02
+  - advio-03
+  - advio-07
+  - advio-08
+  - advio-09
+  - advio-10
+  - advio-11
+  - advio-12
+  - advio-13
+  - advio-16
+  - advio-17
+  - advio-18
+  - advio-19
+  - advio-21
+  - advio-23
+  validation_groups:
+  - advio-04
+  - advio-06
+  - advio-14
+  - advio-20
+  test_groups_not_loaded: true
+  test_labels_used_for_model_selection: false
+  split_sha256: 2f4413579815f4a5ed3769a98ff0df63d561246c38cb430b5ba8d343fb466012
+  normalizer_state_hash: 14c5d99140db87c1e55ce51427d599b87133d3be1247af7b498659a02763f036
+  normalizer_train_groups:
+  - advio-02
+  - advio-03
+  - advio-07
+  - advio-08
+  - advio-09
+  - advio-10
+  - advio-11
+  - advio-12
+  - advio-13
+  - advio-16
+  - advio-17
+  - advio-18
+  - advio-19
+  - advio-21
+  - advio-23
+  seed: 314159
+  alpha_source_only: 1.0
+  b_max_mps_source_only: 0.1943076808156376
+  q_max_policy: fixed_from_matching_native_fold_checkpoint
+  source_native_checkpoint_sha256: 685ce9d48b3d41c4a1a350e5617ba3ccec4898eafba2f7ae767fec64ec1b266d
+  architecture_sha256: 65b9982bd9b3be3ed0a9884d946c2cb95049a02522dee917165e80bbfa943495

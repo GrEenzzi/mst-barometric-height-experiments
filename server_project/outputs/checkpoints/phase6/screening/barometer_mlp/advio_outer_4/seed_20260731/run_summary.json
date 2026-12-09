@@ -1,0 +1,14 @@
+{
+  "stage": "screening",
+  "fold_id": "advio_outer_4",
+  "variant": "barometer_mlp",
+  "seed": 20260731,
+  "epochs_completed": 46,
+  "best_epoch": 33,
+  "best_validation_composite": 0.008910324890166521,
+  "parameter_count": 3625,
+  "checkpoint_resume_load_verified": false,
+  "prediction_rows": 634,
+  "prediction_path": "/root/autodl-tmp/baro_height_fusion/outputs/predictions/phase6/screening__barometer_mlp__advio_outer_4__seed_20260731.csv",
+  "test_labels_used_after_selection_only": true
+}

@@ -1,0 +1,105 @@
+experiment:
+  artifact_namespace: phase6_5
+  batch_size_sequences: 2
+  deterministic: true
+  device: cuda
+  epochs: 80
+  final_paper_result: false
+  fold_ids:
+  - advio_outer_0
+  - advio_outer_1
+  - advio_outer_2
+  - advio_outer_3
+  - advio_outer_4
+  gradient_clip_norm: 5.0
+  learning_rate: 0.001
+  loss:
+    event: 1.0
+    event_horizon: 0.5
+    huber_delta_m: 0.1
+    time_horizon: 0.5
+  max_train_batches: null
+  max_validation_batches: null
+  patience: 12
+  phase: 6.5
+  schema_version: 1
+  seed_count: 1
+  seeds:
+  - 260730
+  stage: screening
+  test_used_for_model_selection: false
+  variance_prediction: false
+  variants:
+  - full_zero_imu
+  - full_shuffle_within
+  - full_shuffle_across
+  - imu_only
+  - barometer_gru
+  - full_no_elapsed
+  - full_no_rolling
+  weight_decay: 0.0001
+model:
+  event_feature_dim: 13
+  inputs:
+    candidate_annotation_input: false
+    dense_reference_input: false
+    future_pressure_input: false
+    local_first_pressure_reference_allowed: true
+    sequence_or_device_embedding: false
+    target_input: false
+  model:
+    barometer_hidden: 40
+    event_gru_hidden: 64
+    head_hidden: 32
+    imu_channels:
+    - 24
+    - 32
+    - 48
+    imu_dropout: 0.05
+    imu_kernel_size: 3
+    parameter_target_max: 500000
+  outputs_variance: false
+  phase: 6
+  physics:
+    dry_air_constant_j_kg_k: 287.05
+    fixed_temperature_k: 288.15
+    gravity_m_s2: 9.80665
+    learned_scale_or_drift_in_target: false
+  schema_version: 1
+  target: fixed_physics_residual_mean
+resolved:
+  epochs: 80
+  feature_ablation:
+  - elapsed_time_scaled
+  fold_id: advio_outer_2
+  imu_mode: real
+  seed: 260730
+  skip_test: false
+  stage: screening
+  test_groups:
+  - advio-02
+  - advio-07
+  - advio-12
+  - advio-13
+  - advio-21
+  train_groups:
+  - advio-01
+  - advio-04
+  - advio-05
+  - advio-06
+  - advio-09
+  - advio-10
+  - advio-14
+  - advio-15
+  - advio-17
+  - advio-19
+  - advio-20
+  - advio-22
+  - advio-23
+  validation_groups:
+  - advio-03
+  - advio-08
+  - advio-11
+  - advio-16
+  - advio-18
+  variant: full_no_elapsed

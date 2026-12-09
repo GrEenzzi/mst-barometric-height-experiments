@@ -1,0 +1,22 @@
+{
+  "phase": 11,
+  "required_start_commit": "2a5bb0ee7255a33914648612d3857300ae0c5275",
+  "implementation_commit": "c1c681455cf9e7fdd90d22f8dc6081da9a249768",
+  "config_sha256": "e97cedc6f8231dccf88f9fa79349146dbdd0939cf5335abf281c5f1978044234",
+  "split_sha256": "2f4413579815f4a5ed3769a98ff0df63d561246c38cb430b5ba8d343fb466012",
+  "logical_mean_runs": 60,
+  "new_mean_runs": 40,
+  "logical_uncertainty_runs": 30,
+  "new_uncertainty_runs": 20,
+  "seeds": [
+    260730,
+    20260731,
+    314159
+  ],
+  "torch": "2.5.1+cu124",
+  "cuda": "12.4",
+  "gpu": "NVIDIA GeForce RTX 3080 Ti",
+  "python": "3.11.15 (main, Jun 11 2026, 15:20:16) [GCC 14.3.0]",
+  "platform": "Linux-5.4.0-162-generic-x86_64-with-glibc2.35",
+  "canonical_data_modified": false
+}

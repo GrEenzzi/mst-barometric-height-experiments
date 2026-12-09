@@ -1,0 +1,20 @@
+{
+  "fold": "advio_outer_0",
+  "experiment": "relative_pressure_only",
+  "parameterization": "bounded_scale_drift",
+  "centered_training_target": false,
+  "feature_ablation": "pressure_rate_normalized,previous_delta_t_normalized,elapsed_time_scaled,rolling_relative_pressure_mean,rolling_relative_pressure_std,rolling_relative_pressure_range",
+  "best_epoch": 6,
+  "epochs_completed": 12,
+  "validation_composite": 0.020985348150134087,
+  "validation_event_mae_m": 0.05195498399907733,
+  "validation_event_mae_bias_corrected_m": 0.052173961257653875,
+  "alpha": 1.0,
+  "b_max_mps": 0.1943076808156376,
+  "validation_bias_rate_mps": -0.0038922530932159246,
+  "parameter_count": 3658,
+  "seed_count": 1,
+  "backbone": "barometer_mlp",
+  "eligible_for_main_selection": true,
+  "perfloc_labels_used": false
+}

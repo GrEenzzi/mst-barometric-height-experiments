@@ -1,0 +1,66 @@
+{
+  "canonical_before_phase11": {
+    "file_count": 186,
+    "total_bytes": 162790311,
+    "sha256": "295af7e1971092e1650ad44f7eeff3db290638adb1d1abca85396ee13747166a"
+  },
+  "canonical_after_phase11": {
+    "file_count": 186,
+    "total_bytes": 162790311,
+    "sha256": "295af7e1971092e1650ad44f7eeff3db290638adb1d1abca85396ee13747166a"
+  },
+  "canonical_identical": true,
+  "processed_data_modification_count": 0,
+  "phase5_indexes": [
+    {
+      "path": "/root/autodl-tmp/baro_height_fusion/data/processed/indexes/advio_event_horizons.parquet",
+      "expected": "452fb27667a10aff895be9ab9a204fcf746277365a09edf8030d541599a5067a",
+      "actual": "452fb27667a10aff895be9ab9a204fcf746277365a09edf8030d541599a5067a",
+      "identical": true
+    },
+    {
+      "path": "/root/autodl-tmp/baro_height_fusion/data/processed/indexes/advio_time_horizons.parquet",
+      "expected": "8aaae830b8b27ff847f29d379691b476088aec303f51c186e9be821df2521489",
+      "actual": "8aaae830b8b27ff847f29d379691b476088aec303f51c186e9be821df2521489",
+      "identical": true
+    },
+    {
+      "path": "/root/autodl-tmp/baro_height_fusion/data/processed/indexes/baro_events.parquet",
+      "expected": "c5ece9d0c783e81cc8a9a4224320714fedecb73080ca77ab9937e49cb991a3d5",
+      "actual": "c5ece9d0c783e81cc8a9a4224320714fedecb73080ca77ab9937e49cb991a3d5",
+      "identical": true
+    },
+    {
+      "path": "/root/autodl-tmp/baro_height_fusion/data/processed/indexes/perfloc_anchor_intervals.parquet",
+      "expected": "b628e2bf1876060a3c72b3606472ff680fa5bd2ec7eceb3609bb7a700fcb5826",
+      "actual": "b628e2bf1876060a3c72b3606472ff680fa5bd2ec7eceb3609bb7a700fcb5826",
+      "identical": true
+    }
+  ],
+  "phase5_indexes_identical": true,
+  "advio_raw_manifest_source_sha256": "73a5ea7b476b5cf476474919d88bde56d2dccaf78e1a104730b79aa55755bc07",
+  "advio_raw_manifest_destination_sha256": "73a5ea7b476b5cf476474919d88bde56d2dccaf78e1a104730b79aa55755bc07",
+  "advio_raw_manifest_text_identical": true,
+  "perfloc_raw_archives": [
+    {
+      "name": "Four_Phones.zip",
+      "expected": "782afd223d53e6e27002f24ac4c6f6c4bf442333b27632d642b1b35010f7c240",
+      "actual": "782afd223d53e6e27002f24ac4c6f6c4bf442333b27632d642b1b35010f7c240",
+      "identical": true
+    },
+    {
+      "name": "Google_Pixel_XL.zip",
+      "expected": "07fa7b63c9b24d765b9a5e2e882c509bd622785e869fd5e21d7488a41309febd",
+      "actual": "07fa7b63c9b24d765b9a5e2e882c509bd622785e869fd5e21d7488a41309febd",
+      "identical": true
+    },
+    {
+      "name": "Protocol_Buffers.zip",
+      "expected": "f15164706ffeffa9fa7ab0eddcbc8ee1a93b6d1bde6cf20b463658884a0a4514",
+      "actual": "f15164706ffeffa9fa7ab0eddcbc8ee1a93b6d1bde6cf20b463658884a0a4514",
+      "identical": true
+    }
+  ],
+  "perfloc_raw_archives_identical": true,
+  "raw_or_processed_write_performed": false
+}

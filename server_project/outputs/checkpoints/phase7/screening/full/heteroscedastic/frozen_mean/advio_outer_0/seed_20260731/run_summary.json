@@ -1,0 +1,11 @@
+{
+  "experiment": "full__heteroscedastic__frozen_mean__advio_outer_0__seed_20260731",
+  "epochs_completed": 16,
+  "best_epoch": 5,
+  "best_validation_composite": -2.4565504254838753,
+  "pre_heteroscedastic_validation_mean_rmse_m": 0.09403745830059052,
+  "post_training_validation_mean_rmse_m": 0.09403746575117111,
+  "checkpoint_resume_load_verified": false,
+  "parameter_count": 57171,
+  "test_split_loaded": true
+}

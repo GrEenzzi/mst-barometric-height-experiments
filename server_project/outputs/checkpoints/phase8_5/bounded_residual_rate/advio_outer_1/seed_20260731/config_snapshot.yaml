@@ -1,0 +1,178 @@
+experiment_config:
+  schema_version: 1
+  phase: 8.5
+  protocol: perfloc_negative_transfer_mechanism_and_rate_invariance
+  seed: 260730
+  device: cuda
+  source_folds:
+  - advio_outer_0
+  - advio_outer_1
+  - advio_outer_2
+  - advio_outer_3
+  - advio_outer_4
+  frozen_split: splits/advio_grouped_cv.yaml
+  frozen_normalizers: outputs/audits/normalizers/{fold}.json
+  primary_interval_type: non_overlapping_eval_interval
+  descriptive_interval_type: adjacent_anchor_interval
+  catastrophic_error_threshold_m: 2.0
+  negative_transfer_relative_threshold: 0.1
+  training:
+    epochs: 20
+    patience: 5
+    batch_size_sequences: 16
+    learning_rate: 0.001
+    weight_decay: 0.0001
+    gradient_clip_norm: 5.0
+    loss:
+      event: 1.0
+      event_horizon: 0.5
+      time_horizon: 0.5
+      huber_delta_m: 0.1
+  parameterizations:
+  - name: residual_rate
+    kind: residual_rate
+    centered_target: false
+    feature_ablation: []
+  - name: bounded_residual_rate
+    kind: bounded_residual_rate
+    centered_target: false
+    feature_ablation: []
+  - name: dynamic_scale
+    kind: dynamic_scale
+    centered_target: false
+    feature_ablation: []
+  - name: bounded_scale_drift
+    kind: bounded_scale_drift
+    centered_target: false
+    feature_ablation: []
+  - name: bounded_scale_drift_centered
+    kind: bounded_scale_drift
+    centered_target: true
+    feature_ablation: []
+  feature_diagnostics:
+  - name: without_sequence_elapsed_time
+    kind: bounded_scale_drift
+    feature_ablation:
+    - elapsed_time_scaled
+  - name: without_rolling_pressure_mean
+    kind: bounded_scale_drift
+    feature_ablation:
+    - rolling_relative_pressure_mean
+  - name: relative_pressure_only
+    kind: bounded_scale_drift
+    feature_ablation:
+    - pressure_rate_normalized
+    - previous_delta_t_normalized
+    - elapsed_time_scaled
+    - rolling_relative_pressure_mean
+    - rolling_relative_pressure_std
+    - rolling_relative_pressure_range
+  feature_diagnostic_folds:
+  - advio_outer_0
+  limited_backbone_folds:
+  - advio_outer_0
+  input_contract_diagnostics:
+    without_absolute_pressure: already_absent
+    delta_t_explicit: already_present
+    pressure_rate_explicit: already_present
+  source_bound_rules:
+    alpha_quantile: 0.95
+    alpha_min: 0.1
+    alpha_max: 1.0
+    b_max_quantile: 0.95
+    b_max_min_mps: 0.01
+    b_max_max_mps: 0.5
+  diagnostic_sampling:
+  - native
+  - causal_1hz
+  - fixed_1s_bins
+  - endpoint_physics
+  gates:
+  - full_correction
+  - fixed_physics
+  - ood
+  - source_fold_disagreement
+  - uncertainty
+  target_blind_gate_required: true
+  perfloc_label_policy: labels_unlocked_only_after_audit_hash
+  perfloc_fit_or_calibration_allowed: false
+  perfloc_feature_selection_allowed: false
+  few_shot_allowed: false
+  phase9_allowed: false
+resolved_run:
+  fold: advio_outer_1
+  experiment: bounded_residual_rate
+  parameterization: bounded_residual_rate
+  centered_training_target: false
+  feature_ablation: ''
+  best_epoch: 10
+  epochs_completed: 16
+  validation_composite: 0.022990398108959198
+  validation_event_mae_m: 0.06239802654788833
+  validation_event_mae_bias_corrected_m: 0.062358773846277915
+  alpha: 1.0
+  b_max_mps: 0.17065271698374715
+  validation_bias_rate_mps: 0.0012290203571963774
+  parameter_count: 3625
+  seed: 20260731
+  seed_count: 1
+  backbone: barometer_mlp
+  eligible_for_main_selection: true
+  perfloc_labels_used: false
+provenance:
+  phase: '8.5'
+  git_commit_at_launch: 3fd6835f0dfad8ca3247716a0996f6a0ad36159a
+  fold_id: advio_outer_1
+  train_groups:
+  - advio-01
+  - advio-03
+  - advio-05
+  - advio-08
+  - advio-09
+  - advio-10
+  - advio-11
+  - advio-15
+  - advio-16
+  - advio-17
+  - advio-18
+  - advio-19
+  - advio-22
+  - advio-23
+  validation_groups:
+  - advio-02
+  - advio-07
+  - advio-12
+  - advio-13
+  - advio-21
+  test_groups_not_loaded: true
+  split_sha256: 2f4413579815f4a5ed3769a98ff0df63d561246c38cb430b5ba8d343fb466012
+  normalizer_state_hash: 62f60e7037d623d8539e9f7642ae5ff639d3653d912bf498f8647461f378d6e5
+  normalizer_train_groups:
+  - advio-01
+  - advio-03
+  - advio-05
+  - advio-08
+  - advio-09
+  - advio-10
+  - advio-11
+  - advio-15
+  - advio-16
+  - advio-17
+  - advio-18
+  - advio-19
+  - advio-22
+  - advio-23
+  model_config_sha256: 86685812e1d47f8f81fc2fba57ed034cbb317f259a6a694321994f736628541c
+  seed: 20260731
+  seed_count: 1
+  parameterization: bounded_residual_rate
+  backbone: barometer_mlp
+  centered_training_target: false
+  feature_ablation: []
+  alpha_source_only: 1.0
+  b_max_mps_source_only: 0.17065271698374715
+  perfloc_data_read: false
+  perfloc_labels_used: false
+  eligible_for_main_selection: true
+  uses_multihorizon_loss: true
+  phase11_final_repeat: true

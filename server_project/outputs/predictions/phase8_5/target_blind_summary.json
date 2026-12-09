@@ -1,0 +1,10 @@
+{
+  "selected_experiment": "dynamic_scale",
+  "target_labels_read": false,
+  "target_feature_selection_used": false,
+  "source_fold_count": 5,
+  "interval_prediction_rows": 57869,
+  "downsampling_prediction_rows": 31791,
+  "feature_shift_rows": 110,
+  "oneplus_predictions_created": false
+}

@@ -1,0 +1,93 @@
+experiment:
+  artifact_namespace: phase6_5
+  batch_size_sequences: 1
+  deterministic: true
+  device: cuda
+  epochs: 1
+  final_paper_result: false
+  fold_ids:
+  - advio_outer_0
+  gradient_clip_norm: 5.0
+  learning_rate: 0.001
+  loss:
+    event: 1.0
+    event_horizon: 0.5
+    huber_delta_m: 0.1
+    time_horizon: 0.5
+  max_train_batches: 2
+  max_validation_batches: 1
+  patience: 1
+  phase: 6.5
+  resume_validation: true
+  schema_version: 1
+  seed_count: 1
+  seeds:
+  - 260730
+  stage: smoke
+  variants:
+  - full_zero_imu
+  weight_decay: 0.0001
+model:
+  event_feature_dim: 13
+  inputs:
+    candidate_annotation_input: false
+    dense_reference_input: false
+    future_pressure_input: false
+    local_first_pressure_reference_allowed: true
+    sequence_or_device_embedding: false
+    target_input: false
+  model:
+    barometer_hidden: 40
+    event_gru_hidden: 64
+    head_hidden: 32
+    imu_channels:
+    - 24
+    - 32
+    - 48
+    imu_dropout: 0.05
+    imu_kernel_size: 3
+    parameter_target_max: 500000
+  outputs_variance: false
+  phase: 6
+  physics:
+    dry_air_constant_j_kg_k: 287.05
+    fixed_temperature_k: 288.15
+    gravity_m_s2: 9.80665
+    learned_scale_or_drift_in_target: false
+  schema_version: 1
+  target: fixed_physics_residual_mean
+resolved:
+  epochs: 1
+  feature_ablation: []
+  fold_id: advio_outer_0
+  imu_mode: shuffle_across_sequences
+  seed: 260730
+  skip_test: false
+  stage: smoke
+  test_groups:
+  - advio-01
+  - advio-05
+  - advio-15
+  - advio-22
+  train_groups:
+  - advio-02
+  - advio-03
+  - advio-07
+  - advio-08
+  - advio-09
+  - advio-10
+  - advio-11
+  - advio-12
+  - advio-13
+  - advio-16
+  - advio-17
+  - advio-18
+  - advio-19
+  - advio-21
+  - advio-23
+  validation_groups:
+  - advio-04
+  - advio-06
+  - advio-14
+  - advio-20
+  variant: full_shuffle_across

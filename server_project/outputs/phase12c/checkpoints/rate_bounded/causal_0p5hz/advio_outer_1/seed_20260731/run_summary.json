@@ -1,0 +1,15 @@
+{
+  "condition": "rate_bounded",
+  "train_rate": "causal_0p5hz",
+  "fold": "advio_outer_1",
+  "seed": 20260731,
+  "epochs_completed": 19,
+  "best_epoch": 18,
+  "best_validation_total": 0.02041088347323239,
+  "output_bound": 0.1706527169837471,
+  "output_bound_unit": "m/s",
+  "parameter_count": 3625,
+  "validation_prediction_rows": 433,
+  "test_loaded_for_selection": false,
+  "reused_legacy_checkpoint": false
+}

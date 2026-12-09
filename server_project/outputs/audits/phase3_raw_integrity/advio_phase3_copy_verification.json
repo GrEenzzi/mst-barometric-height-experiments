@@ -1,0 +1,26 @@
+{
+  "destination": {
+    "directory_count": 116,
+    "file_count": 13142,
+    "root": "/root/autodl-tmp/datasets/ADVIO",
+    "symlink_count": 0,
+    "total_file_bytes": 3957031020
+  },
+  "exact_match": true,
+  "generated_utc": "2026-07-28T08:05:54.796667+00:00",
+  "manifests": {
+    "destination": "/root/autodl-tmp/baro_height_fusion/outputs/audits/phase3_raw_integrity/advio_phase3_destination_sha256.tsv",
+    "destination_manifest_sha256": "73a5ea7b476b5cf476474919d88bde56d2dccaf78e1a104730b79aa55755bc07",
+    "source": "/root/autodl-tmp/baro_height_fusion/outputs/audits/phase3_raw_integrity/advio_phase3_source_sha256.tsv",
+    "source_manifest_sha256": "73a5ea7b476b5cf476474919d88bde56d2dccaf78e1a104730b79aa55755bc07"
+  },
+  "mismatches": [],
+  "source": {
+    "directory_count": 116,
+    "file_count": 13142,
+    "root": "/root/advio_repro/data",
+    "symlink_count": 0,
+    "total_file_bytes": 3957031020
+  },
+  "verification_method": "independent SHA-256 of every regular file; symlink targets and directory sets also compared"
+}

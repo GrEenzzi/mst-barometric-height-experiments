@@ -1,0 +1,14 @@
+{
+  "stage": "validation_wide",
+  "fold_id": "advio_outer_0",
+  "variant": "full",
+  "seed": 260730,
+  "epochs_completed": 36,
+  "best_epoch": 23,
+  "best_validation_composite": 0.019076975993812084,
+  "parameter_count": 108241,
+  "checkpoint_resume_load_verified": false,
+  "prediction_rows": 0,
+  "prediction_path": null,
+  "test_split_loaded": false
+}

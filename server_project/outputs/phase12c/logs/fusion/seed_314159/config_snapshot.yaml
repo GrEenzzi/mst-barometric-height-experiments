@@ -1,0 +1,117 @@
+schema_version: 1
+phase: 10A
+protocol: advio_only_native_barometer_event_height_fusion
+seed: 314159
+seed_count: 1
+device: cuda
+frozen_split: splits/advio_grouped_cv.yaml
+source_commit: 8086a7b147d2e4b175c2b4ce1e9e7fb5026554fd
+data:
+  dataset: ADVIO
+  main_requires_arkit_tracking_valid: true
+  main_excluded_sequences:
+  - advio-23
+  stress_test_sequences:
+  - advio-23
+  candidate_annotations_ground_truth: false
+  interpolate_vio_to_native_barometer_events: true
+  interpolate_barometer_to_vio: false
+  maximum_vio_interpolation_gap_s: 0.1
+solver:
+  initial_variance_m2: 1.0e-08
+  huber_delta: 1.5
+  maximum_iterations: 100
+  tolerance: 1.0e-06
+fixed_covariance:
+  vio_variance_m2: 0.01
+  barometer_variance_m2: 0.04
+variance_safety:
+  floor_m2: 0.0025
+  ceiling_m2: 4.0
+  anomaly_floor_m2: 0.25
+means:
+  fixed_physics: canonical_event_physics
+  barometer_mlp: phase7_screening_frozen_mean
+  full_tcn_gru: phase7_screening_frozen_mean_auxiliary
+  bounded_residual_rate: phase8_5_advio_only_validation_bias_corrected
+methods:
+- name: vio_only
+  mean: none
+  covariance: none
+  robust: true
+  main: true
+- name: physics_static
+  mean: fixed_physics
+  covariance: validation_static
+  robust: true
+  main: true
+- name: direct_baseline_static
+  mean: barometer_mlp
+  covariance: validation_static
+  robust: true
+  main: true
+- name: direct_unbounded_static
+  mean: direct_unbounded
+  covariance: validation_static
+  robust: true
+  main: false
+- name: direct_bounded_static
+  mean: direct_bounded
+  covariance: validation_static
+  robust: true
+  main: false
+- name: rate_unbounded_static
+  mean: rate_unbounded
+  covariance: validation_static
+  robust: true
+  main: false
+- name: rate_bounded_static
+  mean: rate_bounded
+  covariance: validation_static
+  robust: true
+  main: true
+- name: full_static
+  mean: full_tcn_gru
+  covariance: validation_static
+  robust: true
+  main: true
+- name: full_dynamic_calibrated
+  mean: full_tcn_gru
+  covariance: dynamic_validation_calibrated
+  robust: true
+  main: true
+- name: full_dynamic_shuffled
+  mean: full_tcn_gru
+  covariance: dynamic_validation_calibrated_shuffled
+  robust: true
+  main: false
+- name: full_dynamic_constant
+  mean: full_tcn_gru
+  covariance: validation_dynamic_constant_mean
+  robust: true
+  main: false
+phase7_prediction_template: outputs/predictions/phase7/screening__{backbone}__{variance}__frozen_mean__{fold}__seed_314159__{role}_events.csv
+phase8_5_checkpoint_template: outputs/checkpoints/phase8_5/bounded_residual_rate/{fold}/seed_314159
+forbidden:
+- test_reference_in_solver
+- test_reference_covariance_fit
+- test_reference_time_alignment
+- barometer_upsampling
+- advio23_in_main_table
+- candidate_annotations_as_ground_truth
+- perfloc_localization
+- phase9b
+- phase9c
+- automatic_next_phase
+source_seed: 314159
+full_variance_type: heteroscedastic
+phase12c_factorial_means:
+- direct_unbounded
+- direct_bounded
+- rate_unbounded
+- rate_bounded
+artifact_output_root: phase12c
+artifact_namespace: fusion/seed_314159
+metric_prefix: phase12c_residual_rate_fusion_seed_314159
+write_figures: false
+write_phase10a_report: false

@@ -1,0 +1,195 @@
+{
+  "bootstrap": {
+    "ci": "2.5th and 97.5th percentiles of paired sequence macro means, no multiplicity adjustment",
+    "draws": 10000,
+    "seed": 1100314,
+    "unit": "complete ADVIO sequence"
+  },
+  "comparison": "unit-gain PPN trained without 0.75 Hz and fixed endpoint physics on identical intervals",
+  "duration_s": 16,
+  "expected_archived_ppn_scored_sha256": "e31ef621e64556d16ab231281e9b61509bf157994a91c32ec5019e8a100268e0",
+  "folds": [
+    {
+      "fold": 0,
+      "fold_id": "advio_outer_0",
+      "imu_normalizer_sha256": "94a614d397c645fa3b86943b2a6d2754cd28b1930deb62f53ee2053b751bffd0",
+      "normalizer_sha256": "fc2a423534a58a0c44490dc6932c49322cb8d472da132afc048a9984a937cf85",
+      "prepare_sha256": "043e3df090d1c8c5e447f207a2d6a8a8b22144ef48ca25111659eb88b75c7b10",
+      "runs": [
+        {
+          "checkpoint_sha256": "e70b87ffde9d176098d0f92463c118bc072279de5c12bee7e65f1ee8be6c0d8c",
+          "complete_sha256": "3846194cff7b6ca78fb174f305624a1fc794e74f8ad5b01f8b6b84cc46f59efe",
+          "seed": 260730
+        },
+        {
+          "checkpoint_sha256": "01e0463c4f2fbface37997ca37507c798dc1e9595d006024e742000286aa13c2",
+          "complete_sha256": "0f7db8067fc452d80c346f6b3f19499f468b8d6b1161ff3209eebae018bb1bae",
+          "seed": 20260731
+        },
+        {
+          "checkpoint_sha256": "670d0a0f1532151d7250c5ffde5123e649552f94eece8be858f5f6e4175c44aa",
+          "complete_sha256": "e21956349ffcfa46d454969a5c671191a527c26028da35ea01d414088ad26b45",
+          "seed": 314159
+        }
+      ],
+      "test_groups": [
+        "advio-01",
+        "advio-05",
+        "advio-15",
+        "advio-22"
+      ]
+    },
+    {
+      "fold": 1,
+      "fold_id": "advio_outer_1",
+      "imu_normalizer_sha256": "9463c0075a69352df334ddff9ee54c0737da3bd1ba5077cbe402333b3f7fcd53",
+      "normalizer_sha256": "eed557fc9d383474c0117c768f6e7130eea1d649a4ce5a39affb4ff5974e5bfe",
+      "prepare_sha256": "91ddff9f0d977d888c4361a722e921e96165aee83a398c27b98a7b9041c98c44",
+      "runs": [
+        {
+          "checkpoint_sha256": "8c38aaf1838433eff0ce2c70ae5fea7a31dd2ba4220a4956039e0726d823db90",
+          "complete_sha256": "24cad76c10a154d9b96a2787739cbd700d7ca9e547b3f05b7804cb3230b48555",
+          "seed": 260730
+        },
+        {
+          "checkpoint_sha256": "40da983862f6d59dd52eb56a14c7dc2a70ed3f37706ff85ad83856ca9275c941",
+          "complete_sha256": "1cf117b4c218eda98a2694ffd3e615f9668197a9e988513422cab47a26c77ebf",
+          "seed": 20260731
+        },
+        {
+          "checkpoint_sha256": "f8b14d18d238f8c6087fe5af12531a24892eaef7b8cfaf70a5b355d78dfb4ea7",
+          "complete_sha256": "0af6daa0b506ce8c8db9df56c9fd9d18e6f1ffd4661bf0075a96740deb588d06",
+          "seed": 314159
+        }
+      ],
+      "test_groups": [
+        "advio-04",
+        "advio-06",
+        "advio-14",
+        "advio-20"
+      ]
+    },
+    {
+      "fold": 2,
+      "fold_id": "advio_outer_2",
+      "imu_normalizer_sha256": "4ddf68c63682880ecb5eb4b9527065b0f1a1b495d5abe0819e9449955f9a68d1",
+      "normalizer_sha256": "1c0b8fc6e732fbcd469ce456a80f6b87df3653efa40e1de802ac42b7b5a990b1",
+      "prepare_sha256": "5756010e282e3518462d730b0312c652c2e1fb18019dda19de43697dd9225948",
+      "runs": [
+        {
+          "checkpoint_sha256": "145b7e50c767c584b8b055c77a30ddd1d61a803359179d32f5ea87601c79d819",
+          "complete_sha256": "9b630903e7bc6dfc56616751b82cb404cc366786b9dff808066dd9aff3209e73",
+          "seed": 260730
+        },
+        {
+          "checkpoint_sha256": "7d95f0eed4a539ab573170a7ee0cc464bc1827b5f90a1da00e650deac76be4df",
+          "complete_sha256": "ae604be256b087384c47917523a2d4238c2608858b2d8baba623304870be70b7",
+          "seed": 20260731
+        },
+        {
+          "checkpoint_sha256": "566c859f05bb1dbef911050d6038bcfe2cb39a042f92e4268fea82e448a627cf",
+          "complete_sha256": "7849a4a521f741545d25e002f1cd76cb231773bf56f7e6535a8dcf73eae1a1c9",
+          "seed": 314159
+        }
+      ],
+      "test_groups": [
+        "advio-02",
+        "advio-07",
+        "advio-12",
+        "advio-13",
+        "advio-21"
+      ]
+    },
+    {
+      "fold": 3,
+      "fold_id": "advio_outer_3",
+      "imu_normalizer_sha256": "f4a3aac7df000c07ecd262d74cd157a3b4c85df3be5796058a33c5d24ef25e70",
+      "normalizer_sha256": "95fee2ab24581b91d4cb8df1d957e6289c434473d261993eca0228269f61b7bd",
+      "prepare_sha256": "48fb6fef287ac5bd10e91edf607874c1aa08b161e58af412ed5d3066f4489b8f",
+      "runs": [
+        {
+          "checkpoint_sha256": "73072f7894ac540c98c275ef19bb739453a2547ed5898c0b32c741989a5dc631",
+          "complete_sha256": "32590e703ac9aea474538842a588561382b62388422677621806435a5b5e4c91",
+          "seed": 260730
+        },
+        {
+          "checkpoint_sha256": "a6fb90a032f9fba0268dc102cfc1b6051fdd3a3b4bc7b620a1e980173368fbf8",
+          "complete_sha256": "08bdcf54be7739f36a523fbd1e0f92f19c48f692ac807656ab67184c1e90fefc",
+          "seed": 20260731
+        },
+        {
+          "checkpoint_sha256": "7d810acc4720d953c35e80eb556907bc6562e1a81b56cda12e2ab5adee8374cb",
+          "complete_sha256": "3bd0d1711685fa00714b169d13a39a54bea1b382816ea388cf8faffb2309c245",
+          "seed": 314159
+        }
+      ],
+      "test_groups": [
+        "advio-03",
+        "advio-08",
+        "advio-11",
+        "advio-16",
+        "advio-18"
+      ]
+    },
+    {
+      "fold": 4,
+      "fold_id": "advio_outer_4",
+      "imu_normalizer_sha256": "51553a39e6a7e682498b3d8e17e485bd8a8524ccc27059fdcc9bd87eb5a15ff6",
+      "normalizer_sha256": "783d1a4eec9da7a79426fbcbc11ed4fc9f21e24bd729323d23145cd90e19f297",
+      "prepare_sha256": "d68da233cae13931b0c486d819e527a0ceec0b863b96a82230b2ed6812f46984",
+      "runs": [
+        {
+          "checkpoint_sha256": "b406444708c105baebb243c1e363ba0712cf6be9909cbe0b758bffafa4ce26af",
+          "complete_sha256": "4559522d3ee1dee2fa0b79bd5d8ef42524eb4093c6bca9d6dd12ee66e2acd552",
+          "seed": 260730
+        },
+        {
+          "checkpoint_sha256": "d4c9fb6f000e4f39f55183407e9a4accfef9abdda50e92ccfeffa139c638ddde",
+          "complete_sha256": "763fff63c43f131aaffb974978c20555b28c1d8cc5d808e043c2d6f05bfd0418",
+          "seed": 20260731
+        },
+        {
+          "checkpoint_sha256": "0287d56b2da7eab6b1bf1ca49690c492a87af525cb272bd6d455f7533418dab8",
+          "complete_sha256": "461dc0bd444f4f39b90656e3996e98d5206d4cdcca529f6c18e7c7d88a5617fb",
+          "seed": 314159
+        }
+      ],
+      "test_groups": [
+        "advio-09",
+        "advio-10",
+        "advio-17",
+        "advio-19",
+        "advio-23"
+      ]
+    }
+  ],
+  "formula": "prediction = physical endpoint height change + CNN residual. No gain fit.",
+  "gain": 1,
+  "held_view": "causal_0p75hz",
+  "primary_estimand": "mean_of_seed_metrics",
+  "ready_sha256": "f3c3ef202551efe543c914ae1abdddec643055c6f46ee8b8e59a516e4ec9a001",
+  "scalar_normalizer_views": [
+    "native",
+    "causal_0p5hz",
+    "causal_0p25hz"
+  ],
+  "scripts_sha256": {
+    "cnn_common": "4c57446e4ed3491fe95fe01dfdf0b4b43b82c7f3998cb19f646c9bddf92e87e8",
+    "cnn_imu": "4f75594f54de0198f9cae4eb096054e1c4fd91d33320fff4b98849239beab5dc",
+    "cnn_model": "36fd50ac6e4c0f20abc3aa20b4f5239ae3d7f5c201d111d9a7dbdafe6ac84922",
+    "fair_cnn": "4be38fb62a7f09d687421b2ef2a5099e65605599d98f4cb2967ab4583a19b140",
+    "holdout_eval": "a47ec6bd8cb99c40da72f1d8f934ac236cd7de0e6ced014c491828891876678c",
+    "holdout_train": "088b533479fb688c8df3459f909c1f5f36feb8970623b79fb9f15e21419cddcf",
+    "ppn_common": "2bb9b65d7c2c80929d3637b5881d6271439ecae1465f7ceff87488845b6bef06",
+    "ppn_features": "5892568ac3a9be0959af774715507c6cfe7c9be8cd3b69a7762665420cd6e2c1"
+  },
+  "secondary_estimand": "ensemble",
+  "selection": "inner native 16s sequence-macro RMSE",
+  "split_sha256": "2f4413579815f4a5ed3769a98ff0df63d561246c38cb430b5ba8d343fb466012",
+  "training_views": [
+    "native",
+    "causal_0p5hz",
+    "causal_0p25hz",
+    "random_thinning"
+  ]
+}

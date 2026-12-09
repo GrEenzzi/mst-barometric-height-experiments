@@ -1,0 +1,7 @@
+{
+  "largest_physics_fusion_improvement": "advio-14",
+  "median_physics_fusion_improvement": "advio-08",
+  "largest_physics_fusion_degradation": "advio-03",
+  "largest_valid_vertical_range": "advio-07",
+  "tracking_failure_stress_advio_23": "advio-23"
+}

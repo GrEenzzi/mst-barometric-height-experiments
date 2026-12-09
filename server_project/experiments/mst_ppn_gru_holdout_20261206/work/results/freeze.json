@@ -1,0 +1,203 @@
+{
+  "archived_cnn_feature_builder_sha256": "a47ec6bd8cb99c40da72f1d8f934ac236cd7de0e6ced014c491828891876678c",
+  "beta": 1.0,
+  "bootstrap": {
+    "draws": 10000,
+    "limits": [
+      0.025,
+      0.975
+    ],
+    "multiplicity_adjustment": false,
+    "resampling_unit": "complete sequence",
+    "seed": 1100314
+  },
+  "checkpoint_selection": "native 16-s inner-validation pooled RMSE, as in original PPN holdout",
+  "code_sha256": {
+    "dataset_interval_sequence.py": "4f75594f54de0198f9cae4eb096054e1c4fd91d33320fff4b98849239beab5dc",
+    "gru_ppn.py": "7d7c0aab4865df05244865181b833b2341331e8d423ce863a76109da4b40f3bf",
+    "gru_train.py": "279fdb2b80da2f6be80c3b844ca6c32dbae33d026cb38a99f4dfe028f4c032db",
+    "imu_inputs.py": "4785d1105a90c2216a3c006b90ec1b9fbc188e46aba33ea21471846c75a24b5e",
+    "models.py": "3bf1a2276676745e75b497fae9f18d0aba62e22c0199fe5ff917924183a86513",
+    "temporal_eval.py": "f227eac48da77afadcdce418d315244af85786ec46913ddcb213d193a069b8ef",
+    "train_window.py": "228c238588aae00d76f652347080b565ea3320b831ed8c295b243a5708545cac",
+    "window_data.py": "5892568ac3a9be0959af774715507c6cfe7c9be8cd3b69a7762665420cd6e2c1"
+  },
+  "duration_s": 16,
+  "folds": [
+    {
+      "id": "advio_outer_0",
+      "imu_normalizer_sha256": "94a614d397c645fa3b86943b2a6d2754cd28b1930deb62f53ee2053b751bffd0",
+      "number": 0,
+      "runs": [
+        {
+          "checkpoint_sha256": "eb2e5a53970da1eb52b7c209b573b2ceae5d445fb5351a47d10ed2c80ec260ae",
+          "complete_sha256": "f0efee331ae90129df4b47c9bd8a38408cb74967ea7936d3522b7ba25b967315",
+          "seed": 260730
+        },
+        {
+          "checkpoint_sha256": "83d1a2d406eb0e7a998da90729e9d9a16805b8a3fe001ecb757ee783e430f726",
+          "complete_sha256": "046ffcfb3fe7dd297a318b6980bacb2e567a6773c9a9daa93a701384b52c88ab",
+          "seed": 20260731
+        },
+        {
+          "checkpoint_sha256": "2ea974812ed6edc078e3f3f91068c274e0c51f0b4b39861c06c9287adf1c93d1",
+          "complete_sha256": "4e77e5cff4a9e07d16322d5d63dcc519192a894e1afe986c444b5ee2adac5f85",
+          "seed": 314159
+        }
+      ],
+      "scalar_normalizer_sha256": "fc2a423534a58a0c44490dc6932c49322cb8d472da132afc048a9984a937cf85",
+      "test_groups": [
+        "advio-01",
+        "advio-05",
+        "advio-15",
+        "advio-22"
+      ]
+    },
+    {
+      "id": "advio_outer_1",
+      "imu_normalizer_sha256": "9463c0075a69352df334ddff9ee54c0737da3bd1ba5077cbe402333b3f7fcd53",
+      "number": 1,
+      "runs": [
+        {
+          "checkpoint_sha256": "7353d26dd025716726177f7aaf7f8a25cf65545733ba2296a88c6dcfe8a6a608",
+          "complete_sha256": "6731b0d002d4bf3ea271438f664d7da084c1e0ce3874d399f5f5646631f4c75d",
+          "seed": 260730
+        },
+        {
+          "checkpoint_sha256": "fc091889e129d1bfa0be8bdb3157d4bb997a1ae41e0c90fc02723de44ae8d663",
+          "complete_sha256": "919456109a162914ec40c639aa55db22d47f1b173791bc26ff76865705ff7c90",
+          "seed": 20260731
+        },
+        {
+          "checkpoint_sha256": "ee21838ba518566e6c83d3ec0bf905732430f2c690fd6dc2b27465f4ceda8193",
+          "complete_sha256": "266f1abcc4d1a57d54d12ec80e06b01c04198ff4c6228cc28148f6a042041aec",
+          "seed": 314159
+        }
+      ],
+      "scalar_normalizer_sha256": "eed557fc9d383474c0117c768f6e7130eea1d649a4ce5a39affb4ff5974e5bfe",
+      "test_groups": [
+        "advio-04",
+        "advio-06",
+        "advio-14",
+        "advio-20"
+      ]
+    },
+    {
+      "id": "advio_outer_2",
+      "imu_normalizer_sha256": "4ddf68c63682880ecb5eb4b9527065b0f1a1b495d5abe0819e9449955f9a68d1",
+      "number": 2,
+      "runs": [
+        {
+          "checkpoint_sha256": "6e193e3d798d633adcaabd537b9a7f79a5221bd59532a79c864fc04031560158",
+          "complete_sha256": "ad22bdaee1320c5566e42dc9112136f52802137dc601c5850110413e9a823696",
+          "seed": 260730
+        },
+        {
+          "checkpoint_sha256": "16cf3b84152b95d4abd519202ff0931810c9509398ee39433581a372ca78e5d6",
+          "complete_sha256": "d8a0a947533f5db826fb5aeb71a6c26276c6ee89d64632e76234e222d6615b4e",
+          "seed": 20260731
+        },
+        {
+          "checkpoint_sha256": "a9be0538d487dfa76f76fd399fe7ba46695fd500e523bd7b6f862903b771e258",
+          "complete_sha256": "7a204c8e8883361a79fe62b0e31a596a1f0d9afcc03ca496a7dc7f97f84b9e74",
+          "seed": 314159
+        }
+      ],
+      "scalar_normalizer_sha256": "1c0b8fc6e732fbcd469ce456a80f6b87df3653efa40e1de802ac42b7b5a990b1",
+      "test_groups": [
+        "advio-02",
+        "advio-07",
+        "advio-12",
+        "advio-13",
+        "advio-21"
+      ]
+    },
+    {
+      "id": "advio_outer_3",
+      "imu_normalizer_sha256": "f4a3aac7df000c07ecd262d74cd157a3b4c85df3be5796058a33c5d24ef25e70",
+      "number": 3,
+      "runs": [
+        {
+          "checkpoint_sha256": "8094937daef26fac56a72b6b05345b8d976abc5ea62ef0c6bc7fbcd5bcb721a1",
+          "complete_sha256": "346f3949b9653e8647eaebe3dfa6fcd327eaf6d51cc344c12ade33cf62b00444",
+          "seed": 260730
+        },
+        {
+          "checkpoint_sha256": "c6dd7c7677ea4180b2084c97bec10ae5d841bf364765df6b5fd4a82a54a26cc4",
+          "complete_sha256": "f181148015683ae0c936711190f55f28f94714dce1a1a78cc929f7cdf31e434c",
+          "seed": 20260731
+        },
+        {
+          "checkpoint_sha256": "d12c2468a9bdded2124ef2ae0d74b4f28fac3721b85de28df770890040ee623f",
+          "complete_sha256": "95f6219e4361836fd12ba547f6b797d57cd31f5b425b42dcfbaba73bf8fae04c",
+          "seed": 314159
+        }
+      ],
+      "scalar_normalizer_sha256": "95fee2ab24581b91d4cb8df1d957e6289c434473d261993eca0228269f61b7bd",
+      "test_groups": [
+        "advio-03",
+        "advio-08",
+        "advio-11",
+        "advio-16",
+        "advio-18"
+      ]
+    },
+    {
+      "id": "advio_outer_4",
+      "imu_normalizer_sha256": "51553a39e6a7e682498b3d8e17e485bd8a8524ccc27059fdcc9bd87eb5a15ff6",
+      "number": 4,
+      "runs": [
+        {
+          "checkpoint_sha256": "ea5e63e5f77c70ee3d4eea9ade8d6c8b181b0273efa417468e444b289f04b341",
+          "complete_sha256": "81f83d0414d634b296afc1f7be4c6c6aa4d251b3dc6fae56de162c95a37ed61e",
+          "seed": 260730
+        },
+        {
+          "checkpoint_sha256": "6fa3bab4d9b60562c0d8eb0e1bb5312d4631b32f134989e6b6755fb348e76db5",
+          "complete_sha256": "092bfe9340d938e095aa357943ff92c13ee94de15b5fda7d07dbbcb25fd2b594",
+          "seed": 20260731
+        },
+        {
+          "checkpoint_sha256": "e45146ff4760874a4516b6d3cdfdfbc27d37e8974be8ba75e323a9462de4619f",
+          "complete_sha256": "ab8677ba097f9168848d6d6f88da67767545867217b2b6a989cd24f300a0d6cf",
+          "seed": 314159
+        }
+      ],
+      "scalar_normalizer_sha256": "783d1a4eec9da7a79426fbcbc11ed4fc9f21e24bd729323d23145cd90e19f297",
+      "test_groups": [
+        "advio-09",
+        "advio-10",
+        "advio-17",
+        "advio-19",
+        "advio-23"
+      ]
+    }
+  ],
+  "freeze_before_any_new_test_inputs": true,
+  "historical_comparator_sha256": {
+    "paired_per_sequence.csv": "52b45fb795e9c2c2cbe23e0ebcefb14c63bd87ee4da2d01896bc029a71f71079",
+    "paired_summary.csv": "176159ff3c602f5aeefa9bb4875940ff1832f64677ef6d547b0be0b79e15ba5d",
+    "scored_windows.parquet": "a38af108e850184f7e42fa581d544c6d14f32db3c6976594c3e3a51606254ff7"
+  },
+  "normalizer_views": [
+    "native",
+    "causal_0p5hz",
+    "causal_0p25hz"
+  ],
+  "primary": "mean_of_seed_metrics",
+  "secondary": "ensemble",
+  "seeds": [
+    260730,
+    20260731,
+    314159
+  ],
+  "split_sha256": "2f4413579815f4a5ed3769a98ff0df63d561246c38cb430b5ba8d343fb466012",
+  "study": "single-layer 6-to-8 GRU appended to 34-scalar PPN-Affine",
+  "train_views": [
+    "native",
+    "causal_0p5hz",
+    "causal_0p25hz",
+    "random_thinning"
+  ],
+  "withheld_rule": "causal_0p75hz"
+}

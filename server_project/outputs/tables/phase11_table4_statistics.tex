@@ -1,0 +1,13 @@
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+comparison & mean_difference & median_difference & bootstrap_ci_low & bootstrap_ci_high & wilcoxon_pvalue & holm_adjusted_pvalue & rank_biserial & improved_count & equal_count & worse_count \\
+\midrule
+VIO-only vs fixed physics/static fusion & -0.3805 & -0.1440 & -0.6635 & -0.1554 & 0.0011 & 0.0076 & -0.7549 & 18 & 0 & 4 \\
+fixed physics/static vs Barometer MLP/static & 0.0692 & 0.0065 & -0.1297 & 0.2821 & 0.5446 & 1.0000 & 0.1542 & 11 & 0 & 11 \\
+fixed physics/static vs Full/static & 0.0732 & 0.0042 & -0.1250 & 0.3576 & 1.0000 & 1.0000 & -0.0040 & 9 & 0 & 13 \\
+Full static vs Full dynamic covariance & 0.0470 & 0.0447 & 0.0201 & 0.0729 & 0.0032 & 0.0184 & 0.6917 & 5 & 0 & 17 \\
+Full dynamic vs shuffled covariance & 0.0067 & 0.0098 & -0.0481 & 0.0517 & 0.1465 & 0.4396 & 0.3597 & 8 & 0 & 14 \\
+fixed physics height vs Barometer MLP height & -0.0068 & -0.0046 & -0.0106 & -0.0031 & 0.0035 & 0.0184 & -0.6739 & 17 & 0 & 6 \\
+direct residual vs bounded residual-rate & 0.0041 & 0.0039 & 0.0017 & 0.0066 & 0.0031 & 0.0184 & 0.6812 & 5 & 0 & 18 \\
+\bottomrule
+\end{tabular}

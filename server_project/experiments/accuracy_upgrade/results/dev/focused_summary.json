@@ -1,0 +1,17 @@
+{
+  "complete": true,
+  "outer_test_loaded": false,
+  "perfloc_loaded": false,
+  "primary_learned_candidate": "ppn_affine",
+  "secondary_learned_candidate": "ppn_teff",
+  "selected_loss_sets": {
+    "ppn_affine": "L0",
+    "ppn_teff": "L8",
+    "w_e2e": "L2"
+  },
+  "top3_screening_models": [
+    "w_e2e",
+    "ppn_affine",
+    "ppn_teff"
+  ]
+}

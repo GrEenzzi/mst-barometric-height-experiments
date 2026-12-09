@@ -1,0 +1,21 @@
+phase: 11.5
+name: external_replication
+required_start_commit: b34d42b3e14b5fbdb4b116ae2e257c3c4550c1cd
+source_domain: advio
+target_domain: ipin2025-track3
+stage_a:
+  target_blind: true
+  stop_if_not_eligible: true
+stage_b:
+  allowed_verdicts: [Full Eligible, Limited Eligible]
+  target_fit_allowed: false
+  checkpoint_selection_allowed: false
+  threshold_selection_allowed: false
+  normalizer_fit_allowed: false
+sampling_rate_hz: [native, 0.5, 1.0, 2.0, 5.0, 10.0]
+sampling_strategies:
+  - causal_last_observation
+  - causal_interval_aggregation
+negative_transfer_threshold_fraction: 0.10
+frozen_source_seeds: [260730, 20260731, 314159]
+

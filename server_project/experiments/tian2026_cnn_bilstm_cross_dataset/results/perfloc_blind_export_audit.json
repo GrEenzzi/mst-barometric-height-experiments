@@ -1,0 +1,76 @@
+{
+  "aggregation": "equal arithmetic mean of 15 source predictions",
+  "blind_sha256": "e2e5269467b11c802ec4342a688606ad8e296883005694aea6541df2660d8ba0",
+  "reference_file_opened": false,
+  "reference_value_loaded": false,
+  "rows": 388,
+  "runs": [
+    "perfloc-additional-as4-2017101603",
+    "perfloc-additional-as4-2017111601",
+    "perfloc-additional-as5-2017111702",
+    "perfloc-additional-as5-2017111703"
+  ],
+  "source_models": [
+    {
+      "fold": 0,
+      "seed": 260730
+    },
+    {
+      "fold": 0,
+      "seed": 20260731
+    },
+    {
+      "fold": 0,
+      "seed": 314159
+    },
+    {
+      "fold": 1,
+      "seed": 260730
+    },
+    {
+      "fold": 1,
+      "seed": 20260731
+    },
+    {
+      "fold": 1,
+      "seed": 314159
+    },
+    {
+      "fold": 2,
+      "seed": 260730
+    },
+    {
+      "fold": 2,
+      "seed": 20260731
+    },
+    {
+      "fold": 2,
+      "seed": 314159
+    },
+    {
+      "fold": 3,
+      "seed": 260730
+    },
+    {
+      "fold": 3,
+      "seed": 20260731
+    },
+    {
+      "fold": 3,
+      "seed": 314159
+    },
+    {
+      "fold": 4,
+      "seed": 260730
+    },
+    {
+      "fold": 4,
+      "seed": 20260731
+    },
+    {
+      "fold": 4,
+      "seed": 314159
+    }
+  ],
+  "unique_intervals": 388
+}

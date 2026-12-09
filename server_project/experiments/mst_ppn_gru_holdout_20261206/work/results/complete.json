@@ -1,0 +1,37 @@
+{
+  "beta": 1.0,
+  "file_sha256": {
+    "blind_paired_predictions.parquet": "b940cdad8127b1f8297aa77b803bb1b75ab3fe88849b4e28c55b74ba6923697d",
+    "blind_receipt.json": "1270ea99987b5ed45e70804ead01e8cf7176da6041bd27a6ab806f58b292c83c",
+    "freeze.json": "f20d5f1374b1fcf6eb79eef933329419fa6028582c98c9e59373237efb2ff94c",
+    "paired_per_sequence.csv": "11b5bc94d5637c0751ad870568c773c3067859dbab5b4b2b73f68fa404e4f7c0",
+    "paired_summary.csv": "c2cc6da089750613ccc60ae0d9776ef4035d6846ffe346dd372a735e6612b8b3",
+    "scored_windows.parquet": "f30ab552987da1a28a696e911a40fd49051b82c950d0929749614201951174a7"
+  },
+  "historical_comparator_sha256": {
+    "paired_per_sequence.csv": "52b45fb795e9c2c2cbe23e0ebcefb14c63bd87ee4da2d01896bc029a71f71079",
+    "paired_summary.csv": "176159ff3c602f5aeefa9bb4875940ff1832f64677ef6d547b0be0b79e15ba5d",
+    "scored_windows.parquet": "a38af108e850184f7e42fa581d544c6d14f32db3c6976594c3e3a51606254ff7"
+  },
+  "n_checkpoints": 15,
+  "n_intervals_per_seed": 3257,
+  "n_sequences": 23,
+  "n_window_seed_pairs": 9771,
+  "native_label_sha256": {
+    "0": "f44e70dbbdef97330fc80bf22333d1524aa2de56b8c22cabb8e975c5e348a125",
+    "1": "64f0ec7242c453a6ef5d82698ed3ef559aefcb28a603a0ca5dd5643a8d2abe35",
+    "2": "257145368edabe2dc7a0e0cbd4292394a2d9ca7954c3582efc1402ee196015f6",
+    "3": "5c45fd1a980fd43b93b8664a91332d2d4a9c4ba2c0822a8dccedfdd8a3f24577",
+    "4": "e5964c025a7a20fc268f40d2694627e833eabf28c890105f1f97d598c4aebbf2"
+  },
+  "paired_comparisons": "GRU minus original PPN or CNN in metres; negative RMSE and absolute change contrasts favour GRU.",
+  "primary": "mean_of_seed_metrics",
+  "prior_test_access": true,
+  "reproduced_all_legacy_sequence_and_summary_scores": true,
+  "secondary": "ensemble",
+  "seeds": [
+    260730,
+    20260731,
+    314159
+  ]
+}

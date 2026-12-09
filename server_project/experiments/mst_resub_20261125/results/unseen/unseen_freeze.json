@@ -1,0 +1,451 @@
+{
+  "bootstrap": {
+    "draws": 10000,
+    "seed": 1100314,
+    "unit": "complete sequence"
+  },
+  "evaluator_sha256": "36213c099437441163069dc870c22e8259c97b2ab4252f0ca63fbb5af09ccc45",
+  "folders": [
+    {
+      "fold": 0,
+      "native_validation_sequence_macro_rmse_by_beta": {
+        "0.25": 0.46507003311116224,
+        "0.5": 0.45306907111633243,
+        "0.75": 0.4440135716335667,
+        "1.0": 0.4387441332281835
+      },
+      "sensitivity_beta": 1.0,
+      "training": [
+        {
+          "checkpoint_selection_view": "native",
+          "checkpoint_sha256": "271e27e9ba33d15bcbc5093dbc6a0a55b241f08b8aeb10822c73026257ff7fa5",
+          "config_source_sha256": "9851bfbbd35493c1217007cdf4fbda333e51c6246f7687faee2be2ba08039ad1",
+          "fold": 0,
+          "normalizer_sha256": "fc2a423534a58a0c44490dc6932c49322cb8d472da132afc048a9984a937cf85",
+          "normalizer_views": [
+            "native",
+            "causal_0p5hz",
+            "causal_0p25hz"
+          ],
+          "outer_test_access": false,
+          "perfloc_access": false,
+          "prepare_sha256": "043e3df090d1c8c5e447f207a2d6a8a8b22144ef48ca25111659eb88b75c7b10",
+          "seed": 260730,
+          "split_sha256": "2f4413579815f4a5ed3769a98ff0df63d561246c38cb430b5ba8d343fb466012",
+          "trainer_sha256": "228c238588aae00d76f652347080b565ea3320b831ed8c295b243a5708545cac",
+          "training_views": [
+            "native",
+            "causal_0p5hz",
+            "causal_0p25hz",
+            "random_thinning"
+          ],
+          "validation_prediction_sha256": "be59a1ea4a153476926a17286511c23e285536cc3049289b2bb5e430cd7dc257"
+        },
+        {
+          "checkpoint_selection_view": "native",
+          "checkpoint_sha256": "73058dd18f264acbd2aa577aebf53a8c04350364a661f8d2555b1bc36f09bef6",
+          "config_source_sha256": "9851bfbbd35493c1217007cdf4fbda333e51c6246f7687faee2be2ba08039ad1",
+          "fold": 0,
+          "normalizer_sha256": "fc2a423534a58a0c44490dc6932c49322cb8d472da132afc048a9984a937cf85",
+          "normalizer_views": [
+            "native",
+            "causal_0p5hz",
+            "causal_0p25hz"
+          ],
+          "outer_test_access": false,
+          "perfloc_access": false,
+          "prepare_sha256": "043e3df090d1c8c5e447f207a2d6a8a8b22144ef48ca25111659eb88b75c7b10",
+          "seed": 20260731,
+          "split_sha256": "2f4413579815f4a5ed3769a98ff0df63d561246c38cb430b5ba8d343fb466012",
+          "trainer_sha256": "228c238588aae00d76f652347080b565ea3320b831ed8c295b243a5708545cac",
+          "training_views": [
+            "native",
+            "causal_0p5hz",
+            "causal_0p25hz",
+            "random_thinning"
+          ],
+          "validation_prediction_sha256": "caff6a8633fe69c5201f72bdac71f3ef766fcee3748db34c8f8c5294857bfd2b"
+        },
+        {
+          "checkpoint_selection_view": "native",
+          "checkpoint_sha256": "563db26a406f5cff58fd057ae77bd21d05d7b51f740ff00916f3ed75db8fa2f5",
+          "config_source_sha256": "9851bfbbd35493c1217007cdf4fbda333e51c6246f7687faee2be2ba08039ad1",
+          "fold": 0,
+          "normalizer_sha256": "fc2a423534a58a0c44490dc6932c49322cb8d472da132afc048a9984a937cf85",
+          "normalizer_views": [
+            "native",
+            "causal_0p5hz",
+            "causal_0p25hz"
+          ],
+          "outer_test_access": false,
+          "perfloc_access": false,
+          "prepare_sha256": "043e3df090d1c8c5e447f207a2d6a8a8b22144ef48ca25111659eb88b75c7b10",
+          "seed": 314159,
+          "split_sha256": "2f4413579815f4a5ed3769a98ff0df63d561246c38cb430b5ba8d343fb466012",
+          "trainer_sha256": "228c238588aae00d76f652347080b565ea3320b831ed8c295b243a5708545cac",
+          "training_views": [
+            "native",
+            "causal_0p5hz",
+            "causal_0p25hz",
+            "random_thinning"
+          ],
+          "validation_prediction_sha256": "6bbe37cfa6fb6ead4a4da800456fdab8c289fb6bd3cc3d5d8fce849e92ae85fa"
+        }
+      ]
+    },
+    {
+      "fold": 1,
+      "native_validation_sequence_macro_rmse_by_beta": {
+        "0.25": 0.4005034799572922,
+        "0.5": 0.35865521979103027,
+        "0.75": 0.32306812550661185,
+        "1.0": 0.2991070020708973
+      },
+      "sensitivity_beta": 1.0,
+      "training": [
+        {
+          "checkpoint_selection_view": "native",
+          "checkpoint_sha256": "e12345ef830dd481f53ce601aab833e6ae730d02bd101adad2ada975a871f5be",
+          "config_source_sha256": "9851bfbbd35493c1217007cdf4fbda333e51c6246f7687faee2be2ba08039ad1",
+          "fold": 1,
+          "normalizer_sha256": "eed557fc9d383474c0117c768f6e7130eea1d649a4ce5a39affb4ff5974e5bfe",
+          "normalizer_views": [
+            "native",
+            "causal_0p5hz",
+            "causal_0p25hz"
+          ],
+          "outer_test_access": false,
+          "perfloc_access": false,
+          "prepare_sha256": "91ddff9f0d977d888c4361a722e921e96165aee83a398c27b98a7b9041c98c44",
+          "seed": 260730,
+          "split_sha256": "2f4413579815f4a5ed3769a98ff0df63d561246c38cb430b5ba8d343fb466012",
+          "trainer_sha256": "228c238588aae00d76f652347080b565ea3320b831ed8c295b243a5708545cac",
+          "training_views": [
+            "native",
+            "causal_0p5hz",
+            "causal_0p25hz",
+            "random_thinning"
+          ],
+          "validation_prediction_sha256": "c2c7aedd6a0b5bc140a59f155794060610fff667ca530c1009daf65b0aa49fa3"
+        },
+        {
+          "checkpoint_selection_view": "native",
+          "checkpoint_sha256": "6ecb590920ab9f2a1c98667de9b566e6df9721c5db95e77be7e80372790a9fad",
+          "config_source_sha256": "9851bfbbd35493c1217007cdf4fbda333e51c6246f7687faee2be2ba08039ad1",
+          "fold": 1,
+          "normalizer_sha256": "eed557fc9d383474c0117c768f6e7130eea1d649a4ce5a39affb4ff5974e5bfe",
+          "normalizer_views": [
+            "native",
+            "causal_0p5hz",
+            "causal_0p25hz"
+          ],
+          "outer_test_access": false,
+          "perfloc_access": false,
+          "prepare_sha256": "91ddff9f0d977d888c4361a722e921e96165aee83a398c27b98a7b9041c98c44",
+          "seed": 20260731,
+          "split_sha256": "2f4413579815f4a5ed3769a98ff0df63d561246c38cb430b5ba8d343fb466012",
+          "trainer_sha256": "228c238588aae00d76f652347080b565ea3320b831ed8c295b243a5708545cac",
+          "training_views": [
+            "native",
+            "causal_0p5hz",
+            "causal_0p25hz",
+            "random_thinning"
+          ],
+          "validation_prediction_sha256": "685bae3ef545abfa4c22777c335140fd932c12293f6eedb1cbfdf3409d81795d"
+        },
+        {
+          "checkpoint_selection_view": "native",
+          "checkpoint_sha256": "fb351948691d43d3ac59bc7870522d2ecfd48da6f2c86fdb0d555e44147be63f",
+          "config_source_sha256": "9851bfbbd35493c1217007cdf4fbda333e51c6246f7687faee2be2ba08039ad1",
+          "fold": 1,
+          "normalizer_sha256": "eed557fc9d383474c0117c768f6e7130eea1d649a4ce5a39affb4ff5974e5bfe",
+          "normalizer_views": [
+            "native",
+            "causal_0p5hz",
+            "causal_0p25hz"
+          ],
+          "outer_test_access": false,
+          "perfloc_access": false,
+          "prepare_sha256": "91ddff9f0d977d888c4361a722e921e96165aee83a398c27b98a7b9041c98c44",
+          "seed": 314159,
+          "split_sha256": "2f4413579815f4a5ed3769a98ff0df63d561246c38cb430b5ba8d343fb466012",
+          "trainer_sha256": "228c238588aae00d76f652347080b565ea3320b831ed8c295b243a5708545cac",
+          "training_views": [
+            "native",
+            "causal_0p5hz",
+            "causal_0p25hz",
+            "random_thinning"
+          ],
+          "validation_prediction_sha256": "f2e6edefd55fbd9c6f296b56c53a045f6b86024581bd608a0688ea4c1b291794"
+        }
+      ]
+    },
+    {
+      "fold": 2,
+      "native_validation_sequence_macro_rmse_by_beta": {
+        "0.25": 0.43422720643219204,
+        "0.5": 0.41481504337282027,
+        "0.75": 0.40133455591672734,
+        "1.0": 0.39393151152213063
+      },
+      "sensitivity_beta": 1.0,
+      "training": [
+        {
+          "checkpoint_selection_view": "native",
+          "checkpoint_sha256": "47bf5bea0ec0045de2acea685b6a32b890b9c6b54f0d085bba68fd6f4274b0b7",
+          "config_source_sha256": "9851bfbbd35493c1217007cdf4fbda333e51c6246f7687faee2be2ba08039ad1",
+          "fold": 2,
+          "normalizer_sha256": "1c0b8fc6e732fbcd469ce456a80f6b87df3653efa40e1de802ac42b7b5a990b1",
+          "normalizer_views": [
+            "native",
+            "causal_0p5hz",
+            "causal_0p25hz"
+          ],
+          "outer_test_access": false,
+          "perfloc_access": false,
+          "prepare_sha256": "5756010e282e3518462d730b0312c652c2e1fb18019dda19de43697dd9225948",
+          "seed": 260730,
+          "split_sha256": "2f4413579815f4a5ed3769a98ff0df63d561246c38cb430b5ba8d343fb466012",
+          "trainer_sha256": "228c238588aae00d76f652347080b565ea3320b831ed8c295b243a5708545cac",
+          "training_views": [
+            "native",
+            "causal_0p5hz",
+            "causal_0p25hz",
+            "random_thinning"
+          ],
+          "validation_prediction_sha256": "2d3a5a9c6976fe2e45244950e2de579a0be1b64accb83520f00f82bc7a189265"
+        },
+        {
+          "checkpoint_selection_view": "native",
+          "checkpoint_sha256": "7caeeec13a1a39aa03c7dfba995300be56f448f60684823c9104f12d88ed6fe7",
+          "config_source_sha256": "9851bfbbd35493c1217007cdf4fbda333e51c6246f7687faee2be2ba08039ad1",
+          "fold": 2,
+          "normalizer_sha256": "1c0b8fc6e732fbcd469ce456a80f6b87df3653efa40e1de802ac42b7b5a990b1",
+          "normalizer_views": [
+            "native",
+            "causal_0p5hz",
+            "causal_0p25hz"
+          ],
+          "outer_test_access": false,
+          "perfloc_access": false,
+          "prepare_sha256": "5756010e282e3518462d730b0312c652c2e1fb18019dda19de43697dd9225948",
+          "seed": 20260731,
+          "split_sha256": "2f4413579815f4a5ed3769a98ff0df63d561246c38cb430b5ba8d343fb466012",
+          "trainer_sha256": "228c238588aae00d76f652347080b565ea3320b831ed8c295b243a5708545cac",
+          "training_views": [
+            "native",
+            "causal_0p5hz",
+            "causal_0p25hz",
+            "random_thinning"
+          ],
+          "validation_prediction_sha256": "226c1b611cd3a3f7d776d64a337728d56354db1f50748c3560e48e3967e0ded5"
+        },
+        {
+          "checkpoint_selection_view": "native",
+          "checkpoint_sha256": "3590b36b74ceeb938cdda1623aa6b30faf8b77038fc14ae2a2f7f5852cf56bc3",
+          "config_source_sha256": "9851bfbbd35493c1217007cdf4fbda333e51c6246f7687faee2be2ba08039ad1",
+          "fold": 2,
+          "normalizer_sha256": "1c0b8fc6e732fbcd469ce456a80f6b87df3653efa40e1de802ac42b7b5a990b1",
+          "normalizer_views": [
+            "native",
+            "causal_0p5hz",
+            "causal_0p25hz"
+          ],
+          "outer_test_access": false,
+          "perfloc_access": false,
+          "prepare_sha256": "5756010e282e3518462d730b0312c652c2e1fb18019dda19de43697dd9225948",
+          "seed": 314159,
+          "split_sha256": "2f4413579815f4a5ed3769a98ff0df63d561246c38cb430b5ba8d343fb466012",
+          "trainer_sha256": "228c238588aae00d76f652347080b565ea3320b831ed8c295b243a5708545cac",
+          "training_views": [
+            "native",
+            "causal_0p5hz",
+            "causal_0p25hz",
+            "random_thinning"
+          ],
+          "validation_prediction_sha256": "87997264bf0852d0459aa2be3e2755a15d239e407e392752784f3c561d43464c"
+        }
+      ]
+    },
+    {
+      "fold": 3,
+      "native_validation_sequence_macro_rmse_by_beta": {
+        "0.25": 0.36718059468368935,
+        "0.5": 0.34525554849518647,
+        "0.75": 0.3272794076773464,
+        "1.0": 0.31347836922251326
+      },
+      "sensitivity_beta": 1.0,
+      "training": [
+        {
+          "checkpoint_selection_view": "native",
+          "checkpoint_sha256": "f663e3826b0cd96ba29d6a6533629a27e233280dd182264b061811b2cb9f121c",
+          "config_source_sha256": "9851bfbbd35493c1217007cdf4fbda333e51c6246f7687faee2be2ba08039ad1",
+          "fold": 3,
+          "normalizer_sha256": "95fee2ab24581b91d4cb8df1d957e6289c434473d261993eca0228269f61b7bd",
+          "normalizer_views": [
+            "native",
+            "causal_0p5hz",
+            "causal_0p25hz"
+          ],
+          "outer_test_access": false,
+          "perfloc_access": false,
+          "prepare_sha256": "48fb6fef287ac5bd10e91edf607874c1aa08b161e58af412ed5d3066f4489b8f",
+          "seed": 260730,
+          "split_sha256": "2f4413579815f4a5ed3769a98ff0df63d561246c38cb430b5ba8d343fb466012",
+          "trainer_sha256": "228c238588aae00d76f652347080b565ea3320b831ed8c295b243a5708545cac",
+          "training_views": [
+            "native",
+            "causal_0p5hz",
+            "causal_0p25hz",
+            "random_thinning"
+          ],
+          "validation_prediction_sha256": "1746c8838e6846caf17aa9db71b0c19fc6dd1301118f0e773ec3ef90ed7f5fa0"
+        },
+        {
+          "checkpoint_selection_view": "native",
+          "checkpoint_sha256": "dfacd1e1312ddb3cea52afad64a76fc85a2674d6e10aca2eee571b0028abbdeb",
+          "config_source_sha256": "9851bfbbd35493c1217007cdf4fbda333e51c6246f7687faee2be2ba08039ad1",
+          "fold": 3,
+          "normalizer_sha256": "95fee2ab24581b91d4cb8df1d957e6289c434473d261993eca0228269f61b7bd",
+          "normalizer_views": [
+            "native",
+            "causal_0p5hz",
+            "causal_0p25hz"
+          ],
+          "outer_test_access": false,
+          "perfloc_access": false,
+          "prepare_sha256": "48fb6fef287ac5bd10e91edf607874c1aa08b161e58af412ed5d3066f4489b8f",
+          "seed": 20260731,
+          "split_sha256": "2f4413579815f4a5ed3769a98ff0df63d561246c38cb430b5ba8d343fb466012",
+          "trainer_sha256": "228c238588aae00d76f652347080b565ea3320b831ed8c295b243a5708545cac",
+          "training_views": [
+            "native",
+            "causal_0p5hz",
+            "causal_0p25hz",
+            "random_thinning"
+          ],
+          "validation_prediction_sha256": "027bd22533947feaccaf105a234673afee0cf3ff105328577d7476bbbbbfbbf7"
+        },
+        {
+          "checkpoint_selection_view": "native",
+          "checkpoint_sha256": "f2aea0d37567d109c2ea208c1e943dcf8c1eea9c1f1264ef20b9a44d5d611566",
+          "config_source_sha256": "9851bfbbd35493c1217007cdf4fbda333e51c6246f7687faee2be2ba08039ad1",
+          "fold": 3,
+          "normalizer_sha256": "95fee2ab24581b91d4cb8df1d957e6289c434473d261993eca0228269f61b7bd",
+          "normalizer_views": [
+            "native",
+            "causal_0p5hz",
+            "causal_0p25hz"
+          ],
+          "outer_test_access": false,
+          "perfloc_access": false,
+          "prepare_sha256": "48fb6fef287ac5bd10e91edf607874c1aa08b161e58af412ed5d3066f4489b8f",
+          "seed": 314159,
+          "split_sha256": "2f4413579815f4a5ed3769a98ff0df63d561246c38cb430b5ba8d343fb466012",
+          "trainer_sha256": "228c238588aae00d76f652347080b565ea3320b831ed8c295b243a5708545cac",
+          "training_views": [
+            "native",
+            "causal_0p5hz",
+            "causal_0p25hz",
+            "random_thinning"
+          ],
+          "validation_prediction_sha256": "9c362db4ae513fd3994365b54cfa3bea2815f76be84b97936fc24149f76c49de"
+        }
+      ]
+    },
+    {
+      "fold": 4,
+      "native_validation_sequence_macro_rmse_by_beta": {
+        "0.25": 0.3008397148812515,
+        "0.5": 0.28215190936434686,
+        "0.75": 0.2680546702087207,
+        "1.0": 0.25910908645493536
+      },
+      "sensitivity_beta": 1.0,
+      "training": [
+        {
+          "checkpoint_selection_view": "native",
+          "checkpoint_sha256": "25411d935ed6953c9f46220bd76510709fd8b702ef69c8f9f4a1ddadefca0694",
+          "config_source_sha256": "9851bfbbd35493c1217007cdf4fbda333e51c6246f7687faee2be2ba08039ad1",
+          "fold": 4,
+          "normalizer_sha256": "783d1a4eec9da7a79426fbcbc11ed4fc9f21e24bd729323d23145cd90e19f297",
+          "normalizer_views": [
+            "native",
+            "causal_0p5hz",
+            "causal_0p25hz"
+          ],
+          "outer_test_access": false,
+          "perfloc_access": false,
+          "prepare_sha256": "d68da233cae13931b0c486d819e527a0ceec0b863b96a82230b2ed6812f46984",
+          "seed": 260730,
+          "split_sha256": "2f4413579815f4a5ed3769a98ff0df63d561246c38cb430b5ba8d343fb466012",
+          "trainer_sha256": "228c238588aae00d76f652347080b565ea3320b831ed8c295b243a5708545cac",
+          "training_views": [
+            "native",
+            "causal_0p5hz",
+            "causal_0p25hz",
+            "random_thinning"
+          ],
+          "validation_prediction_sha256": "c077e9c2657112d2c980990085f4900d86e8e0cf0ac188ee144f420fd485337e"
+        },
+        {
+          "checkpoint_selection_view": "native",
+          "checkpoint_sha256": "867eb4a2e620246592a674ae878d69ddb30d70c9e60b9195cb310cde32b9d6d6",
+          "config_source_sha256": "9851bfbbd35493c1217007cdf4fbda333e51c6246f7687faee2be2ba08039ad1",
+          "fold": 4,
+          "normalizer_sha256": "783d1a4eec9da7a79426fbcbc11ed4fc9f21e24bd729323d23145cd90e19f297",
+          "normalizer_views": [
+            "native",
+            "causal_0p5hz",
+            "causal_0p25hz"
+          ],
+          "outer_test_access": false,
+          "perfloc_access": false,
+          "prepare_sha256": "d68da233cae13931b0c486d819e527a0ceec0b863b96a82230b2ed6812f46984",
+          "seed": 20260731,
+          "split_sha256": "2f4413579815f4a5ed3769a98ff0df63d561246c38cb430b5ba8d343fb466012",
+          "trainer_sha256": "228c238588aae00d76f652347080b565ea3320b831ed8c295b243a5708545cac",
+          "training_views": [
+            "native",
+            "causal_0p5hz",
+            "causal_0p25hz",
+            "random_thinning"
+          ],
+          "validation_prediction_sha256": "85396df358e3ef172b8024d6f189c0886e032d2c6c8ea0ae11b53372fc5274fe"
+        },
+        {
+          "checkpoint_selection_view": "native",
+          "checkpoint_sha256": "1f2530ffdea0f7b61bbd158fb0bf0a1da951721a880b7cb96c4a39e888c471da",
+          "config_source_sha256": "9851bfbbd35493c1217007cdf4fbda333e51c6246f7687faee2be2ba08039ad1",
+          "fold": 4,
+          "normalizer_sha256": "783d1a4eec9da7a79426fbcbc11ed4fc9f21e24bd729323d23145cd90e19f297",
+          "normalizer_views": [
+            "native",
+            "causal_0p5hz",
+            "causal_0p25hz"
+          ],
+          "outer_test_access": false,
+          "perfloc_access": false,
+          "prepare_sha256": "d68da233cae13931b0c486d819e527a0ceec0b863b96a82230b2ed6812f46984",
+          "seed": 314159,
+          "split_sha256": "2f4413579815f4a5ed3769a98ff0df63d561246c38cb430b5ba8d343fb466012",
+          "trainer_sha256": "228c238588aae00d76f652347080b565ea3320b831ed8c295b243a5708545cac",
+          "training_views": [
+            "native",
+            "causal_0p5hz",
+            "causal_0p25hz",
+            "random_thinning"
+          ],
+          "validation_prediction_sha256": "8b97b9c33d251b224c40b12949844112ca2624b99db13c2004e4721348ec3b84"
+        }
+      ]
+    }
+  ],
+  "holdout": "causal_0p75hz",
+  "primary_beta": 1.0,
+  "primary_duration_s": 16,
+  "sampling_rule": "window-relative last observation per elapsed-time bin, both native endpoints retained",
+  "sensitivity_rule": "single gain per fold: lowest equally weighted native 16-s inner-validation sequence RMSE of 3-seed ensemble, then smaller beta",
+  "trainer_wrapper_sha256": "ff30101e559af96a274f1af413bf8385fdb24291f845ee29a61c30111004a7a2"
+}

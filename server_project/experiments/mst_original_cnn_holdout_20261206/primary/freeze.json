@@ -1,0 +1,235 @@
+{
+  "baseline_manifest_sha256": "7112496329f5469959edbbf173eff8cd24db6ddc80fea47ff69577555a4d9281",
+  "batch_size": 128,
+  "checkpoints": 15,
+  "created_utc": "2026-12-06T11:35:17.943232+00:00",
+  "deterministic_held_rate_hz": 0.75,
+  "epochs_trained": 0,
+  "folds": [
+    {
+      "fold_id": "advio_outer_0",
+      "group_column": "sequence_id",
+      "overlapping_intervals_inherit_group": true,
+      "test_groups": [
+        "advio-01",
+        "advio-05",
+        "advio-15",
+        "advio-22"
+      ],
+      "train_groups": [
+        "advio-02",
+        "advio-03",
+        "advio-07",
+        "advio-08",
+        "advio-09",
+        "advio-10",
+        "advio-11",
+        "advio-12",
+        "advio-13",
+        "advio-16",
+        "advio-17",
+        "advio-18",
+        "advio-19",
+        "advio-21",
+        "advio-23"
+      ],
+      "validation_groups": [
+        "advio-04",
+        "advio-06",
+        "advio-14",
+        "advio-20"
+      ]
+    },
+    {
+      "fold_id": "advio_outer_1",
+      "group_column": "sequence_id",
+      "overlapping_intervals_inherit_group": true,
+      "test_groups": [
+        "advio-04",
+        "advio-06",
+        "advio-14",
+        "advio-20"
+      ],
+      "train_groups": [
+        "advio-01",
+        "advio-03",
+        "advio-05",
+        "advio-08",
+        "advio-09",
+        "advio-10",
+        "advio-11",
+        "advio-15",
+        "advio-16",
+        "advio-17",
+        "advio-18",
+        "advio-19",
+        "advio-22",
+        "advio-23"
+      ],
+      "validation_groups": [
+        "advio-02",
+        "advio-07",
+        "advio-12",
+        "advio-13",
+        "advio-21"
+      ]
+    },
+    {
+      "fold_id": "advio_outer_2",
+      "group_column": "sequence_id",
+      "overlapping_intervals_inherit_group": true,
+      "test_groups": [
+        "advio-02",
+        "advio-07",
+        "advio-12",
+        "advio-13",
+        "advio-21"
+      ],
+      "train_groups": [
+        "advio-01",
+        "advio-04",
+        "advio-05",
+        "advio-06",
+        "advio-09",
+        "advio-10",
+        "advio-14",
+        "advio-15",
+        "advio-17",
+        "advio-19",
+        "advio-20",
+        "advio-22",
+        "advio-23"
+      ],
+      "validation_groups": [
+        "advio-03",
+        "advio-08",
+        "advio-11",
+        "advio-16",
+        "advio-18"
+      ]
+    },
+    {
+      "fold_id": "advio_outer_3",
+      "group_column": "sequence_id",
+      "overlapping_intervals_inherit_group": true,
+      "test_groups": [
+        "advio-03",
+        "advio-08",
+        "advio-11",
+        "advio-16",
+        "advio-18"
+      ],
+      "train_groups": [
+        "advio-01",
+        "advio-02",
+        "advio-04",
+        "advio-05",
+        "advio-06",
+        "advio-07",
+        "advio-12",
+        "advio-13",
+        "advio-14",
+        "advio-15",
+        "advio-20",
+        "advio-21",
+        "advio-22"
+      ],
+      "validation_groups": [
+        "advio-09",
+        "advio-10",
+        "advio-17",
+        "advio-19",
+        "advio-23"
+      ]
+    },
+    {
+      "fold_id": "advio_outer_4",
+      "group_column": "sequence_id",
+      "overlapping_intervals_inherit_group": true,
+      "test_groups": [
+        "advio-09",
+        "advio-10",
+        "advio-17",
+        "advio-19",
+        "advio-23"
+      ],
+      "train_groups": [
+        "advio-02",
+        "advio-03",
+        "advio-04",
+        "advio-06",
+        "advio-07",
+        "advio-08",
+        "advio-11",
+        "advio-12",
+        "advio-13",
+        "advio-14",
+        "advio-16",
+        "advio-18",
+        "advio-20",
+        "advio-21"
+      ],
+      "validation_groups": [
+        "advio-01",
+        "advio-05",
+        "advio-15",
+        "advio-22"
+      ]
+    }
+  ],
+  "frozen_files_sha256": {
+    "baseline_protocol.yaml": "d020e761c36cff027436757b53037699169041b29288daa76076d7fa69fff7a4",
+    "checkpoints/fold0_seed20260731.pt": "f8636e8ffadbb6c9db44a4cdbd74358224db2a0d428da6d56d07e7ff142db352",
+    "checkpoints/fold0_seed260730.pt": "5c4b294e2bc92d63a3654e63cae0fe1a8f4082d6714f8643095e3b1ebc9c628d",
+    "checkpoints/fold0_seed314159.pt": "04852a20c083ae965e18c99edfdc59d840a3e0555e74333230beb4b75adfbc7e",
+    "checkpoints/fold1_seed20260731.pt": "db6379c616192718c6ae97b64e4e1d4c42d3d9eb5130edaa02fb74cb20e43d8c",
+    "checkpoints/fold1_seed260730.pt": "02e1d00e8506f39384f68c82292f2d287a619d552236c2dd0c91ef4e8744caae",
+    "checkpoints/fold1_seed314159.pt": "5f4b7a88f48d99d64666142ff9d5add3cb2b73c2aa68959a2131c357fc51a52f",
+    "checkpoints/fold2_seed20260731.pt": "928f317a330fd5d59ba5f84ad5b320b48253620104fa2379b34b0f53f2abed46",
+    "checkpoints/fold2_seed260730.pt": "666085fb958807a4a760fd5801912fbbeacb855ebef57155fcf231f4f4567794",
+    "checkpoints/fold2_seed314159.pt": "c66a617c737c4f9e82e79cca96257f62f50a9dce4d3ddfb4f85cce2d63ab7eed",
+    "checkpoints/fold3_seed20260731.pt": "b2a71d86a16fa837a038fb097b7ffa4d25609033579bf33715d00cb103336579",
+    "checkpoints/fold3_seed260730.pt": "d1f58dc51b0dc942278d0a469c9be7058ea15ffc414107d0343263877aa3c61f",
+    "checkpoints/fold3_seed314159.pt": "51ddb328c72bb702c4ab1943c6ecb52fd185d986a240c63a28eed62fc0c2ba98",
+    "checkpoints/fold4_seed20260731.pt": "117cc281f7db18995d1aab4f0b7ff85e2752f0ba10aeaa9821cdf1f95d98be62",
+    "checkpoints/fold4_seed260730.pt": "0beb1c86a17c4307f2356ae2b26b3c0cff19a99b1960a6fb9bcffe43dcb55ed5",
+    "checkpoints/fold4_seed314159.pt": "54f46ff929fc50014ce64e6e024d121d0fc67b5f8f4fa32c76d1444d4f676472",
+    "normalization/fold0.json": "94a614d397c645fa3b86943b2a6d2754cd28b1930deb62f53ee2053b751bffd0",
+    "normalization/fold1.json": "9463c0075a69352df334ddff9ee54c0737da3bd1ba5077cbe402333b3f7fcd53",
+    "normalization/fold2.json": "4ddf68c63682880ecb5eb4b9527065b0f1a1b495d5abe0819e9449955f9a68d1",
+    "normalization/fold3.json": "f4a3aac7df000c07ecd262d74cd157a3b4c85df3be5796058a33c5d24ef25e70",
+    "normalization/fold4.json": "51553a39e6a7e682498b3d8e17e485bd8a8524ccc27059fdcc9bd87eb5a15ff6",
+    "src/common.py": "4c57446e4ed3491fe95fe01dfdf0b4b43b82c7f3998cb19f646c9bddf92e87e8",
+    "src/dataset_interval_sequence.py": "4f75594f54de0198f9cae4eb096054e1c4fd91d33320fff4b98849239beab5dc",
+    "src/eval_advio.py": "d8115a2cd6192b80f61931d818f9e3203ed561f4c7be200d359b1a4a1b60cbc6",
+    "src/model_tian2026_cnn_bilstm.py": "36fd50ac6e4c0f20abc3aa20b4f5239ae3d7f5c201d111d9a7dbdafe6ac84922",
+    "src/train_baseline.py": "90c1d1a6200579db86829f6e9f8510c61577c25e8f5038ac0809baa7bdef138e"
+  },
+  "model": "original 135649-parameter CNN-BiLSTM; no 34-feature branch",
+  "script_sha256": "eacac522ebb3dd631c6b13b02ef65facbce3379a9090ba9a277621246dfbdd35",
+  "seeds": [
+    260730,
+    20260731,
+    314159
+  ],
+  "separate_view_forward_passes": true,
+  "split_sha256": "2f4413579815f4a5ed3769a98ff0df63d561246c38cb430b5ba8d343fb466012",
+  "test_columns_read": [
+    "fold_id",
+    "sequence_id",
+    "window_id",
+    "window_start",
+    "window_end",
+    "start_source_event_index",
+    "end_source_event_index",
+    "duration",
+    "delta_h_physics",
+    "event_timestamp_s",
+    "event_pressure_pa",
+    "native_event_count",
+    "target_rate_hz",
+    "p_start",
+    "p_end"
+  ],
+  "training_view": "native only"
+}

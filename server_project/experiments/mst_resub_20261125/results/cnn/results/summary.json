@@ -1,0 +1,18 @@
+{
+  "sequence_macro_16s_rmse_m": {
+    "fair_cnn_rmse_m": 0.3577315497545013,
+    "original_cnn_rmse_m": 0.4266793606519478,
+    "ppn_rmse_m": 0.3741466058227179,
+    "physics_rmse_m": 0.42193895447512647
+  },
+  "n_sequences": 23,
+  "n_intervals_per_seed": 3257,
+  "seeds": [
+    260730,
+    20260731,
+    314159
+  ],
+  "preprocessing": "fold inner-training normalized",
+  "checkpoint_rule": "lowest inner-validation native 16-s sequence-macro RMSE",
+  "interpretation": "The new comparison changes CNN inputs and adds PPN training-view augmentation. It estimates performance under jointly aligned information and augmentation."
+}

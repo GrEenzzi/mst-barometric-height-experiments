@@ -1,0 +1,36 @@
+schema_version: 1
+stage: screening
+fold_ids:
+  - advio_outer_0
+  - advio_outer_1
+  - advio_outer_2
+  - advio_outer_3
+  - advio_outer_4
+seeds: [260730]
+variants:
+  - barometer_mlp
+  - independent_event
+  - full
+  - full_no_multihorizon
+device: cuda
+epochs: 80
+patience: 12
+batch_size_sequences: 2
+max_train_batches: null
+max_validation_batches: null
+learning_rate: 0.001
+weight_decay: 0.0001
+gradient_clip_norm: 5.0
+loss:
+  event: 1.0
+  event_horizon: 0.5
+  time_horizon: 0.5
+  huber_delta_m: 0.1
+deterministic: true
+conditional_repeat_seeds: [260730, 260731, 260732]
+conditional_repeat_rule: >-
+  Run only if the one-seed full model improves fixed physics on the majority of
+  folds for macro multi-horizon or terminal drift and is better than both
+  learned core baselines.
+final_five_seed_experiment: false
+

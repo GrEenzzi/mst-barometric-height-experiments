@@ -1,0 +1,19 @@
+implementation_status: not_implemented_phase_0
+node_timeline: native_barometer_events
+vertical_axis: up
+solver: scipy_sparse_weighted_least_squares
+robust_loss:
+  name: huber
+  method: iterative_reweighted_least_squares
+gauge:
+  type: initial_height
+vio_noise:
+  selection_source: train_or_validation_only
+barometer_noise:
+  epsilon: 1.0e-8
+  use_calibrated_predicted_variance: true
+alignment:
+  allow_initial_translation: true
+  allow_horizontal_yaw_if_predeclared: true
+  allow_vertical_scale_alignment: false
+  allow_test_truth_weight_tuning: false

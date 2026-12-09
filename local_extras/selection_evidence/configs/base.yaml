@@ -1,0 +1,96 @@
+schema_version: 1
+experiment: accuracy_upgrade
+project_commit_at_audit: f47947d07b8c3689d68c5b2c5b4b65058d69b642
+frozen_split: splits/advio_grouped_cv.yaml
+frozen_split_sha256: 2f4413579815f4a5ed3769a98ff0df63d561246c38cb430b5ba8d343fb466012
+seeds: [260730, 20260731, 314159]
+durations_s: [2.0, 4.0, 8.0, 16.0]
+train_stride_s: 1.0
+validation_views: [native, causal_0p5hz, causal_0p25hz]
+train_views: [native, causal_0p75hz, causal_0p5hz, causal_0p25hz, random_thinning]
+thinning_keep_probability: [0.3, 1.0]
+minimum_view_events: 2
+features:
+  absolute_pressure_statistic: false
+  dataset_identity_input: false
+  imu_channels: [acc_x_mps2, acc_y_mps2, acc_z_mps2, gyro_x_rps, gyro_y_rps, gyro_z_rps]
+heads:
+  kinds: [linear, locally_identity_bounded]
+  bounded_quantile: 0.99
+  bounded_minimum_m: 0.05
+ppn:
+  scale_limit: 0.15
+  drift_rate_limit_mps: 0.05
+  teff_log_limit: 0.10
+  reference_temperature_k: 288.15
+models:
+  wr_mlp_small: {family: wr_mlp, hidden: 64, layers: 2, head: locally_identity_bounded}
+  wr_tcn_small: {family: wr_tcn, hidden: 48, layers: 4, dilations: [1, 2, 4, 8], head: locally_identity_bounded}
+  wr_tcn_medium: {family: wr_tcn, hidden: 64, layers: 4, dilations: [1, 2, 4, 8], head: locally_identity_bounded}
+  wr_gru_small: {family: wr_gru, hidden: 64, layers: 1, head: locally_identity_bounded}
+  ppn_affine: {family: ppn_affine, hidden: 64, layers: 2}
+  ppn_teff: {family: ppn_teff, hidden: 64, layers: 2}
+  w_e2e: {family: w_e2e, hidden: 48, layers: 4, dilations: [1, 2, 4, 8]}
+loss_sets:
+  L0: {consistency: 0.0, long: 0.1, terminal: 0.1, physics: 0.001, smooth: 0.0}
+  L1: {consistency: 0.1, long: 0.1, terminal: 0.1, physics: 0.001, smooth: 0.01}
+  L2: {consistency: 0.5, long: 0.1, terminal: 0.1, physics: 0.001, smooth: 0.01}
+  L3: {consistency: 0.1, long: 0.5, terminal: 0.1, physics: 0.001, smooth: 0.01}
+  L4: {consistency: 0.1, long: 0.1, terminal: 0.5, physics: 0.001, smooth: 0.01}
+  L5: {consistency: 0.5, long: 0.5, terminal: 0.1, physics: 0.001, smooth: 0.01}
+  L6: {consistency: 0.5, long: 0.1, terminal: 0.5, physics: 0.001, smooth: 0.01}
+  L7: {consistency: 0.1, long: 0.5, terminal: 0.5, physics: 0.01, smooth: 0.01}
+  L8: {consistency: 0.0, long: 0.5, terminal: 0.5, physics: 0.01, smooth: 0.0}
+  L9: {consistency: 0.5, long: 0.5, terminal: 0.5, physics: 0.01, smooth: 0.01}
+  A_no_consistency: {consistency: 0.0, long: 0.1, terminal: 0.1, physics: 0.001, smooth: 0.01}
+  A_no_long: {consistency: 0.1, long: 0.0, terminal: 0.1, physics: 0.001, smooth: 0.01}
+  A_no_terminal: {consistency: 0.1, long: 0.1, terminal: 0.0, physics: 0.001, smooth: 0.01}
+  A_no_physics: {consistency: 0.1, long: 0.1, terminal: 0.1, physics: 0.0, smooth: 0.01}
+  A_native_only: {consistency: 0.1, long: 0.1, terminal: 0.1, physics: 0.001, smooth: 0.01}
+  A_no_imu: {consistency: 0.1, long: 0.1, terminal: 0.1, physics: 0.001, smooth: 0.01}
+  A_linear_head: {consistency: 0.1, long: 0.1, terminal: 0.1, physics: 0.001, smooth: 0.01}
+  A_medium_capacity: {consistency: 0.1, long: 0.1, terminal: 0.1, physics: 0.001, smooth: 0.01}
+training:
+  batch_size: 512
+  learning_rate: 0.001
+  weight_decay: 0.0001
+  huber_delta_m: 0.10
+  gradient_clip_norm: 5.0
+  smoke_epochs: 10
+  screening_epochs: 35
+  screening_patience: 7
+  focused_epochs: 90
+  focused_patience: 15
+  chain_batch_frequency: 4
+selection:
+  weights: {rmse_16s: 0.30, terminal: 0.20, mismatch: 0.15, rate_stress: 0.15, fusion: 0.20}
+  mismatch_scale_m: 0.10
+  maximum_directional_mismatch_penalty_m: 0.10
+  maximum_terminal_ratio: 1.20
+  maximum_fusion_ratio: 1.15
+safe_fusion:
+  coefficients: [0.0, 0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9, 1.0]
+  gate_penalties: [0.0, 0.001, 0.01]
+  fallback_gate_threshold: 0.05
+fusion:
+  protocol: phase10a_phase12d_validation_static
+  maximum_vio_interpolation_gap_s: 0.10
+  initial_variance_m2: 1.0e-8
+  huber_delta: 1.5
+  maximum_iterations: 1000
+  tolerance: 1.0e-6
+  variance_safety:
+    floor_m2: 0.0025
+    ceiling_m2: 4.0
+    anomaly_floor_m2: 0.25
+statistics:
+  bootstrap_repetitions: 10000
+  bootstrap_seed: 1100314
+  seed_sd_ddof_population: 0
+  seed_sd_ddof_sample: 1
+final_baselines:
+  advio_rmse_16s_m: 0.4219
+  advio_terminal_absolute_error_m: 0.6245
+  fusion_ate_m: 0.7763
+  perfloc_interval_pooled_mae_m: 0.2679
+  perfloc_run_macro_mae_m: 0.2608

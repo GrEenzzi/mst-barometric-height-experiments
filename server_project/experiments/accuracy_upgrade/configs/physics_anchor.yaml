@@ -1,0 +1,31 @@
+schema_version: 1
+experiment: accuracy_upgrade_physics_anchor
+# Keep base.yaml unchanged until/if this postprocessor is selected for final lock.
+model: ppn_affine
+loss_set: L0
+bound_mode: hard
+reset_on_index_gap: true
+
+# Phase 1 is the recommended first experiment.  It tests whether explicit
+# cumulative-deviation control adds value beyond scalar GlobalBlend, without
+# adding a decay time constant.
+bounded_search:
+  beta: [0.25, 0.50, 0.75, 1.00]
+  tau_seconds: [inf]
+  max_deviation_m: [0.25, 0.50, 0.75, 1.00, 1.50, inf]
+
+# Run only after inspecting Phase 1.  ``leaky`` isolates temporal decay and
+# ``full`` combines decay with a cumulative bound.
+full_search:
+  beta: [0.25, 0.50, 0.75, 1.00]
+  tau_seconds: [60.0, 120.0, 300.0, inf]
+  max_deviation_m: [0.25, 0.50, 0.75, 1.00, 1.50, inf]
+
+selection:
+  # Use exactly the frozen validation composite and hard constraints from
+  # base.yaml.  No new target-specific objective is introduced here.
+  eligible_first: true
+  tie_breakers: [composite_score, max_deviation_m, beta]
+  # Foldwise selection matches the existing safe-fusion protocol.  The script
+  # also writes a shared-parameter ranking as a stricter robustness audit.
+  primary_selection: foldwise

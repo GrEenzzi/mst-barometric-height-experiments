@@ -1,0 +1,41 @@
+{
+  "unseen_training_seconds": [
+    55,
+    74,
+    245
+  ],
+  "scale_only_training_seconds": [
+    46,
+    75,
+    181
+  ],
+  "drift_only_training_seconds": [
+    53,
+    117,
+    224
+  ],
+  "cnn_training_seconds": [
+    80,
+    102,
+    165
+  ],
+  "ppn_minus_fair_cnn": {
+    "n_sequences": 23,
+    "mean_m": 0.01641505606821667,
+    "paired_sequence_bootstrap95_m": [
+      -0.021439796603966315,
+      0.04804035190513513
+    ],
+    "ppn_lower_count": 10
+  },
+  "paired_intervals_per_seed": 3257,
+  "provenance": "common native 16-s keys, endpoints, references, physical predictions, macro aggregations and published anchors verified",
+  "statuses": {
+    "checkpoints": 60,
+    "sequences_height": 23,
+    "sequences_fusion": 22
+  },
+  "training_start_utc": "2026-11-24T18:19:34.173249+00:00",
+  "last_training_finish_utc": "2026-11-24T18:34:53.199878+00:00",
+  "verified_utc": "2026-11-24T18:35:08.948415+00:00"
+}

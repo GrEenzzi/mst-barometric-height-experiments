@@ -1,0 +1,23 @@
+{
+  "conditions": [
+    "full_anchor",
+    "full_no_anchor",
+    "scale_only",
+    "drift_only",
+    "fixed"
+  ],
+  "file_sha256": {
+    "condition_means.csv": "ec4da8db7b369abd8db5b31ddea1f2301002ebd37e24902557217fcb2b9020a8",
+    "paired_changes_vs_full.csv": "53de2fbe5cbc2a8a843da7e53aa87b9e995da250c4f40a58149264a159d58f25",
+    "paired_summary.csv": "cafd44365b107ba47eece9666514676d8a3d123c7a4748544abac47ff1026105",
+    "per_sequence.csv": "176968114d41142617efc8105f5f34268db21a3bdef15ead82c78554800e93ff"
+  },
+  "n_fusion_sequences": 22,
+  "n_outer_sequences": 23,
+  "n_refits": 30,
+  "seeds": [
+    260730,
+    20260731,
+    314159
+  ]
+}

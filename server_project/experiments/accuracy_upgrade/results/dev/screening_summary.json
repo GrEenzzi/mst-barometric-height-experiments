@@ -1,0 +1,14 @@
+{
+  "complete": true,
+  "job_count": 30,
+  "outer_test_loaded": false,
+  "perfloc_loaded": false,
+  "phase2_safe_baselines_complete": true,
+  "seed": 260730,
+  "selection_rule": "best of learned/GlobalBlend/Shrinkage within family; eligible-fold count descending then composite ascending",
+  "top3_models": [
+    "w_e2e",
+    "ppn_affine",
+    "ppn_teff"
+  ]
+}

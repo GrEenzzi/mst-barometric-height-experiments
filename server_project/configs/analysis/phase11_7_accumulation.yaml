@@ -1,0 +1,52 @@
+schema_version: 1
+phase: 11.7
+primary_interval_policy: frozen_nonoverlapping_physical_intervals
+advio_independent_group: sequence_id
+perfloc_independent_group: collection_run_id
+bootstrap:
+  repetitions: 10000
+  seed: 11700314
+  confidence: 0.95
+  method: percentile_cluster
+seed_handling:
+  primary: mean_within_interval_then_cluster_bootstrap
+  sensitivity: each_source_seed
+regression:
+  continuous_coefficients: [raw, standardized]
+  models: [model_1, model_2, model_3, model_4, model_5]
+  event_level_ordinary_least_squares_primary: false
+partial_r2:
+  definition: r2_full_minus_r2_nested_reduced
+  tested_predictors: [event_count, duration_s]
+fixed_effects:
+  interval_effect_absorbed: true
+  rate_view_scope: all_frozen_causal_last_observation_views
+  primary_contrasts:
+    ADVIO: {native: native, controlled: causal_0p5hz}
+    PerfLoc: {native: native, controlled: causal_1hz}
+leave_group_out:
+  advio: sequence_id
+  perfloc: collection_run_id
+  current_group_used_for_fit: false
+sensitivities:
+  - primary_all_legal_anomalies_retained
+  - anomalies_excluded
+  - top_1pct_event_count_excluded
+  - huber_regression
+  - advio_only
+  - perfloc_only
+  - as4_only
+  - as5_only
+  - upward_only
+  - downward_only
+  - each_source_seed
+  - causal_last_observation
+  - causal_interval_aggregation_auxiliary
+primary_sampling_strategy: causal_last_observation
+perfloc_primary_interval_type: non_overlapping_eval_interval
+all_pairs_primary_allowed: false
+identity_relation_as_validation_allowed: false
+decision_thresholds:
+  partial_r2_event_count_direct_minus_rate_min: 0.01
+  fixed_effect_absolute_slope_rate_to_direct_max: 0.5
+  stable_sensitivity_required_variants: 4

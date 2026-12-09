@@ -1,0 +1,10 @@
+model,loss_set
+ppn_affine,L3
+ppn_affine,L9
+ppn_affine,L0
+ppn_teff,L5
+ppn_teff,L4
+ppn_teff,L8
+w_e2e,L2
+w_e2e,L1
+w_e2e,L5

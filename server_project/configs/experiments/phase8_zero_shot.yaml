@@ -1,0 +1,65 @@
+schema_version: 1
+phase: 8
+protocol: advio_to_perfloc_strict_zero_shot
+source_git_start: 000d7e1
+source_folds:
+  - advio_outer_0
+  - advio_outer_1
+  - advio_outer_2
+  - advio_outer_3
+  - advio_outer_4
+seed: 260730
+device: cuda
+source_model_stage: screening
+source_training_strategy: frozen_mean
+mean_backbones: [barometer_mlp, independent_event, full]
+uncertainty_backbones: [barometer_mlp, independent_event, full, full_zero_imu]
+variance_types: [fixed, heteroscedastic]
+core_scenarios: [AS4, AS5]
+primary_interval_type: non_overlapping_eval_interval
+descriptive_interval_type: adjacent_anchor_interval
+scale_analysis_interval_type: all_valid_anchor_pairs
+source_fold_ensemble_kind: advio_source_fold_ensemble
+variance_calibration:
+  source: advio_validation_only
+  arbitrary_interval_rule: nearest_bin
+  nearest_bin_tie_break: smaller
+  primary_family: time_duration
+  event_count_bins: [1, 2, 4, 8]
+  time_duration_bins_s: [2, 4, 8, 16]
+direct_horizon_matching:
+  event_count_requires_exact_bin: true
+  time_duration_max_relative_gap: 0.25
+  time_duration_max_absolute_gap_s: 0.5
+pressure_filter:
+  method: moving_average
+  window_s: 2.0
+  selection_source: phase4_preregistered_source_only
+high_error_threshold:
+  source: fixed_engineering_threshold
+  value_m: 0.5
+catastrophic_error_threshold_m: 2.0
+direction_threshold_m: 0.25
+negative_transfer_relative_threshold: 0.10
+risk_rejection_fractions: [0.0, 0.05, 0.10, 0.20]
+ood_zscore_threshold: 3.0
+duplicate_timestamp_feature_rule:
+  preserve_native_event: true
+  pressure_derivative_fallback_pa_s: 0.0
+  raw_pressure_modified: false
+  anomaly_flag_modified: false
+few_shot_pool_draft:
+  shots: [0, 1, 3, 5]
+  candidates_per_device: 5
+  selection: deterministic_earliest_valid_id_disjoint_anchor_pairs
+  used_in_phase8: false
+  target_labels_used_for_phase8_fit: false
+prohibitions:
+  perfloc_network_training: true
+  perfloc_normalizer_fit: true
+  perfloc_variance_calibration: true
+  perfloc_checkpoint_selection: true
+  perfloc_threshold_tuning: true
+  pressure_resampling: true
+  few_shot_execution: true
+  dynamic_variance_factor_graph_use: true

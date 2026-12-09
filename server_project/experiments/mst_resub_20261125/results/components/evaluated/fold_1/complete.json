@@ -1,0 +1,17 @@
+{
+  "checkpoint_sha256": {
+    "drift_only/seed_20260731": "c720f6d282c6a5acc75d6c2a1fc4ca873d8ab94a408e7a4ab43b306647c6e9d6",
+    "drift_only/seed_260730": "a7a020a4b1c5aa2fbd2ed4b618e7f5c554688deff5804ee3b9b7b7d4dd78e645",
+    "drift_only/seed_314159": "c08bab2466e29affefc9ece343c94b4f3b3fc0f09a5fe315723674bfcd6301aa",
+    "scale_only/seed_20260731": "375846e18f1e6e8f259b15741453a05c36044fc5342d596951642cde36f0bfa5",
+    "scale_only/seed_260730": "aec9018c468c2f9c5449592c27e707a4c9a1f02b875dcce6ad150b3c29ed03e7",
+    "scale_only/seed_314159": "b91073b7e04c845cc99ffb045b140be24a5e3507e3bae0cf8f8293c061c77f4c"
+  },
+  "file_sha256": {
+    "fusion.csv": "65b7cfc9f094bceb82b0afc63cf955f34395bbecb208426cef55715b95b3e869",
+    "local.csv": "fe51a7d16663e756a90914473b92897177ff84a6836de917b697a684f6a915dd",
+    "refits_blind.parquet": "4708bb5551a0e6bbf15bb734332fbb1bc76d67e6e5ce1b59bd336eed33751741",
+    "segments.csv": "2170e366d12b8768f1347271ac5364f129b904d138dc1b4fe3cec4e30cda35f5"
+  },
+  "fold": 1
+}

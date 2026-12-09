@@ -1,0 +1,184 @@
+schema_version: 1
+phase_3:
+  canonical_schema_version: barofusion_canonical_v1
+  processed_layout: data/processed/{dataset}/{sequence_id}
+  parquet:
+    compression: zstd
+    resampling: false
+    interpolation: false
+  canonical_time:
+    unit: s
+    scope: device_local_sequence
+    preserve_raw_timestamps: true
+    cross_dataset_absolute_alignment: false
+    perfloc_cross_device_forced_alignment: false
+  canonical_units:
+    acceleration: m/s2
+    angular_velocity: rad/s
+    pressure: Pa
+    position_elevation: m
+  canonical_coordinates:
+    handedness: right_handed
+    vertical_axis: z
+    vertical_direction: up_positive
+  anchor_intervals:
+    storage: index_only
+    sensor_subsequence_copy: false
+    random_interval_split_allowed: false
+    split_group_id: collection_run_id
+    formal_default: non_overlapping_anchor_intervals
+    formal_secondary: adjacent_anchor_intervals
+  events:
+    status: candidate_qa_annotations
+    usable_as_ground_truth: false
+    direction: unknown
+  prohibited:
+    model_training: true
+    pseudo_labels: true
+    final_split_freeze: true
+    pressure_resampling: true
+    pressure_anomaly_repair: true
+canonical_units:
+  acceleration: m/s2
+  angular_velocity: rad/s
+  pressure: Pa
+  time: s
+  position: m
+coordinate_convention:
+  canonical_vertical_axis: z
+  vertical_direction: up_positive
+  require_source_frame_evidence: true
+  record_transform_in_metadata: true
+  preserve_raw_axes: true
+barometer:
+  preserve_native_timestamps: true
+  interpolate_to_imu_rate: false
+reference_queries:
+  interpolate_reference_at_baro_events: true
+  create_pressure_pseudo_samples: false
+advio:
+  root_key: advio_root
+  format_status: observed_phase_1
+  header_row: false
+  filenames:
+    accelerometer: iphone/accelerometer.csv
+    gyroscope: iphone/gyro.csv
+    barometer: iphone/barometer.csv
+    arkit: iphone/arkit.csv
+    reference_pose: ground-truth/pose.csv
+    fixpoints: ground-truth/fixpoints.csv
+  observed_units:
+    acceleration: m/s2
+    angular_velocity: rad/s
+    pressure: kPa
+    vendor_relative_altitude: m
+    pose_translation: m
+  raw_vertical_axes:
+    reference_pose: y
+    arkit: y
+  sequence_policies:
+    advio-23:
+      global_exclusion: false
+      pressure_valid: true
+      imu_valid: true
+      reference_height_valid: true
+      arkit_tracking_valid: false
+      regular_vio_fusion_main_eval_eligible: false
+      tracking_failure_stress_test_candidate: true
+      height_model_training_eligible: true
+      height_model_training_exclusion_condition: >-
+        exclude only if a later audit confirms that the reference trajectory
+        is abnormal
+perfloc:
+  root_key: perfloc_root
+  format_status: observed_phase_2_5
+  dataset_id: nist-perfloc-additional-training-2017
+  building_id_source: Metadata.environment_description
+  collection_run_id_source: scenario_id_and_Metadata.measurement_id
+  device_id_source:
+    - Metadata.device.manufacturer
+    - Metadata.device.model
+    - Metadata.device.brand
+  sensor_file_id_source: observed_sensor_filename_stem
+  focus_scenarios:
+    - AS4
+    - AS5
+  official_schema_directory: src/barofusion/datasets/perfloc_proto/schema
+  protobuf_framing:
+    sensors: size_delimited_messages
+    dots: size_delimited_messages
+    metadata: single_raw_message
+  observed_units:
+    acceleration: m/s2
+    angular_velocity: rad/s
+    magnetic_field: uT
+    pressure: hPa
+    easting_northing_elevation: m
+  pressure:
+    android_sensor_type: 6
+    value_index: 0
+    canonical_conversion: pressure_pa = pressure_raw_hpa * 100
+    preserve_native_timestamps: true
+    quality_flag_rule: finite_and_300_le_raw_hpa_le_1100
+    preserve_raw_with_quality_flag: true
+    repair_or_replace_in_phase_2_5: false
+  timestamps:
+    application_and_dot:
+      raw_unit: ms
+      clock: unix_epoch
+    sensor_event:
+      raw_unit: ns
+      clock: elapsed_realtime_since_boot
+    forced_cross_device_alignment: false
+  evaluation_units:
+    - paired-device
+    - independent-run
+  sparse_supervision:
+    schema: configs/perfloc_phase2_5_schema.yaml
+    all_valid_anchor_pairs_are_independent_samples: false
+    split_group_id: collection_run_id
+    random_interval_split_allowed: false
+    formal_default: non_overlapping_anchor_intervals
+    formal_secondary: adjacent_anchor_intervals
+    non_overlapping_selection: chronological_greedy_no_shared_anchor
+  device_modality_policies:
+    OnePlus_ONE_A2001_OnePlus:
+      has_barometer: false
+      core_imu_barometer_training_eligible: false
+      main_height_evaluation_eligible: false
+      imu_only_extension_eligible: true
+      missing_modality_extension_eligible: true
+      pressure_zero_fill_allowed: false
+      pressure_interpolation_allowed: false
+      other_device_pressure_substitution_allowed: false
+  phase_2_5_transformations:
+    cross_device_time_alignment: false
+    resampling: false
+    pressure_repair: false
+    parquet_conversion: false
+    model_training: false
+  phase_2_transformations:
+    resampling: false
+    pressure_or_imu_alignment: false
+    pseudo_height_labels: false
+    parquet_conversion: false
+annotations:
+  source_key: advio_annotations_file
+  manual_candidate_interval_labels_available: true
+  authoritative_mode_labels_available: pending_boundary_review_and_user_approval
+  current_status: candidate_qa_annotations
+  automatic_candidates_are_ground_truth: false
+  use_for_mode_classifier_training: false
+  report_mode_classification_accuracy: false
+  allowed_labels:
+    - elevator
+    - escalator
+    - stairs
+    - transition_or_walk
+    - unknown
+temporal_semantics:
+  advio_observed_barometer_rate_hz_approx: 0.893
+  event_count_horizon_equals_elapsed_seconds: false
+  phase_5_preserve_real_delta_t: true
+splits:
+  status: provisional_until_phase_4_feasibility_gate

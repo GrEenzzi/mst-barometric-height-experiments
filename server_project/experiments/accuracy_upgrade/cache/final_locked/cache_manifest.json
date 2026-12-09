@@ -1,0 +1,42 @@
+{
+  "frozen_split_sha256": "2f4413579815f4a5ed3769a98ff0df63d561246c38cb430b5ba8d343fb466012",
+  "labels_in_final_feature_files": false,
+  "perfLoc_loaded": true,
+  "perfloc_interval_count": 388,
+  "perfloc_run_count": 4,
+  "schema_version": 1,
+  "scope": "final_locked",
+  "sequences": [
+    "advio-01",
+    "advio-02",
+    "advio-03",
+    "advio-04",
+    "advio-05",
+    "advio-06",
+    "advio-07",
+    "advio-08",
+    "advio-09",
+    "advio-10",
+    "advio-11",
+    "advio-12",
+    "advio-13",
+    "advio-14",
+    "advio-15",
+    "advio-16",
+    "advio-17",
+    "advio-18",
+    "advio-19",
+    "advio-20",
+    "advio-21",
+    "advio-22",
+    "advio-23"
+  ],
+  "unique_windows": 20738,
+  "views": [
+    "causal_0p25hz",
+    "causal_0p5hz",
+    "causal_0p75hz",
+    "native"
+  ],
+  "window_rows_before_role_export": 82952
+}

@@ -1,0 +1,29 @@
+\documentclass[tikz,border=3pt]{standalone}
+\usepackage{siunitx}
+\usetikzlibrary{positioning}
+\definecolor{bluebar}{RGB}{55,126,184}
+\definecolor{greenbar}{RGB}{77,175,74}
+\definecolor{purplebar}{RGB}{152,78,163}
+\begin{document}
+% Frozen source: tables/table3_rate_transfer_robustness.csv
+\begin{tikzpicture}[font=\sffamily\footnotesize,x=1.75cm,y=1.35cm]
+  \draw[->] (-0.55,0)--(4.05,0) node[below right] {};
+  \draw[->] (-0.55,-0.12)--(-0.55,1.95);
+  \foreach \y/\lab in {0/0,0.5/0.5,1/1.0,1.5/1.5}
+    {\draw (-0.60,\y)--(-0.50,\y) node[left=2pt] {\lab};}
+  \node[rotate=90] at (-1.13,0.68) {RMSE change from native (mm)};
+  \fill[black!65] (0.08,0) rectangle (0.72,0.018);
+  \fill[bluebar] (1.08,0) rectangle (1.72,0.2127);
+  \fill[greenbar] (2.08,0) rectangle (2.72,0.7023);
+  \fill[purplebar] (3.08,0) rectangle (3.72,1.4231);
+  \foreach \x/\lab in {0.4/Native,1.4/{0.5 Hz},2.4/{0.25 Hz},3.4/{Random\\thinning}}
+    {\node[align=center,below=4pt] at (\x,0) {\lab};}
+  \node[above] at (0.40,0.02) {0.00};
+  \node[above] at (1.40,0.2127) {0.21};
+  \node[above] at (2.40,0.7023) {0.70};
+  \node[above] at (3.40,1.4231) {1.42};
+  \node[font=\bfseries] at (1.70,2.20) {Sampling-view stability under the prespecified protocol};
+  \node[anchor=north east,font=\scriptsize] at (3.88,1.92)
+    {Native aggregate RMSE = \SI{0.3706}{\metre}};
+\end{tikzpicture}
+\end{document}

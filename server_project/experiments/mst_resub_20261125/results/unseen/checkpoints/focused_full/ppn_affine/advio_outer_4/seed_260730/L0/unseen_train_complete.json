@@ -1,0 +1,25 @@
+{
+  "checkpoint_selection_view": "native",
+  "checkpoint_sha256": "25411d935ed6953c9f46220bd76510709fd8b702ef69c8f9f4a1ddadefca0694",
+  "config_source_sha256": "9851bfbbd35493c1217007cdf4fbda333e51c6246f7687faee2be2ba08039ad1",
+  "fold": 4,
+  "normalizer_sha256": "783d1a4eec9da7a79426fbcbc11ed4fc9f21e24bd729323d23145cd90e19f297",
+  "normalizer_views": [
+    "native",
+    "causal_0p5hz",
+    "causal_0p25hz"
+  ],
+  "outer_test_access": false,
+  "perfloc_access": false,
+  "prepare_sha256": "d68da233cae13931b0c486d819e527a0ceec0b863b96a82230b2ed6812f46984",
+  "seed": 260730,
+  "split_sha256": "2f4413579815f4a5ed3769a98ff0df63d561246c38cb430b5ba8d343fb466012",
+  "trainer_sha256": "228c238588aae00d76f652347080b565ea3320b831ed8c295b243a5708545cac",
+  "training_views": [
+    "native",
+    "causal_0p5hz",
+    "causal_0p25hz",
+    "random_thinning"
+  ],
+  "validation_prediction_sha256": "c077e9c2657112d2c980990085f4900d86e8e0cf0ac188ee144f420fd485337e"
+}

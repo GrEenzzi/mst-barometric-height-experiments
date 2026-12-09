@@ -1,0 +1,16 @@
+{
+  "file_sha256": {
+    "blind_paired_predictions.parquet": "84c7252f4a3284636420a4e5f7cfc0bc9c8fe5405b74d5e13bde6a5be048d305",
+    "paired_per_sequence.csv": "14321361c1a6f3e7250a5f41a0c450a568b3e176cc8df5c96f2c33c9e7313a17",
+    "paired_summary.csv": "d4386cfa584f8a30938e438a3b1ca3e6f0a90ab096ec56e20b0bb0b8ea5d49af",
+    "scored_windows.parquet": "e31ef621e64556d16ab231281e9b61509bf157994a91c32ec5019e8a100268e0",
+    "unseen_freeze.json": "d9b9181c6b93b34d3333aaec3f673d0faa93e7fbaf22e3a17ff4cf00a0358d0e"
+  },
+  "independent_unit": "complete ADVIO sequence",
+  "local_manuscript_estimand": "mean_of_seed_metrics / unit_gain / 16s",
+  "n_checkpoints": 15,
+  "n_outer_sequences": 23,
+  "perfloc_loaded": false,
+  "prediction_consistency_unit": "metres, mean absolute paired same-window height difference within complete sequence; equal weight across sequences",
+  "primary": "ensemble / unit_gain / 16s"
+}

@@ -1,0 +1,85 @@
+schema_version: perfloc_phase_2_5_v1
+scope: sparse_height_supervision_audit_only
+raw_data_mutated: false
+parquet_written: false
+model_training_performed: false
+
+interval_report:
+  path: outputs/audits/perfloc_anchor_interval_report.csv
+  row_semantics: one ordered anchor pair on one device
+  required_fields:
+    dataset_id: string
+    scenario_id: string
+    building_id: string
+    collection_run_id: string
+    device_id: string
+    start_anchor_id: string
+    end_anchor_id: string
+    start_timestamp_raw: int64_unix_epoch_ms
+    end_timestamp_raw: int64_unix_epoch_ms
+    start_timestamp_sensor_frame: float64_device_local_s
+    end_timestamp_sensor_frame: float64_device_local_s
+    delta_t_s: float64
+    start_elevation_m: float64
+    end_elevation_m: float64
+    delta_height_m: float64
+    is_adjacent: bool
+    is_non_overlapping_eval_interval: bool
+    has_complete_pressure_coverage: bool
+    has_complete_imu_coverage: bool
+    pressure_sample_count: int64
+    imu_sample_count: int64
+    validity_reason: string
+  sensor_frame_definition: >-
+    seconds from the first SensorReading application timestamp of the same
+    device; this is a device-local analysis frame and never aligns devices
+  valid_anchor_pair_definition:
+    - strictly_positive_delta_t
+    - finite_start_and_end_elevation
+    - nonzero_delta_height
+    - complete_accelerometer_and_gyroscope_endpoint_coverage
+  correlation_contract:
+    all_valid_anchor_pairs_are_independent_test_samples: false
+    split_group_id: collection_run_id
+    random_interval_split_allowed: false
+  formal_evaluation:
+    default: non_overlapping_anchor_intervals
+    secondary: adjacent_anchor_intervals
+    all_valid_anchor_pairs_allowed_for_iid_statistics: false
+
+non_overlapping_selection:
+  source: valid_adjacent_anchor_intervals
+  algorithm: chronological_greedy_no_shared_anchor
+  deterministic: true
+
+modality_policy:
+  oneplus_missing_pressure:
+    has_barometer: false
+    core_imu_barometer_training_eligible: false
+    main_height_evaluation_eligible: false
+    imu_only_extension_eligible: true
+    missing_modality_extension_eligible: true
+    zero_fill_allowed: false
+    interpolation_allowed: false
+    other_device_substitution_allowed: false
+
+pressure_quality:
+  raw_unit: hPa
+  ok_rule: finite_and_300_le_raw_hpa_le_1100
+  preserve_raw_value: true
+  repair_or_replacement_in_phase_2_5: false
+  phase_3_required_fields:
+    - pressure_raw_hpa
+    - pressure_quality_flag
+  flags:
+    - ok
+    - below_audit_range
+    - above_audit_range
+    - nonfinite
+
+timebase_validation:
+  application_timestamp: unix_epoch_ms
+  dot_timestamp: unix_epoch_application_clock_ms
+  sensor_timestamp: elapsed_realtime_since_boot_ns
+  cross_device_forced_alignment: false
+  collection_run_id_usage: grouping_and_paired_device_analysis_only

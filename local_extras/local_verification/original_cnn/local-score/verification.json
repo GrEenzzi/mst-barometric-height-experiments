@@ -1,0 +1,103 @@
+{
+  "verified": true,
+  "created_utc": "2026-12-06T11:36:13.611741+00:00",
+  "python": "3.13.3",
+  "numpy": "2.5.2",
+  "pandas": "3.0.5",
+  "script_sha256": "80b331dbd47dd7bc1eef1ac3db4221b59355e69aeb76f6fc3803f6d69b7ac447",
+  "inputs_sha256": {
+    "blind": "3b4fd482b092338c88a2f682fd7c1150631e9feb45eb534e740941e34a224a87",
+    "original_csv": "3cf32bfe7287a79b01eb494b5ac46bd5d138d3f59d83b036d787308dd13d67fd",
+    "prior_scored_parquet": "56d9dac50377f3cd0e03ab89cb1e7c6d92cb869addab2a0d7921661f435e0fe1"
+  },
+  "n_sequences": 23,
+  "total_physical_windows": 3257,
+  "seeds": [
+    260730,
+    20260731,
+    314159
+  ],
+  "n_fold_seed_cells": 15,
+  "n_pairs": 9771,
+  "physical_keys_reference_event_counts_exactly_reconciled": true,
+  "n_windows_with_event_removed": 3257,
+  "events_native_sum_over_physical_windows": 52158,
+  "events_withheld_sum_over_physical_windows": 45598,
+  "n_exact_equal_new_predictions": 9771,
+  "all_view_predictions_bit_identical": true,
+  "max_abs_view_difference_m": 0.0,
+  "max_abs_native_vs_historical_m": 2.3840332019631205e-07,
+  "all_native_vs_historical_equal_at_float32": true,
+  "mean_of_seed_metrics": {
+    "native_rmse_m": 0.426679360946504,
+    "withheld_0p75_rmse_m": 0.426679360946504,
+    "paired_rmse_change_m": 0.0,
+    "mean_abs_shift_m": 0.0,
+    "native_minus_historical_rmse_m": 2.9455623085577787e-10,
+    "max_abs_shift_m": 0.0,
+    "max_abs_native_vs_historical_m": 2.3840332019631205e-07,
+    "exact_equal_pairs": 9771,
+    "n_pairs": 9771
+  },
+  "ensemble": {
+    "native_rmse_m": 0.4261245571225253,
+    "withheld_0p75_rmse_m": 0.4261245571225253,
+    "paired_rmse_change_m": 0.0,
+    "mean_abs_shift_m": 0.0,
+    "native_minus_historical_rmse_m": 2.794603497888544e-10,
+    "max_abs_shift_m": 0.0,
+    "max_abs_native_vs_historical_m": 1.5447997991913098e-07,
+    "exact_equal_pairs": 3257,
+    "n_pairs": 3257
+  },
+  "per_seed": [
+    {
+      "aggregation": "seed",
+      "seed": "260730",
+      "n_sequences": 23,
+      "native_rmse_m": 0.42544117323766534,
+      "withheld_0p75_rmse_m": 0.42544117323766534,
+      "paired_rmse_change_m": 0.0,
+      "mean_abs_shift_m": 0.0,
+      "native_minus_historical_rmse_m": -1.764487662261531e-10,
+      "max_abs_shift_m": 0.0,
+      "max_abs_native_vs_historical_m": 2.1533203131696155e-07,
+      "exact_equal_pairs": 3257,
+      "n_pairs": 3257
+    },
+    {
+      "aggregation": "seed",
+      "seed": "20260731",
+      "n_sequences": 23,
+      "native_rmse_m": 0.42839413545603316,
+      "withheld_0p75_rmse_m": 0.42839413545603316,
+      "paired_rmse_change_m": 0.0,
+      "mean_abs_shift_m": 0.0,
+      "native_minus_historical_rmse_m": -5.261275388787019e-10,
+      "max_abs_shift_m": 0.0,
+      "max_abs_native_vs_historical_m": 2.3800659221251408e-07,
+      "exact_equal_pairs": 3257,
+      "n_pairs": 3257
+    },
+    {
+      "aggregation": "seed",
+      "seed": "314159",
+      "n_sequences": 23,
+      "native_rmse_m": 0.4262027741458133,
+      "withheld_0p75_rmse_m": 0.4262027741458133,
+      "paired_rmse_change_m": 0.0,
+      "mean_abs_shift_m": 0.0,
+      "native_minus_historical_rmse_m": 1.5862449976721887e-09,
+      "max_abs_shift_m": 0.0,
+      "max_abs_native_vs_historical_m": 2.3840332019631205e-07,
+      "exact_equal_pairs": 3257,
+      "n_pairs": 3257
+    }
+  ],
+  "aggregation": "Sequence-level RMSE/absolute shift then equal weights across 23 sequences and three seeds. Ensemble averages three predictions per window before scoring. Counts in mean_of_seed_metrics cover 9,771 window-seed pairs.",
+  "file_sha256": {
+    "paired_summary.csv": "1850b8548a3e4cd99c0dd064c0fbee5cf58c7a3cf86d606d5f303bd876f6c2fa",
+    "paired_per_sequence.csv": "1da25d673642ed99adab73f6aa43069db08a55bc42308ec0da25b97f738026c4",
+    "scored_windows.parquet": "236a95f2d2a4e9511b540581e0c930093658258cb8f227f49177020ed04942ab"
+  }
+}

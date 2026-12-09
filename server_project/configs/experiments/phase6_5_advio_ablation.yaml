@@ -1,0 +1,39 @@
+schema_version: 1
+phase: 6.5
+stage: screening
+artifact_namespace: phase6_5
+fold_ids:
+  - advio_outer_0
+  - advio_outer_1
+  - advio_outer_2
+  - advio_outer_3
+  - advio_outer_4
+seeds: [260730]
+variants:
+  - full_zero_imu
+  - full_shuffle_within
+  - full_shuffle_across
+  - imu_only
+  - barometer_gru
+  - full_no_elapsed
+  - full_no_rolling
+device: cuda
+epochs: 80
+patience: 12
+batch_size_sequences: 2
+max_train_batches: null
+max_validation_batches: null
+learning_rate: 0.001
+weight_decay: 0.0001
+gradient_clip_norm: 5.0
+loss:
+  event: 1.0
+  event_horizon: 0.5
+  time_horizon: 0.5
+  huber_delta_m: 0.1
+deterministic: true
+seed_count: 1
+final_paper_result: false
+test_used_for_model_selection: false
+variance_prediction: false
+

@@ -1,0 +1,213 @@
+bytes	path	reason
+43	data/interim/.gitkeep	input-data directory
+19614	data/processed/advio/advio-01/barometer.parquet	third-party sensor/reference streams; rebuild from source
+3689184	data/processed/advio/advio-01/dense_reference.parquet	third-party sensor/reference streams; rebuild from source
+11436	data/processed/advio/advio-01/events.parquet	third-party sensor/reference streams; rebuild from source
+2126066	data/processed/advio/advio-01/imu.parquet	third-party sensor/reference streams; rebuild from source
+2205317	data/processed/advio/advio-01/vio.parquet	third-party sensor/reference streams; rebuild from source
+16626	data/processed/advio/advio-02/barometer.parquet	third-party sensor/reference streams; rebuild from source
+2789445	data/processed/advio/advio-02/dense_reference.parquet	third-party sensor/reference streams; rebuild from source
+11057	data/processed/advio/advio-02/events.parquet	third-party sensor/reference streams; rebuild from source
+1736733	data/processed/advio/advio-02/imu.parquet	third-party sensor/reference streams; rebuild from source
+1662882	data/processed/advio/advio-02/vio.parquet	third-party sensor/reference streams; rebuild from source
+15450	data/processed/advio/advio-03/barometer.parquet	third-party sensor/reference streams; rebuild from source
+2166268	data/processed/advio/advio-03/dense_reference.parquet	third-party sensor/reference streams; rebuild from source
+11184	data/processed/advio/advio-03/events.parquet	third-party sensor/reference streams; rebuild from source
+1222877	data/processed/advio/advio-03/imu.parquet	third-party sensor/reference streams; rebuild from source
+1304228	data/processed/advio/advio-03/vio.parquet	third-party sensor/reference streams; rebuild from source
+14975	data/processed/advio/advio-04/barometer.parquet	third-party sensor/reference streams; rebuild from source
+1723765	data/processed/advio/advio-04/dense_reference.parquet	third-party sensor/reference streams; rebuild from source
+11111	data/processed/advio/advio-04/events.parquet	third-party sensor/reference streams; rebuild from source
+993149	data/processed/advio/advio-04/imu.parquet	third-party sensor/reference streams; rebuild from source
+1022109	data/processed/advio/advio-04/vio.parquet	third-party sensor/reference streams; rebuild from source
+16270	data/processed/advio/advio-05/barometer.parquet	third-party sensor/reference streams; rebuild from source
+2321141	data/processed/advio/advio-05/dense_reference.parquet	third-party sensor/reference streams; rebuild from source
+11160	data/processed/advio/advio-05/events.parquet	third-party sensor/reference streams; rebuild from source
+1338826	data/processed/advio/advio-05/imu.parquet	third-party sensor/reference streams; rebuild from source
+1387325	data/processed/advio/advio-05/vio.parquet	third-party sensor/reference streams; rebuild from source
+19161	data/processed/advio/advio-06/barometer.parquet	third-party sensor/reference streams; rebuild from source
+3992939	data/processed/advio/advio-06/dense_reference.parquet	third-party sensor/reference streams; rebuild from source
+11179	data/processed/advio/advio-06/events.parquet	third-party sensor/reference streams; rebuild from source
+2235053	data/processed/advio/advio-06/imu.parquet	third-party sensor/reference streams; rebuild from source
+2342991	data/processed/advio/advio-06/vio.parquet	third-party sensor/reference streams; rebuild from source
+14411	data/processed/advio/advio-07/barometer.parquet	third-party sensor/reference streams; rebuild from source
+1387642	data/processed/advio/advio-07/dense_reference.parquet	third-party sensor/reference streams; rebuild from source
+11181	data/processed/advio/advio-07/events.parquet	third-party sensor/reference streams; rebuild from source
+792539	data/processed/advio/advio-07/imu.parquet	third-party sensor/reference streams; rebuild from source
+821405	data/processed/advio/advio-07/vio.parquet	third-party sensor/reference streams; rebuild from source
+14800	data/processed/advio/advio-08/barometer.parquet	third-party sensor/reference streams; rebuild from source
+1615489	data/processed/advio/advio-08/dense_reference.parquet	third-party sensor/reference streams; rebuild from source
+11305	data/processed/advio/advio-08/events.parquet	third-party sensor/reference streams; rebuild from source
+951585	data/processed/advio/advio-08/imu.parquet	third-party sensor/reference streams; rebuild from source
+937042	data/processed/advio/advio-08/vio.parquet	third-party sensor/reference streams; rebuild from source
+14450	data/processed/advio/advio-09/barometer.parquet	third-party sensor/reference streams; rebuild from source
+1428548	data/processed/advio/advio-09/dense_reference.parquet	third-party sensor/reference streams; rebuild from source
+11205	data/processed/advio/advio-09/events.parquet	third-party sensor/reference streams; rebuild from source
+842524	data/processed/advio/advio-09/imu.parquet	third-party sensor/reference streams; rebuild from source
+844847	data/processed/advio/advio-09/vio.parquet	third-party sensor/reference streams; rebuild from source
+15005	data/processed/advio/advio-10/barometer.parquet	third-party sensor/reference streams; rebuild from source
+1816203	data/processed/advio/advio-10/dense_reference.parquet	third-party sensor/reference streams; rebuild from source
+11149	data/processed/advio/advio-10/events.parquet	third-party sensor/reference streams; rebuild from source
+1054241	data/processed/advio/advio-10/imu.parquet	third-party sensor/reference streams; rebuild from source
+1063180	data/processed/advio/advio-10/vio.parquet	third-party sensor/reference streams; rebuild from source
+17237	data/processed/advio/advio-11/barometer.parquet	third-party sensor/reference streams; rebuild from source
+2921911	data/processed/advio/advio-11/dense_reference.parquet	third-party sensor/reference streams; rebuild from source
+11100	data/processed/advio/advio-11/events.parquet	third-party sensor/reference streams; rebuild from source
+1721496	data/processed/advio/advio-11/imu.parquet	third-party sensor/reference streams; rebuild from source
+1737690	data/processed/advio/advio-11/vio.parquet	third-party sensor/reference streams; rebuild from source
+14587	data/processed/advio/advio-12/barometer.parquet	third-party sensor/reference streams; rebuild from source
+1710793	data/processed/advio/advio-12/dense_reference.parquet	third-party sensor/reference streams; rebuild from source
+10941	data/processed/advio/advio-12/events.parquet	third-party sensor/reference streams; rebuild from source
+997213	data/processed/advio/advio-12/imu.parquet	third-party sensor/reference streams; rebuild from source
+999977	data/processed/advio/advio-12/vio.parquet	third-party sensor/reference streams; rebuild from source
+15706	data/processed/advio/advio-13/barometer.parquet	third-party sensor/reference streams; rebuild from source
+2195517	data/processed/advio/advio-13/dense_reference.parquet	third-party sensor/reference streams; rebuild from source
+11039	data/processed/advio/advio-13/events.parquet	third-party sensor/reference streams; rebuild from source
+1263610	data/processed/advio/advio-13/imu.parquet	third-party sensor/reference streams; rebuild from source
+1318210	data/processed/advio/advio-13/vio.parquet	third-party sensor/reference streams; rebuild from source
+14701	data/processed/advio/advio-14/barometer.parquet	third-party sensor/reference streams; rebuild from source
+1665242	data/processed/advio/advio-14/dense_reference.parquet	third-party sensor/reference streams; rebuild from source
+11451	data/processed/advio/advio-14/events.parquet	third-party sensor/reference streams; rebuild from source
+975752	data/processed/advio/advio-14/imu.parquet	third-party sensor/reference streams; rebuild from source
+988193	data/processed/advio/advio-14/vio.parquet	third-party sensor/reference streams; rebuild from source
+12444	data/processed/advio/advio-15/barometer.parquet	third-party sensor/reference streams; rebuild from source
+778455	data/processed/advio/advio-15/dense_reference.parquet	third-party sensor/reference streams; rebuild from source
+11107	data/processed/advio/advio-15/events.parquet	third-party sensor/reference streams; rebuild from source
+468835	data/processed/advio/advio-15/imu.parquet	third-party sensor/reference streams; rebuild from source
+449268	data/processed/advio/advio-15/vio.parquet	third-party sensor/reference streams; rebuild from source
+15893	data/processed/advio/advio-16/barometer.parquet	third-party sensor/reference streams; rebuild from source
+2115448	data/processed/advio/advio-16/dense_reference.parquet	third-party sensor/reference streams; rebuild from source
+11148	data/processed/advio/advio-16/events.parquet	third-party sensor/reference streams; rebuild from source
+1243006	data/processed/advio/advio-16/imu.parquet	third-party sensor/reference streams; rebuild from source
+1260351	data/processed/advio/advio-16/vio.parquet	third-party sensor/reference streams; rebuild from source
+16285	data/processed/advio/advio-17/barometer.parquet	third-party sensor/reference streams; rebuild from source
+2359007	data/processed/advio/advio-17/dense_reference.parquet	third-party sensor/reference streams; rebuild from source
+11038	data/processed/advio/advio-17/events.parquet	third-party sensor/reference streams; rebuild from source
+1310827	data/processed/advio/advio-17/imu.parquet	third-party sensor/reference streams; rebuild from source
+1384867	data/processed/advio/advio-17/vio.parquet	third-party sensor/reference streams; rebuild from source
+17635	data/processed/advio/advio-18/barometer.parquet	third-party sensor/reference streams; rebuild from source
+2777634	data/processed/advio/advio-18/dense_reference.parquet	third-party sensor/reference streams; rebuild from source
+11612	data/processed/advio/advio-18/events.parquet	third-party sensor/reference streams; rebuild from source
+1619286	data/processed/advio/advio-18/imu.parquet	third-party sensor/reference streams; rebuild from source
+1726758	data/processed/advio/advio-18/vio.parquet	third-party sensor/reference streams; rebuild from source
+15708	data/processed/advio/advio-19/barometer.parquet	third-party sensor/reference streams; rebuild from source
+2068377	data/processed/advio/advio-19/dense_reference.parquet	third-party sensor/reference streams; rebuild from source
+10977	data/processed/advio/advio-19/events.parquet	third-party sensor/reference streams; rebuild from source
+1193401	data/processed/advio/advio-19/imu.parquet	third-party sensor/reference streams; rebuild from source
+1231884	data/processed/advio/advio-19/vio.parquet	third-party sensor/reference streams; rebuild from source
+19069	data/processed/advio/advio-20/barometer.parquet	third-party sensor/reference streams; rebuild from source
+4264115	data/processed/advio/advio-20/dense_reference.parquet	third-party sensor/reference streams; rebuild from source
+11049	data/processed/advio/advio-20/events.parquet	third-party sensor/reference streams; rebuild from source
+2389574	data/processed/advio/advio-20/imu.parquet	third-party sensor/reference streams; rebuild from source
+2555706	data/processed/advio/advio-20/vio.parquet	third-party sensor/reference streams; rebuild from source
+20495	data/processed/advio/advio-21/barometer.parquet	third-party sensor/reference streams; rebuild from source
+4292682	data/processed/advio/advio-21/dense_reference.parquet	third-party sensor/reference streams; rebuild from source
+11095	data/processed/advio/advio-21/events.parquet	third-party sensor/reference streams; rebuild from source
+2378384	data/processed/advio/advio-21/imu.parquet	third-party sensor/reference streams; rebuild from source
+2781719	data/processed/advio/advio-21/vio.parquet	third-party sensor/reference streams; rebuild from source
+23325	data/processed/advio/advio-22/barometer.parquet	third-party sensor/reference streams; rebuild from source
+5375375	data/processed/advio/advio-22/dense_reference.parquet	third-party sensor/reference streams; rebuild from source
+11073	data/processed/advio/advio-22/events.parquet	third-party sensor/reference streams; rebuild from source
+2976669	data/processed/advio/advio-22/imu.parquet	third-party sensor/reference streams; rebuild from source
+3020809	data/processed/advio/advio-22/vio.parquet	third-party sensor/reference streams; rebuild from source
+17811	data/processed/advio/advio-23/barometer.parquet	third-party sensor/reference streams; rebuild from source
+2997687	data/processed/advio/advio-23/dense_reference.parquet	third-party sensor/reference streams; rebuild from source
+11296	data/processed/advio/advio-23/events.parquet	third-party sensor/reference streams; rebuild from source
+1759413	data/processed/advio/advio-23/imu.parquet	third-party sensor/reference streams; rebuild from source
+1658531	data/processed/advio/advio-23/vio.parquet	third-party sensor/reference streams; rebuild from source
+254251	data/processed/perfloc/AS4_2017101603_Google_Pixel_XL_google/anchor_intervals.parquet	third-party sensor/reference streams; rebuild from source
+17857	data/processed/perfloc/AS4_2017101603_Google_Pixel_XL_google/anchors.parquet	third-party sensor/reference streams; rebuild from source
+236434	data/processed/perfloc/AS4_2017101603_Google_Pixel_XL_google/barometer.parquet	third-party sensor/reference streams; rebuild from source
+3257546	data/processed/perfloc/AS4_2017101603_Google_Pixel_XL_google/imu.parquet	third-party sensor/reference streams; rebuild from source
+279231	data/processed/perfloc/AS4_2017111601_LGE_VS986_lge/anchor_intervals.parquet	third-party sensor/reference streams; rebuild from source
+17820	data/processed/perfloc/AS4_2017111601_LGE_VS986_lge/anchors.parquet	third-party sensor/reference streams; rebuild from source
+2140381	data/processed/perfloc/AS4_2017111601_LGE_VS986_lge/barometer.parquet	third-party sensor/reference streams; rebuild from source
+4561687	data/processed/perfloc/AS4_2017111601_LGE_VS986_lge/imu.parquet	third-party sensor/reference streams; rebuild from source
+218121	data/processed/perfloc/AS4_2017111601_OnePlus_ONE_A2001_OnePlus/anchor_intervals.parquet	third-party sensor/reference streams; rebuild from source
+17900	data/processed/perfloc/AS4_2017111601_OnePlus_ONE_A2001_OnePlus/anchors.parquet	third-party sensor/reference streams; rebuild from source
+5095306	data/processed/perfloc/AS4_2017111601_OnePlus_ONE_A2001_OnePlus/imu.parquet	third-party sensor/reference streams; rebuild from source
+270854	data/processed/perfloc/AS4_2017111601_motorola_Nexus_6_google/anchor_intervals.parquet	third-party sensor/reference streams; rebuild from source
+17891	data/processed/perfloc/AS4_2017111601_motorola_Nexus_6_google/anchors.parquet	third-party sensor/reference streams; rebuild from source
+800348	data/processed/perfloc/AS4_2017111601_motorola_Nexus_6_google/barometer.parquet	third-party sensor/reference streams; rebuild from source
+5511265	data/processed/perfloc/AS4_2017111601_motorola_Nexus_6_google/imu.parquet	third-party sensor/reference streams; rebuild from source
+249878	data/processed/perfloc/AS4_2017111601_samsung_SM_G920V_Verizon/anchor_intervals.parquet	third-party sensor/reference streams; rebuild from source
+17923	data/processed/perfloc/AS4_2017111601_samsung_SM_G920V_Verizon/anchors.parquet	third-party sensor/reference streams; rebuild from source
+178123	data/processed/perfloc/AS4_2017111601_samsung_SM_G920V_Verizon/barometer.parquet	third-party sensor/reference streams; rebuild from source
+4667219	data/processed/perfloc/AS4_2017111601_samsung_SM_G920V_Verizon/imu.parquet	third-party sensor/reference streams; rebuild from source
+29585	data/processed/perfloc/AS5_2017111702_LGE_VS986_lge/anchor_intervals.parquet	third-party sensor/reference streams; rebuild from source
+13124	data/processed/perfloc/AS5_2017111702_LGE_VS986_lge/anchors.parquet	third-party sensor/reference streams; rebuild from source
+538849	data/processed/perfloc/AS5_2017111702_LGE_VS986_lge/barometer.parquet	third-party sensor/reference streams; rebuild from source
+1162256	data/processed/perfloc/AS5_2017111702_LGE_VS986_lge/imu.parquet	third-party sensor/reference streams; rebuild from source
+28877	data/processed/perfloc/AS5_2017111702_OnePlus_ONE_A2001_OnePlus/anchor_intervals.parquet	third-party sensor/reference streams; rebuild from source
+13166	data/processed/perfloc/AS5_2017111702_OnePlus_ONE_A2001_OnePlus/anchors.parquet	third-party sensor/reference streams; rebuild from source
+1344982	data/processed/perfloc/AS5_2017111702_OnePlus_ONE_A2001_OnePlus/imu.parquet	third-party sensor/reference streams; rebuild from source
+29684	data/processed/perfloc/AS5_2017111702_motorola_Nexus_6_google/anchor_intervals.parquet	third-party sensor/reference streams; rebuild from source
+13169	data/processed/perfloc/AS5_2017111702_motorola_Nexus_6_google/anchors.parquet	third-party sensor/reference streams; rebuild from source
+220803	data/processed/perfloc/AS5_2017111702_motorola_Nexus_6_google/barometer.parquet	third-party sensor/reference streams; rebuild from source
+1392432	data/processed/perfloc/AS5_2017111702_motorola_Nexus_6_google/imu.parquet	third-party sensor/reference streams; rebuild from source
+29567	data/processed/perfloc/AS5_2017111702_samsung_SM_G920V_Verizon/anchor_intervals.parquet	third-party sensor/reference streams; rebuild from source
+13169	data/processed/perfloc/AS5_2017111702_samsung_SM_G920V_Verizon/anchors.parquet	third-party sensor/reference streams; rebuild from source
+55824	data/processed/perfloc/AS5_2017111702_samsung_SM_G920V_Verizon/barometer.parquet	third-party sensor/reference streams; rebuild from source
+1287542	data/processed/perfloc/AS5_2017111702_samsung_SM_G920V_Verizon/imu.parquet	third-party sensor/reference streams; rebuild from source
+29626	data/processed/perfloc/AS5_2017111703_Google_Pixel_XL_google/anchor_intervals.parquet	third-party sensor/reference streams; rebuild from source
+13160	data/processed/perfloc/AS5_2017111703_Google_Pixel_XL_google/anchors.parquet	third-party sensor/reference streams; rebuild from source
+83065	data/processed/perfloc/AS5_2017111703_Google_Pixel_XL_google/barometer.parquet	third-party sensor/reference streams; rebuild from source
+1015641	data/processed/perfloc/AS5_2017111703_Google_Pixel_XL_google/imu.parquet	third-party sensor/reference streams; rebuild from source
+66	data/raw/advio/.gitkeep	input-data directory
+68	data/raw/perfloc/.gitkeep	input-data directory
+4972741	experiments/accuracy_upgrade/cache/sensors/AS4_2017101603_Google_Pixel_XL_google.npz	sensor stream cache
+6144065	experiments/accuracy_upgrade/cache/sensors/AS4_2017111601_LGE_VS986_lge.npz	sensor stream cache
+6330822	experiments/accuracy_upgrade/cache/sensors/AS4_2017111601_motorola_Nexus_6_google.npz	sensor stream cache
+6946326	experiments/accuracy_upgrade/cache/sensors/AS4_2017111601_samsung_SM_G920V_Verizon.npz	sensor stream cache
+1619072	experiments/accuracy_upgrade/cache/sensors/AS5_2017111702_LGE_VS986_lge.npz	sensor stream cache
+1710977	experiments/accuracy_upgrade/cache/sensors/AS5_2017111702_motorola_Nexus_6_google.npz	sensor stream cache
+1846026	experiments/accuracy_upgrade/cache/sensors/AS5_2017111702_samsung_SM_G920V_Verizon.npz	sensor stream cache
+1581144	experiments/accuracy_upgrade/cache/sensors/AS5_2017111703_Google_Pixel_XL_google.npz	sensor stream cache
+2917218	experiments/accuracy_upgrade/cache/sensors/advio-01.npz	sensor stream cache
+2273839	experiments/accuracy_upgrade/cache/sensors/advio-02.npz	sensor stream cache
+1693406	experiments/accuracy_upgrade/cache/sensors/advio-03.npz	sensor stream cache
+1343666	experiments/accuracy_upgrade/cache/sensors/advio-04.npz	sensor stream cache
+1851090	experiments/accuracy_upgrade/cache/sensors/advio-05.npz	sensor stream cache
+3122400	experiments/accuracy_upgrade/cache/sensors/advio-06.npz	sensor stream cache
+1089563	experiments/accuracy_upgrade/cache/sensors/advio-07.npz	sensor stream cache
+1246611	experiments/accuracy_upgrade/cache/sensors/advio-08.npz	sensor stream cache
+1121488	experiments/accuracy_upgrade/cache/sensors/advio-09.npz	sensor stream cache
+1430110	experiments/accuracy_upgrade/cache/sensors/advio-10.npz	sensor stream cache
+2354264	experiments/accuracy_upgrade/cache/sensors/advio-11.npz	sensor stream cache
+1336113	experiments/accuracy_upgrade/cache/sensors/advio-12.npz	sensor stream cache
+1747623	experiments/accuracy_upgrade/cache/sensors/advio-13.npz	sensor stream cache
+1310953	experiments/accuracy_upgrade/cache/sensors/advio-14.npz	sensor stream cache
+612322	experiments/accuracy_upgrade/cache/sensors/advio-15.npz	sensor stream cache
+1690036	experiments/accuracy_upgrade/cache/sensors/advio-16.npz	sensor stream cache
+1812077	experiments/accuracy_upgrade/cache/sensors/advio-17.npz	sensor stream cache
+2227856	experiments/accuracy_upgrade/cache/sensors/advio-18.npz	sensor stream cache
+1643423	experiments/accuracy_upgrade/cache/sensors/advio-19.npz	sensor stream cache
+3421507	experiments/accuracy_upgrade/cache/sensors/advio-20.npz	sensor stream cache
+3567737	experiments/accuracy_upgrade/cache/sensors/advio-21.npz	sensor stream cache
+4319956	experiments/accuracy_upgrade/cache/sensors/advio-22.npz	sensor stream cache
+2342978	experiments/accuracy_upgrade/cache/sensors/advio-23.npz	sensor stream cache
+5	experiments/mst_cnn_holdout_20261206/additional_worker.pid	runtime process ID
+5	experiments/mst_cnn_holdout_20261206/evaluate.pid	runtime process ID
+5	experiments/mst_cnn_holdout_20261206/queue.pid	runtime process ID
+5	experiments/mst_cnn_nativeonly_20261206/eval.pid	runtime process ID
+5	experiments/mst_cnn_nativeonly_20261206/queue.pid	runtime process ID
+5	experiments/mst_ppn_gru_holdout_20261206/eval.pid	runtime process ID
+5	experiments/mst_ppn_gru_holdout_20261206/queue.pid	runtime process ID
+19058648	experiments/mst_resub_20261125/delivery/mst_resubmission_experiments_20261125.zip	redundant nested archive; expanded results present
+5	outputs/logs/phase11_5/audit_ipin2025_stage_a.pid	runtime process ID
+6	outputs/logs/phase8_5/backbone_full.pid	runtime process ID
+6	outputs/logs/phase8_5/backbone_independent_event.pid	runtime process ID
+6	outputs/logs/phase8_5/core_advio_outer_1.pid	runtime process ID
+6	outputs/logs/phase8_5/core_advio_outer_2.pid	runtime process ID
+6	outputs/logs/phase8_5/core_advio_outer_3.pid	runtime process ID
+6	outputs/logs/phase8_5/core_advio_outer_4.pid	runtime process ID
+6	outputs/logs/phase8_5/source_train.pid	runtime process ID
+6	outputs/logs/phase8_5/source_train_advio_outer_1.pid	runtime process ID
+6	outputs/logs/phase8_5/source_train_advio_outer_2.pid	runtime process ID
+6	outputs/logs/phase8_5/source_train_advio_outer_3.pid	runtime process ID
+6	outputs/logs/phase8_5/source_train_advio_outer_4.pid	runtime process ID
+6	outputs/logs/phase8_5/source_train_batch8.pid	runtime process ID
+6	outputs/logs/phase8_5/source_train_cached.pid	runtime process ID
+6	outputs/logs/phase8_5/source_train_final.pid	runtime process ID
+6	outputs/logs/phase8_5/target_blind.pid	runtime process ID
+6	outputs/logs/phase8_5/target_blind_strict.pid	runtime process ID

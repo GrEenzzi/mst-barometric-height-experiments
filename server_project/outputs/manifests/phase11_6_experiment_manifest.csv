@@ -1,0 +1,8 @@
+phase,dataset_id,activity,model_training,model_inference,checkpoint_loaded,zero_shot,rate_sweep_executed,phase12_started,status,evidence
+11.6,ipin2024_track4,archive,False,False,False,False,False,False,audit_complete,Downloaded first; API integrity and archive audit passed
+11.6,ipin2023_track4,archive,False,False,False,False,False,False,audit_complete,Downloaded after 2024 failed Full gate; integrity/audit passed
+11.6,ipin2022_track4,archive,False,False,False,False,False,False,audit_complete,Downloaded after 2023 failed Full gate and metadata remained promising; integrity/audit passed
+11.6,ipin2021_track4,metadata/discovery only,False,False,False,False,False,False,audit_complete,"Metadata-only; no official evidence of independent metric z, so archive not downloaded"
+11.6,android_uliss_2024,metadata/discovery only,False,False,False,False,False,False,audit_complete,5.60 GB archive suppressed: metadata pre-gate did not prove independent timestamped indoor metric z
+11.6,android_devices_2023,metadata/discovery only,False,False,False,False,False,False,audit_complete,Metadata-only policy; archive not downloaded
+11.6,magnefi,metadata/discovery only,False,False,False,False,False,False,audit_complete,Official DOI/full-text discovery only; no unofficial mirror used

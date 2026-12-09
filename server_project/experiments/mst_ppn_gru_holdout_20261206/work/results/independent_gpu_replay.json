@@ -1,0 +1,288 @@
+{
+  "verified": true,
+  "height_predictions": 19542,
+  "scale_coefficients": 19542,
+  "drift_coefficients": 19542,
+  "height_max_difference_m": 0.0,
+  "scale_max_difference": 0.0,
+  "drift_max_difference_mps": 0.0,
+  "raw_inputs_source": "/root/autodl-tmp/baro_height_fusion/experiments/mst_cnn_holdout_20261206/work/inputs",
+  "replay_sha256": "ef0472e07bfd287a949310b94caf7741ebd726a4b315dc9f3a4f145dac89295b",
+  "torch": "2.5.1+cu124",
+  "comparison_tolerance": 2e-05,
+  "blind_prediction_sha256": "b940cdad8127b1f8297aa77b803bb1b75ab3fe88849b4e28c55b74ba6923697d",
+  "outer_reference_read": false,
+  "device": "NVIDIA GeForce RTX 3080 Ti",
+  "details": [
+    {
+      "fold": 0,
+      "seed": 260730,
+      "view": "native",
+      "windows": 700,
+      "max_error_m": 0.0,
+      "max_scale_difference": 0.0,
+      "max_drift_difference_mps": 0.0
+    },
+    {
+      "fold": 0,
+      "seed": 260730,
+      "view": "unseen",
+      "windows": 700,
+      "max_error_m": 0.0,
+      "max_scale_difference": 0.0,
+      "max_drift_difference_mps": 0.0
+    },
+    {
+      "fold": 0,
+      "seed": 20260731,
+      "view": "native",
+      "windows": 700,
+      "max_error_m": 0.0,
+      "max_scale_difference": 0.0,
+      "max_drift_difference_mps": 0.0
+    },
+    {
+      "fold": 0,
+      "seed": 20260731,
+      "view": "unseen",
+      "windows": 700,
+      "max_error_m": 0.0,
+      "max_scale_difference": 0.0,
+      "max_drift_difference_mps": 0.0
+    },
+    {
+      "fold": 0,
+      "seed": 314159,
+      "view": "native",
+      "windows": 700,
+      "max_error_m": 0.0,
+      "max_scale_difference": 0.0,
+      "max_drift_difference_mps": 0.0
+    },
+    {
+      "fold": 0,
+      "seed": 314159,
+      "view": "unseen",
+      "windows": 700,
+      "max_error_m": 0.0,
+      "max_scale_difference": 0.0,
+      "max_drift_difference_mps": 0.0
+    },
+    {
+      "fold": 1,
+      "seed": 260730,
+      "view": "native",
+      "windows": 655,
+      "max_error_m": 0.0,
+      "max_scale_difference": 0.0,
+      "max_drift_difference_mps": 0.0
+    },
+    {
+      "fold": 1,
+      "seed": 260730,
+      "view": "unseen",
+      "windows": 655,
+      "max_error_m": 0.0,
+      "max_scale_difference": 0.0,
+      "max_drift_difference_mps": 0.0
+    },
+    {
+      "fold": 1,
+      "seed": 20260731,
+      "view": "native",
+      "windows": 655,
+      "max_error_m": 0.0,
+      "max_scale_difference": 0.0,
+      "max_drift_difference_mps": 0.0
+    },
+    {
+      "fold": 1,
+      "seed": 20260731,
+      "view": "unseen",
+      "windows": 655,
+      "max_error_m": 0.0,
+      "max_scale_difference": 0.0,
+      "max_drift_difference_mps": 0.0
+    },
+    {
+      "fold": 1,
+      "seed": 314159,
+      "view": "native",
+      "windows": 655,
+      "max_error_m": 0.0,
+      "max_scale_difference": 0.0,
+      "max_drift_difference_mps": 0.0
+    },
+    {
+      "fold": 1,
+      "seed": 314159,
+      "view": "unseen",
+      "windows": 655,
+      "max_error_m": 0.0,
+      "max_scale_difference": 0.0,
+      "max_drift_difference_mps": 0.0
+    },
+    {
+      "fold": 2,
+      "seed": 260730,
+      "view": "native",
+      "windows": 702,
+      "max_error_m": 0.0,
+      "max_scale_difference": 0.0,
+      "max_drift_difference_mps": 0.0
+    },
+    {
+      "fold": 2,
+      "seed": 260730,
+      "view": "unseen",
+      "windows": 702,
+      "max_error_m": 0.0,
+      "max_scale_difference": 0.0,
+      "max_drift_difference_mps": 0.0
+    },
+    {
+      "fold": 2,
+      "seed": 20260731,
+      "view": "native",
+      "windows": 702,
+      "max_error_m": 0.0,
+      "max_scale_difference": 0.0,
+      "max_drift_difference_mps": 0.0
+    },
+    {
+      "fold": 2,
+      "seed": 20260731,
+      "view": "unseen",
+      "windows": 702,
+      "max_error_m": 0.0,
+      "max_scale_difference": 0.0,
+      "max_drift_difference_mps": 0.0
+    },
+    {
+      "fold": 2,
+      "seed": 314159,
+      "view": "native",
+      "windows": 702,
+      "max_error_m": 0.0,
+      "max_scale_difference": 0.0,
+      "max_drift_difference_mps": 0.0
+    },
+    {
+      "fold": 2,
+      "seed": 314159,
+      "view": "unseen",
+      "windows": 702,
+      "max_error_m": 0.0,
+      "max_scale_difference": 0.0,
+      "max_drift_difference_mps": 0.0
+    },
+    {
+      "fold": 3,
+      "seed": 260730,
+      "view": "native",
+      "windows": 636,
+      "max_error_m": 0.0,
+      "max_scale_difference": 0.0,
+      "max_drift_difference_mps": 0.0
+    },
+    {
+      "fold": 3,
+      "seed": 260730,
+      "view": "unseen",
+      "windows": 636,
+      "max_error_m": 0.0,
+      "max_scale_difference": 0.0,
+      "max_drift_difference_mps": 0.0
+    },
+    {
+      "fold": 3,
+      "seed": 20260731,
+      "view": "native",
+      "windows": 636,
+      "max_error_m": 0.0,
+      "max_scale_difference": 0.0,
+      "max_drift_difference_mps": 0.0
+    },
+    {
+      "fold": 3,
+      "seed": 20260731,
+      "view": "unseen",
+      "windows": 636,
+      "max_error_m": 0.0,
+      "max_scale_difference": 0.0,
+      "max_drift_difference_mps": 0.0
+    },
+    {
+      "fold": 3,
+      "seed": 314159,
+      "view": "native",
+      "windows": 636,
+      "max_error_m": 0.0,
+      "max_scale_difference": 0.0,
+      "max_drift_difference_mps": 0.0
+    },
+    {
+      "fold": 3,
+      "seed": 314159,
+      "view": "unseen",
+      "windows": 636,
+      "max_error_m": 0.0,
+      "max_scale_difference": 0.0,
+      "max_drift_difference_mps": 0.0
+    },
+    {
+      "fold": 4,
+      "seed": 260730,
+      "view": "native",
+      "windows": 564,
+      "max_error_m": 0.0,
+      "max_scale_difference": 0.0,
+      "max_drift_difference_mps": 0.0
+    },
+    {
+      "fold": 4,
+      "seed": 260730,
+      "view": "unseen",
+      "windows": 564,
+      "max_error_m": 0.0,
+      "max_scale_difference": 0.0,
+      "max_drift_difference_mps": 0.0
+    },
+    {
+      "fold": 4,
+      "seed": 20260731,
+      "view": "native",
+      "windows": 564,
+      "max_error_m": 0.0,
+      "max_scale_difference": 0.0,
+      "max_drift_difference_mps": 0.0
+    },
+    {
+      "fold": 4,
+      "seed": 20260731,
+      "view": "unseen",
+      "windows": 564,
+      "max_error_m": 0.0,
+      "max_scale_difference": 0.0,
+      "max_drift_difference_mps": 0.0
+    },
+    {
+      "fold": 4,
+      "seed": 314159,
+      "view": "native",
+      "windows": 564,
+      "max_error_m": 0.0,
+      "max_scale_difference": 0.0,
+      "max_drift_difference_mps": 0.0
+    },
+    {
+      "fold": 4,
+      "seed": 314159,
+      "view": "unseen",
+      "windows": 564,
+      "max_error_m": 0.0,
+      "max_scale_difference": 0.0,
+      "max_drift_difference_mps": 0.0
+    }
+  ]
+}

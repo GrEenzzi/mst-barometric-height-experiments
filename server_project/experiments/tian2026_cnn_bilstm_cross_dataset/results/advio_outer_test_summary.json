@@ -1,0 +1,59 @@
+{
+  "estimand": "ADVIO held-out native 16-s interval, complete-sequence macro",
+  "interval_pooled_16s_mae_m": {
+    "Tian2026_CNNBiLSTM_CF": 0.32074479338424444,
+    "fixed_hypsometric": 0.31706685330781104
+  },
+  "intervals": 3257,
+  "outer_test_changes_after_observation": false,
+  "paired_rmse_difference_vs_PPN_Affine": {
+    "bootstrap_95_ci_high_m": 0.09598716617472995,
+    "bootstrap_95_ci_low_m": 0.015050800741767534,
+    "bootstrap_repetitions": 10000,
+    "bootstrap_seed": 1100314,
+    "candidate_minus_comparator_mean_m": 0.052532755123786044,
+    "paired_units": 23
+  },
+  "paired_rmse_difference_vs_fixed_hypsometric": {
+    "bootstrap_95_ci_high_m": 0.008549613517214416,
+    "bootstrap_95_ci_low_m": 0.001368334707327021,
+    "bootstrap_repetitions": 10000,
+    "bootstrap_seed": 1100314,
+    "candidate_minus_comparator_mean_m": 0.004740406471377536,
+    "paired_units": 23
+  },
+  "per_seed_sequence_macro": [
+    {
+      "seed": "20260731",
+      "sequence_macro_mae_m": 0.3330921347915055,
+      "sequence_macro_rmse_m": 0.42839413545603316
+    },
+    {
+      "seed": "260730",
+      "sequence_macro_mae_m": 0.3297156534207307,
+      "sequence_macro_rmse_m": 0.42544117323766534
+    },
+    {
+      "seed": "314159",
+      "sequence_macro_mae_m": 0.33087137430829994,
+      "sequence_macro_rmse_m": 0.42620277414581337
+    }
+  ],
+  "perfLoc_used": false,
+  "selection_data": "inner validation only",
+  "sequence_macro_16s_mae_m": {
+    "PPN_Affine": 0.27688466032191067,
+    "Tian2026_CNNBiLSTM_CF": 0.33122638750684547,
+    "fixed_hypsometric": 0.32680808696138736
+  },
+  "sequence_macro_16s_rmse_m": {
+    "PPN_Affine": 0.37414660582271786,
+    "Tian2026_CNNBiLSTM_CF": 0.42667936094650394,
+    "fixed_hypsometric": 0.42193895447512636
+  },
+  "sequences": 23,
+  "three_seed_prediction_ensemble_descriptive": {
+    "sequence_macro_16s_mae_m": 0.3308114775382424,
+    "sequence_macro_16s_rmse_m": 0.4261245579027027
+  }
+}

@@ -1,0 +1,23 @@
+schema_version: 1
+stage: smoke
+fold_ids: [advio_outer_0]
+seeds: [260730]
+variants: [full]
+device: cuda
+epochs: 1
+patience: 1
+batch_size_sequences: 2
+max_train_batches: 2
+max_validation_batches: 2
+learning_rate: 0.001
+weight_decay: 0.0001
+gradient_clip_norm: 5.0
+loss:
+  event: 1.0
+  event_horizon: 0.5
+  time_horizon: 0.5
+  huber_delta_m: 0.1
+resume_validation: true
+deterministic: true
+final_paper_result: false
+

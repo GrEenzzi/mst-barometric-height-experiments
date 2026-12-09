@@ -1,0 +1,43 @@
+schema_version: 1
+analysis_id: phase12d_sequence_first_fusion
+primary_learned_method: factorial_rb_qt_static
+estimand:
+  seed_aggregation: mean_within_sequence
+  sequence_aggregation: unweighted_macro_mean
+  independent_unit: complete_ADVIO_sequence
+  sequence_count: 22
+  seeds: [260730, 20260731, 314159]
+  standard_deviation_ddof: 0
+statistics:
+  bootstrap_repetitions: 20000
+  bootstrap_seed: 12012026
+  bootstrap_unit: complete_ADVIO_sequence_after_seed_average
+  wilcoxon_alternative: two-sided
+confirmatory_family:
+  family_id: fusion_primary_three_comparisons
+  multiplicity_adjustment: holm
+  tests:
+    - id: fixed_physics_vs_vio
+      method: fixed_physics_static
+      reference: vio_only
+      sign: method_minus_reference
+    - id: factorial_rb_qt_vs_vio
+      method: factorial_rb_qt_static
+      reference: vio_only
+      sign: method_minus_reference
+    - id: factorial_rb_qt_vs_fixed_physics
+      method: factorial_rb_qt_static
+      reference: fixed_physics_static
+      sign: method_minus_reference
+exploratory_family:
+  family_id: fusion_exploratory_unadjusted
+  multiplicity_adjustment: none
+  references: [vio_only, fixed_physics_static]
+solver_repair:
+  seed: 314159
+  original_maximum_iterations: 100
+  phase12d_maximum_iterations: 1000
+  unchanged_huber_delta: 1.5
+  unchanged_solution_tolerance: 1.0e-6
+  unchanged_objective: huber_irls_weighted_least_squares
+  record_iteration_trace: true

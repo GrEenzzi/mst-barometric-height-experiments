@@ -1,0 +1,156 @@
+schema_version: 1
+status: frozen_phase5
+protocol: deterministic_manual_balanced_5fold
+group_column: sequence_id
+selection_reason: ordinary GroupKFold produced one test fold with zero sequences having
+  reference z range >=3 m; the frozen manual assignment has 2-3 such sequences per
+  test fold
+candidate_annotations_ground_truth: false
+candidate_annotations_balance_reference_only: true
+substantial_vertical_qa_threshold_m: 3.0
+folds:
+- fold_id: advio_outer_0
+  train_groups:
+  - advio-02
+  - advio-03
+  - advio-07
+  - advio-08
+  - advio-09
+  - advio-10
+  - advio-11
+  - advio-12
+  - advio-13
+  - advio-16
+  - advio-17
+  - advio-18
+  - advio-19
+  - advio-21
+  - advio-23
+  validation_groups:
+  - advio-04
+  - advio-06
+  - advio-14
+  - advio-20
+  test_groups:
+  - advio-01
+  - advio-05
+  - advio-15
+  - advio-22
+  group_column: sequence_id
+  overlapping_intervals_inherit_group: true
+- fold_id: advio_outer_1
+  train_groups:
+  - advio-01
+  - advio-03
+  - advio-05
+  - advio-08
+  - advio-09
+  - advio-10
+  - advio-11
+  - advio-15
+  - advio-16
+  - advio-17
+  - advio-18
+  - advio-19
+  - advio-22
+  - advio-23
+  validation_groups:
+  - advio-02
+  - advio-07
+  - advio-12
+  - advio-13
+  - advio-21
+  test_groups:
+  - advio-04
+  - advio-06
+  - advio-14
+  - advio-20
+  group_column: sequence_id
+  overlapping_intervals_inherit_group: true
+- fold_id: advio_outer_2
+  train_groups:
+  - advio-01
+  - advio-04
+  - advio-05
+  - advio-06
+  - advio-09
+  - advio-10
+  - advio-14
+  - advio-15
+  - advio-17
+  - advio-19
+  - advio-20
+  - advio-22
+  - advio-23
+  validation_groups:
+  - advio-03
+  - advio-08
+  - advio-11
+  - advio-16
+  - advio-18
+  test_groups:
+  - advio-02
+  - advio-07
+  - advio-12
+  - advio-13
+  - advio-21
+  group_column: sequence_id
+  overlapping_intervals_inherit_group: true
+- fold_id: advio_outer_3
+  train_groups:
+  - advio-01
+  - advio-02
+  - advio-04
+  - advio-05
+  - advio-06
+  - advio-07
+  - advio-12
+  - advio-13
+  - advio-14
+  - advio-15
+  - advio-20
+  - advio-21
+  - advio-22
+  validation_groups:
+  - advio-09
+  - advio-10
+  - advio-17
+  - advio-19
+  - advio-23
+  test_groups:
+  - advio-03
+  - advio-08
+  - advio-11
+  - advio-16
+  - advio-18
+  group_column: sequence_id
+  overlapping_intervals_inherit_group: true
+- fold_id: advio_outer_4
+  train_groups:
+  - advio-02
+  - advio-03
+  - advio-04
+  - advio-06
+  - advio-07
+  - advio-08
+  - advio-11
+  - advio-12
+  - advio-13
+  - advio-14
+  - advio-16
+  - advio-18
+  - advio-20
+  - advio-21
+  validation_groups:
+  - advio-01
+  - advio-05
+  - advio-15
+  - advio-22
+  test_groups:
+  - advio-09
+  - advio-10
+  - advio-17
+  - advio-19
+  - advio-23
+  group_column: sequence_id
+  overlapping_intervals_inherit_group: true

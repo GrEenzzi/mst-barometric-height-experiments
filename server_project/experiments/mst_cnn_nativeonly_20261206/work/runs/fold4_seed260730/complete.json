@@ -1,0 +1,59 @@
+{
+  "fold": 4,
+  "seed": 260730,
+  "epoch": 62,
+  "val_macro16_m": 0.2525739550972006,
+  "best": 0.24340063276073026,
+  "elapsed_s": 216.23989233374596,
+  "bad_epochs": 20,
+  "best_epoch": 42,
+  "checkpoint_sha256": "87167bd8be5cb9737bd0b40a7b9b58a36000e4cc4dbb99246380b4429d49728d",
+  "parameter_count": 144353,
+  "train_windows": 8406,
+  "validation_windows": 700,
+  "train_groups": [
+    "advio-02",
+    "advio-03",
+    "advio-04",
+    "advio-06",
+    "advio-07",
+    "advio-08",
+    "advio-11",
+    "advio-12",
+    "advio-13",
+    "advio-14",
+    "advio-16",
+    "advio-18",
+    "advio-20",
+    "advio-21"
+  ],
+  "validation_groups": [
+    "advio-01",
+    "advio-05",
+    "advio-15",
+    "advio-22"
+  ],
+  "outer_test_used_for_training": false,
+  "selection": "inner-validation native 16-s sequence-macro RMSE",
+  "architecture": "archived CNN-BiLSTM plus 34 normalized PPN features on the first regression layer",
+  "training_views": [
+    "native"
+  ],
+  "normalizer_views": [
+    "native"
+  ],
+  "held_out_view": "causal_0p75hz",
+  "checkpoint_selection_view": "native",
+  "normalizer_sha256": "b3fe4c3efd20e29e76d156a173ef26614fa63b440d360a0a623f7fa1ea656ce4",
+  "constant_scalar_indices": [
+    12,
+    13,
+    14,
+    15
+  ],
+  "native_trainer_sha256": "402b4df766d37367a08cdc033db8b5a51f33f52117aa67b9c889064f88ed84f1",
+  "imu_normalizer_sha256": "51553a39e6a7e682498b3d8e17e485bd8a8524ccc27059fdcc9bd87eb5a15ff6",
+  "inputs_manifest_sha256": "c5e5a6db28deca60630d90a6ff5235b6ca63ac7a775b4f42007e155e70023db6",
+  "fair_trainer_sha256": "4be38fb62a7f09d687421b2ef2a5099e65605599d98f4cb2967ab4583a19b140",
+  "holdout_trainer_sha256": "402b4df766d37367a08cdc033db8b5a51f33f52117aa67b9c889064f88ed84f1"
+}

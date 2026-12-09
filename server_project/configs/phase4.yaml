@@ -1,0 +1,60 @@
+schema_version: 1
+phase: 4
+compute: cpu
+model_training: false
+final_split_freeze: false
+pressure:
+  native_timestamps_only: true
+  interpolate_to_imu: false
+physics:
+  dry_air_gas_constant_j_kg_k: 287.05
+  gravity_m_s2: 9.80665
+  fixed_temperature_k: 288.15
+  sea_level_pressure_pa: 101325.0
+  isa_lapse_rate_k_m: 0.0065
+filters:
+  selection: predefined_not_test_tuned
+  window_s: 2.0
+  causal: true
+  methods: [raw, moving_average, median]
+advio:
+  group: sequence_id
+  provisional_group_folds: 5
+  event_horizons: [1, 2, 4, 8]
+  time_horizons_s: [2, 4, 8, 16]
+  reference_query: linear_at_native_pressure_timestamp
+  candidate_annotations_as_ground_truth: false
+  advio_23:
+    height_baseline_eligible_if_pressure_and_dense_reference_valid: true
+    use_arkit: false
+perfloc:
+  primary_intervals:
+    - adjacent_anchor_intervals
+    - non_overlapping_eval_intervals
+  all_valid_anchor_pairs:
+    independent_statistics: false
+    use: multiscale_error_structure_only
+  grouped_evaluations:
+    - leave_one_collection_run_out
+    - paired_leave_one_device_out_within_run
+  oneplus:
+    pressure_baseline_eligible: false
+    pressure_imputation: false
+  nexus:
+    raw_anomalies_retained: true
+    median_filter_sensitivity: true
+    anomaly_interval_exclusion_sensitivity_only: true
+calibration:
+  formulas: [scale_only, scale_plus_drift]
+  fit_observations:
+    advio: adjacent_native_pressure_events
+    perfloc: non_overlapping_eval_intervals
+  positive_scale: true
+  test_sequence_fit: false
+statistics:
+  independent_units:
+    advio: sequence_id
+    perfloc: collection_run_id_device_id_non_overlapping_interval
+  bootstrap_seed: 20260728
+  bootstrap_resamples: 2000
+  physics_runs: 1

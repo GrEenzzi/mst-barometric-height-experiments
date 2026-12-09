@@ -1,0 +1,56 @@
+phase: "11.6"
+required_start_commit: "50a8bf4a774a87323d72a6d27601db550188bdd7"
+audit_only: true
+candidate_root: /root/autodl-tmp/datasets/third_dataset_audit
+large_archive_threshold_bytes: 2000000000
+large_archive_extra_free_bytes: 16106127360
+maximum_ipin_full_downloads: 3
+candidates:
+  - id: ipin2024_track4
+    priority: 1
+    kind: ipin_track4
+    record_id: "14501047"
+    expected_key: 2024_IPIN_Competition_Track04.zip
+    expected_title_contains: IPIN 2024 Competition Track 4
+    download_policy: first_archive
+  - id: ipin2023_track4
+    priority: 2
+    kind: ipin_track4
+    record_id: "8399764"
+    expected_key: 2023_IPIN_Competition_Track04.zip
+    expected_title_contains: IPIN 2023 Competition Track 4
+    download_policy: if_no_full
+  - id: ipin2022_track4
+    priority: 3
+    kind: ipin_track4
+    record_id: "10497364"
+    expected_key: 2022_IPIN_Competition_Track04.zip
+    expected_title_contains: IPIN 2022 Competition Track 4
+    download_policy: if_no_full_and_metadata_promising
+  - id: ipin2021_track4
+    priority: 4
+    kind: ipin_track4
+    record_id: "10497732"
+    expected_key: 2021_IPIN_Competition_Track04.zip
+    expected_title_contains: IPIN 2021 Competition Track 4
+    download_policy: metadata_only
+  - id: android_uliss_2024
+    priority: 5
+    kind: android_uliss
+    record_id: "12566912"
+    expected_key: Android_GNSS_Dataset_Nantes.zip
+    expected_title_contains: Android Smart Devices and ULISS
+    download_policy: metadata_pregate_only
+  - id: android_devices_2023
+    priority: 6
+    kind: android_uliss
+    record_id: "8340005"
+    expected_key: Android_GNSS_Dataset_Hervanta.zip
+    expected_title_contains: Android Smart Devices
+    download_policy: metadata_only
+  - id: magnefi
+    priority: 7
+    kind: magnefi
+    doi: "10.32604/cmc.2022.020610"
+    official_url: https://www.techscience.com/cmc/v73n1/47753
+    download_policy: discovery_only

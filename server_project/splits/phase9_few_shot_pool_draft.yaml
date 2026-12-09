@@ -1,0 +1,212 @@
+schema_version: 1
+status: phase9_draft_frozen_phase8
+used_in_phase8: false
+target_labels_used_for_phase8_fit_or_calibration: false
+interval_identity_overlap_with_phase8_primary: false
+shots:
+- 0
+- 1
+- 3
+- 5
+selection_rule: deterministic_earliest_valid_id_disjoint_anchor_pairs
+groups:
+- scenario_id: AS4
+  collection_run_id: perfloc-additional-as4-2017101603
+  device_id: Google_Pixel_XL_google
+  sequence_id: AS4_2017101603_Google_Pixel_XL_google
+  candidate_interval_ids:
+  - 634572a0651dbdadb81c8e50
+  - 6644902fa7fd4ce8d437e264
+  - 718df6b85eb9b4feff450b06
+  - c59f6439dc1271324d800bc5
+  - 8f27403909a602ba6e26f2d1
+  shot_prefixes:
+    '0': []
+    '1':
+    - 634572a0651dbdadb81c8e50
+    '3':
+    - 634572a0651dbdadb81c8e50
+    - 6644902fa7fd4ce8d437e264
+    - 718df6b85eb9b4feff450b06
+    '5':
+    - 634572a0651dbdadb81c8e50
+    - 6644902fa7fd4ce8d437e264
+    - 718df6b85eb9b4feff450b06
+    - c59f6439dc1271324d800bc5
+    - 8f27403909a602ba6e26f2d1
+  phase9_evaluation_must_exclude_calibration_ids: true
+- scenario_id: AS4
+  collection_run_id: perfloc-additional-as4-2017111601
+  device_id: LGE_VS986_lge
+  sequence_id: AS4_2017111601_LGE_VS986_lge
+  candidate_interval_ids:
+  - de62fe88f650680e9839668f
+  - ffef293a09d43b5869b9a2bf
+  - c12ad43805b9aa17c7310678
+  - eab3099ab92166849041dfa9
+  - 79e296c34ea6ebe932803313
+  shot_prefixes:
+    '0': []
+    '1':
+    - de62fe88f650680e9839668f
+    '3':
+    - de62fe88f650680e9839668f
+    - ffef293a09d43b5869b9a2bf
+    - c12ad43805b9aa17c7310678
+    '5':
+    - de62fe88f650680e9839668f
+    - ffef293a09d43b5869b9a2bf
+    - c12ad43805b9aa17c7310678
+    - eab3099ab92166849041dfa9
+    - 79e296c34ea6ebe932803313
+  phase9_evaluation_must_exclude_calibration_ids: true
+- scenario_id: AS4
+  collection_run_id: perfloc-additional-as4-2017111601
+  device_id: motorola_Nexus_6_google
+  sequence_id: AS4_2017111601_motorola_Nexus_6_google
+  candidate_interval_ids:
+  - dd8923cace0117993a1a89ee
+  - 275743cb9e924b73bb67ac12
+  - 0e95940165dc897c90af8bcd
+  - b113c4a71b76f50292ceb5ef
+  - 84aafc52d36a95fa2af85d1e
+  shot_prefixes:
+    '0': []
+    '1':
+    - dd8923cace0117993a1a89ee
+    '3':
+    - dd8923cace0117993a1a89ee
+    - 275743cb9e924b73bb67ac12
+    - 0e95940165dc897c90af8bcd
+    '5':
+    - dd8923cace0117993a1a89ee
+    - 275743cb9e924b73bb67ac12
+    - 0e95940165dc897c90af8bcd
+    - b113c4a71b76f50292ceb5ef
+    - 84aafc52d36a95fa2af85d1e
+  phase9_evaluation_must_exclude_calibration_ids: true
+- scenario_id: AS4
+  collection_run_id: perfloc-additional-as4-2017111601
+  device_id: samsung_SM_G920V_Verizon
+  sequence_id: AS4_2017111601_samsung_SM_G920V_Verizon
+  candidate_interval_ids:
+  - 24fb3dd5d72a118a9daac1ca
+  - 9f6ff023f0e1f4a3c8c045ab
+  - 02673770407b65496f152648
+  - 8aa1ca38d966182137eda970
+  - dee321d3d143ef71f4ef86c2
+  shot_prefixes:
+    '0': []
+    '1':
+    - 24fb3dd5d72a118a9daac1ca
+    '3':
+    - 24fb3dd5d72a118a9daac1ca
+    - 9f6ff023f0e1f4a3c8c045ab
+    - 02673770407b65496f152648
+    '5':
+    - 24fb3dd5d72a118a9daac1ca
+    - 9f6ff023f0e1f4a3c8c045ab
+    - 02673770407b65496f152648
+    - 8aa1ca38d966182137eda970
+    - dee321d3d143ef71f4ef86c2
+  phase9_evaluation_must_exclude_calibration_ids: true
+- scenario_id: AS5
+  collection_run_id: perfloc-additional-as5-2017111702
+  device_id: LGE_VS986_lge
+  sequence_id: AS5_2017111702_LGE_VS986_lge
+  candidate_interval_ids:
+  - 5127fbdf2b0804cf37340008
+  - b29ac8a5951b0d5dc404e39a
+  - ecfb9ac540ac578e4826e315
+  - 761783b6ad38db0feb813265
+  - 170317fe15998bb2f390d091
+  shot_prefixes:
+    '0': []
+    '1':
+    - 5127fbdf2b0804cf37340008
+    '3':
+    - 5127fbdf2b0804cf37340008
+    - b29ac8a5951b0d5dc404e39a
+    - ecfb9ac540ac578e4826e315
+    '5':
+    - 5127fbdf2b0804cf37340008
+    - b29ac8a5951b0d5dc404e39a
+    - ecfb9ac540ac578e4826e315
+    - 761783b6ad38db0feb813265
+    - 170317fe15998bb2f390d091
+  phase9_evaluation_must_exclude_calibration_ids: true
+- scenario_id: AS5
+  collection_run_id: perfloc-additional-as5-2017111702
+  device_id: motorola_Nexus_6_google
+  sequence_id: AS5_2017111702_motorola_Nexus_6_google
+  candidate_interval_ids:
+  - 1718b163c99aea6b46eb30c9
+  - 33845dab841c7cdb00e4b3d0
+  - 60f6d3f594155c6242f99121
+  - 62e7ae3e6eaa619eae24c1f6
+  - 5ce02d81088b3c1b33c039c3
+  shot_prefixes:
+    '0': []
+    '1':
+    - 1718b163c99aea6b46eb30c9
+    '3':
+    - 1718b163c99aea6b46eb30c9
+    - 33845dab841c7cdb00e4b3d0
+    - 60f6d3f594155c6242f99121
+    '5':
+    - 1718b163c99aea6b46eb30c9
+    - 33845dab841c7cdb00e4b3d0
+    - 60f6d3f594155c6242f99121
+    - 62e7ae3e6eaa619eae24c1f6
+    - 5ce02d81088b3c1b33c039c3
+  phase9_evaluation_must_exclude_calibration_ids: true
+- scenario_id: AS5
+  collection_run_id: perfloc-additional-as5-2017111702
+  device_id: samsung_SM_G920V_Verizon
+  sequence_id: AS5_2017111702_samsung_SM_G920V_Verizon
+  candidate_interval_ids:
+  - 7a83a989b306a7aabec67f52
+  - e0718d563b9e00e0b3d49872
+  - 5a37eb8efcc43e98ae2e95ee
+  - dcbfb2b240f65dc08b691603
+  - 9ad5f98b5551406b97cdf8a6
+  shot_prefixes:
+    '0': []
+    '1':
+    - 7a83a989b306a7aabec67f52
+    '3':
+    - 7a83a989b306a7aabec67f52
+    - e0718d563b9e00e0b3d49872
+    - 5a37eb8efcc43e98ae2e95ee
+    '5':
+    - 7a83a989b306a7aabec67f52
+    - e0718d563b9e00e0b3d49872
+    - 5a37eb8efcc43e98ae2e95ee
+    - dcbfb2b240f65dc08b691603
+    - 9ad5f98b5551406b97cdf8a6
+  phase9_evaluation_must_exclude_calibration_ids: true
+- scenario_id: AS5
+  collection_run_id: perfloc-additional-as5-2017111703
+  device_id: Google_Pixel_XL_google
+  sequence_id: AS5_2017111703_Google_Pixel_XL_google
+  candidate_interval_ids:
+  - 077354d477d6737231c17108
+  - 541c2f5f2974b142e81fa654
+  - 596b39b3788de2bbfd6577bf
+  - f4a5301105540213fed4a077
+  - c8ac417fb091f53e9fab54d3
+  shot_prefixes:
+    '0': []
+    '1':
+    - 077354d477d6737231c17108
+    '3':
+    - 077354d477d6737231c17108
+    - 541c2f5f2974b142e81fa654
+    - 596b39b3788de2bbfd6577bf
+    '5':
+    - 077354d477d6737231c17108
+    - 541c2f5f2974b142e81fa654
+    - 596b39b3788de2bbfd6577bf
+    - f4a5301105540213fed4a077
+    - c8ac417fb091f53e9fab54d3
+  phase9_evaluation_must_exclude_calibration_ids: true

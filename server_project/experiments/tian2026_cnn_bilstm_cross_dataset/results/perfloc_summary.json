@@ -1,0 +1,82 @@
+{
+  "four_run_macro_mae_m": {
+    "Fixed hypsometric": 0.26076482120803013,
+    "PPN-Affine": 0.3415183384938857,
+    "Tian2026-CNNBiLSTM-CF": 0.275708834702587
+  },
+  "independent_external_units": "four collection runs",
+  "interval_level_significance_tests": false,
+  "interval_pooled": {
+    "Fixed hypsometric": {
+      "bias_m": 0.014651473728489099,
+      "mae_m": 0.2679025963407907,
+      "n": 388,
+      "rmse_m": 0.36380860278744787
+    },
+    "PPN-Affine": {
+      "bias_m": -0.013799287028516431,
+      "mae_m": 0.26465256033431317,
+      "n": 388,
+      "rmse_m": 0.3639199486433949
+    },
+    "Tian2026-CNNBiLSTM-CF": {
+      "bias_m": 0.0036786576427557567,
+      "mae_m": 0.27074307114389756,
+      "n": 388,
+      "rmse_m": 0.36446270151733035
+    }
+  },
+  "intervals": 388,
+  "reference_first_loaded_after_blind_hash": true,
+  "runs": 4,
+  "scenario_descriptive": [
+    {
+      "bias_m": 0.023048861340333557,
+      "mae_m": 0.26561987054014913,
+      "method": "Fixed hypsometric",
+      "n": 364,
+      "rmse_m": 0.36170631699568256,
+      "scenario_id": "AS4"
+    },
+    {
+      "bias_m": 0.012014842118973735,
+      "mae_m": 0.2679631164554711,
+      "method": "Tian2026-CNNBiLSTM-CF",
+      "n": 364,
+      "rmse_m": 0.3619407634027365,
+      "scenario_id": "AS4"
+    },
+    {
+      "bias_m": 0.0018431476620195055,
+      "mae_m": 0.25040209628934557,
+      "method": "PPN-Affine",
+      "n": 364,
+      "rmse_m": 0.3379128002463578,
+      "scenario_id": "AS4"
+    },
+    {
+      "bias_m": -0.11270890505115194,
+      "mae_m": 0.30252393765052155,
+      "method": "Fixed hypsometric",
+      "n": 24,
+      "rmse_m": 0.39432157142831015,
+      "scenario_id": "AS5"
+    },
+    {
+      "bias_m": -0.12275347357988359,
+      "mae_m": 0.3129057172516981,
+      "method": "Tian2026-CNNBiLSTM-CF",
+      "n": 24,
+      "rmse_m": 0.40077119864842314,
+      "scenario_id": "AS5"
+    },
+    {
+      "bias_m": -0.2510428798349782,
+      "mae_m": 0.48078459834965565,
+      "method": "PPN-Affine",
+      "n": 24,
+      "rmse_m": 0.6397420317464961,
+      "scenario_id": "AS5"
+    }
+  ]
+}

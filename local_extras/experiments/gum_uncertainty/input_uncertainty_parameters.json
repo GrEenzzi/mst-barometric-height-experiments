@@ -1,0 +1,429 @@
+{
+  "folds": {
+    "0": {
+      "candidate_nonoverlap_16s_intervals": 134,
+      "classification": "empirical short-term repeatability component under inner-training low-motion conditions; not calibration-certified",
+      "fold_id": "advio_outer_0",
+      "imu_covariance": [
+        [
+          0.139884950590854,
+          -0.005508691345731798,
+          0.0012928534578236952,
+          0.0010400015069407958,
+          -0.012641275221969226,
+          -0.006682190239101547
+        ],
+        [
+          -0.005508691345731798,
+          0.3915836054445065,
+          0.10425837116792425,
+          -0.01342617511822202,
+          0.00411162466358395,
+          -0.003250041172291243
+        ],
+        [
+          0.0012928534578236952,
+          0.10425837116792425,
+          0.8102353249876074,
+          -0.010043029030328086,
+          -0.006666174979724281,
+          -0.005902308310687377
+        ],
+        [
+          0.0010400015069407958,
+          -0.01342617511822202,
+          -0.010043029030328086,
+          0.02665707007239336,
+          0.0009405565431189886,
+          -0.0009189460925720165
+        ],
+        [
+          -0.012641275221969226,
+          0.00411162466358395,
+          -0.006666174979724281,
+          0.0009405565431189886,
+          0.023477238494016072,
+          0.0033653276298212637
+        ],
+        [
+          -0.006682190239101547,
+          -0.003250041172291243,
+          -0.005902308310687377,
+          -0.0009189460925720165,
+          0.0033653276298212637,
+          0.006283676677755332
+        ]
+      ],
+      "imu_covariance_order": [
+        "acc_x_mps2",
+        "acc_y_mps2",
+        "acc_z_mps2",
+        "gyro_x_rps",
+        "gyro_y_rps",
+        "gyro_z_rps"
+      ],
+      "imu_synchronized_residual_rows": 30082,
+      "inner_training_sequences": [
+        "advio-02",
+        "advio-03",
+        "advio-07",
+        "advio-08",
+        "advio-09",
+        "advio-10",
+        "advio-11",
+        "advio-12",
+        "advio-13",
+        "advio-16",
+        "advio-17",
+        "advio-18",
+        "advio-19",
+        "advio-21",
+        "advio-23"
+      ],
+      "pressure_ar1_rho_per_native_event": 0.8837450091378292,
+      "pressure_residual_count": 294,
+      "pressure_sigma_pa": 2.042571452720497,
+      "selected_low_motion_intervals": 18,
+      "selection_rule": "lowest quintile of mean within-fold ranks of accelerometer-norm MAD and gyro-norm median"
+    },
+    "1": {
+      "candidate_nonoverlap_16s_intervals": 134,
+      "classification": "empirical short-term repeatability component under inner-training low-motion conditions; not calibration-certified",
+      "fold_id": "advio_outer_1",
+      "imu_covariance": [
+        [
+          0.09420221444130464,
+          0.001683884845932094,
+          -0.010305972646905874,
+          0.001660775913635189,
+          -0.011446260972540995,
+          -0.003993131106752425
+        ],
+        [
+          0.001683884845932094,
+          0.3915053721626224,
+          0.02699190748808445,
+          -0.0018715454799367265,
+          0.0035489472785621774,
+          -0.0019557205546739814
+        ],
+        [
+          -0.010305972646905874,
+          0.02699190748808445,
+          0.7690685266789019,
+          -0.005717891805308841,
+          -0.01298147047158481,
+          -0.003404121875717886
+        ],
+        [
+          0.001660775913635189,
+          -0.0018715454799367265,
+          -0.005717891805308841,
+          0.016486465292685517,
+          0.0004580855659568031,
+          -0.0003431043679867526
+        ],
+        [
+          -0.011446260972540995,
+          0.0035489472785621774,
+          -0.01298147047158481,
+          0.0004580855659568031,
+          0.028436335307772183,
+          0.003590446283847385
+        ],
+        [
+          -0.003993131106752425,
+          -0.0019557205546739814,
+          -0.003404121875717886,
+          -0.0003431043679867526,
+          0.003590446283847385,
+          0.0044161779684801115
+        ]
+      ],
+      "imu_covariance_order": [
+        "acc_x_mps2",
+        "acc_y_mps2",
+        "acc_z_mps2",
+        "gyro_x_rps",
+        "gyro_y_rps",
+        "gyro_z_rps"
+      ],
+      "imu_synchronized_residual_rows": 31549,
+      "inner_training_sequences": [
+        "advio-01",
+        "advio-03",
+        "advio-05",
+        "advio-08",
+        "advio-09",
+        "advio-10",
+        "advio-11",
+        "advio-15",
+        "advio-16",
+        "advio-17",
+        "advio-18",
+        "advio-19",
+        "advio-22",
+        "advio-23"
+      ],
+      "pressure_ar1_rho_per_native_event": 0.8926434198837573,
+      "pressure_residual_count": 308,
+      "pressure_sigma_pa": 1.7308760355877892,
+      "selected_low_motion_intervals": 19,
+      "selection_rule": "lowest quintile of mean within-fold ranks of accelerometer-norm MAD and gyro-norm median"
+    },
+    "2": {
+      "candidate_nonoverlap_16s_intervals": 134,
+      "classification": "empirical short-term repeatability component under inner-training low-motion conditions; not calibration-certified",
+      "fold_id": "advio_outer_2",
+      "imu_covariance": [
+        [
+          0.08524957185077628,
+          -0.0003683870545004738,
+          -0.0009878777145132858,
+          0.0004754497310453136,
+          -0.005041587126446887,
+          -0.0034542349826868265
+        ],
+        [
+          -0.0003683870545004738,
+          0.3599121032764212,
+          -0.0057572660290345955,
+          0.0007812218385207768,
+          0.004578112932622639,
+          -0.0013047761322695797
+        ],
+        [
+          -0.0009878777145132858,
+          -0.0057572660290345955,
+          0.7560464955801122,
+          -5.811093574492476e-05,
+          -0.00995615813806522,
+          -0.00241143650732025
+        ],
+        [
+          0.0004754497310453136,
+          0.0007812218385207768,
+          -5.811093574492476e-05,
+          0.016938113565312756,
+          -0.0005187248353551787,
+          0.00011782892776003927
+        ],
+        [
+          -0.005041587126446887,
+          0.004578112932622639,
+          -0.00995615813806522,
+          -0.0005187248353551787,
+          0.03813365720105461,
+          0.006319936227987559
+        ],
+        [
+          -0.0034542349826868265,
+          -0.0013047761322695797,
+          -0.00241143650732025,
+          0.00011782892776003927,
+          0.006319936227987559,
+          0.005384387835068946
+        ]
+      ],
+      "imu_covariance_order": [
+        "acc_x_mps2",
+        "acc_y_mps2",
+        "acc_z_mps2",
+        "gyro_x_rps",
+        "gyro_y_rps",
+        "gyro_z_rps"
+      ],
+      "imu_synchronized_residual_rows": 36415,
+      "inner_training_sequences": [
+        "advio-01",
+        "advio-04",
+        "advio-05",
+        "advio-06",
+        "advio-09",
+        "advio-10",
+        "advio-14",
+        "advio-15",
+        "advio-17",
+        "advio-19",
+        "advio-20",
+        "advio-22",
+        "advio-23"
+      ],
+      "pressure_ar1_rho_per_native_event": 0.8892629265187614,
+      "pressure_residual_count": 358,
+      "pressure_sigma_pa": 1.994746352603381,
+      "selected_low_motion_intervals": 22,
+      "selection_rule": "lowest quintile of mean within-fold ranks of accelerometer-norm MAD and gyro-norm median"
+    },
+    "3": {
+      "candidate_nonoverlap_16s_intervals": 141,
+      "classification": "empirical short-term repeatability component under inner-training low-motion conditions; not calibration-certified",
+      "fold_id": "advio_outer_3",
+      "imu_covariance": [
+        [
+          0.08493241914529719,
+          -0.010301122342202734,
+          -0.0006508216027630388,
+          -3.776588654927602e-05,
+          -0.004365265561226025,
+          -0.0028993714707997633
+        ],
+        [
+          -0.010301122342202734,
+          0.2917397869229431,
+          -0.06107657825484924,
+          0.0014955279480587907,
+          0.005099353772129481,
+          -5.4802671884592174e-05
+        ],
+        [
+          -0.0006508216027630388,
+          -0.06107657825484924,
+          0.505170145194853,
+          0.002268101039785815,
+          -0.004930558510957802,
+          -0.0008153510985222584
+        ],
+        [
+          -3.776588654927602e-05,
+          0.0014955279480587907,
+          0.002268101039785815,
+          0.016039681022524142,
+          -0.0005702692597197467,
+          6.608918039197556e-05
+        ],
+        [
+          -0.004365265561226025,
+          0.005099353772129481,
+          -0.004930558510957802,
+          -0.0005702692597197467,
+          0.03322314849074844,
+          0.004854054723859623
+        ],
+        [
+          -0.0028993714707997633,
+          -5.4802671884592174e-05,
+          -0.0008153510985222584,
+          6.608918039197556e-05,
+          0.004854054723859623,
+          0.0045151009574758835
+        ]
+      ],
+      "imu_covariance_order": [
+        "acc_x_mps2",
+        "acc_y_mps2",
+        "acc_z_mps2",
+        "gyro_x_rps",
+        "gyro_y_rps",
+        "gyro_z_rps"
+      ],
+      "imu_synchronized_residual_rows": 39855,
+      "inner_training_sequences": [
+        "advio-01",
+        "advio-02",
+        "advio-04",
+        "advio-05",
+        "advio-06",
+        "advio-07",
+        "advio-12",
+        "advio-13",
+        "advio-14",
+        "advio-15",
+        "advio-20",
+        "advio-21",
+        "advio-22"
+      ],
+      "pressure_ar1_rho_per_native_event": 0.8851374848965882,
+      "pressure_residual_count": 391,
+      "pressure_sigma_pa": 2.3913719135530815,
+      "selected_low_motion_intervals": 24,
+      "selection_rule": "lowest quintile of mean within-fold ranks of accelerometer-norm MAD and gyro-norm median"
+    },
+    "4": {
+      "candidate_nonoverlap_16s_intervals": 138,
+      "classification": "empirical short-term repeatability component under inner-training low-motion conditions; not calibration-certified",
+      "fold_id": "advio_outer_4",
+      "imu_covariance": [
+        [
+          0.12041567061988465,
+          -0.010223347372939857,
+          -0.0075119283360397145,
+          -0.0015061746083534567,
+          -0.00408237276318839,
+          -0.005035860162577046
+        ],
+        [
+          -0.010223347372939857,
+          0.2223157478049698,
+          -0.04544902574222205,
+          -0.0053784662516245686,
+          0.0049004181693779805,
+          -0.0006016534277729047
+        ],
+        [
+          -0.0075119283360397145,
+          -0.04544902574222205,
+          0.3817789993627453,
+          0.0038574916993032262,
+          0.0019070614736063233,
+          -0.0007238386341551197
+        ],
+        [
+          -0.0015061746083534567,
+          -0.0053784662516245686,
+          0.0038574916993032262,
+          0.02162026373200849,
+          -0.000976905352565714,
+          -0.0001976335681405124
+        ],
+        [
+          -0.00408237276318839,
+          0.0049004181693779805,
+          0.0019070614736063233,
+          -0.000976905352565714,
+          0.035286347602466885,
+          0.007027410214428743
+        ],
+        [
+          -0.005035860162577046,
+          -0.0006016534277729047,
+          -0.0007238386341551197,
+          -0.0001976335681405124,
+          0.007027410214428743,
+          0.006612013759665774
+        ]
+      ],
+      "imu_covariance_order": [
+        "acc_x_mps2",
+        "acc_y_mps2",
+        "acc_z_mps2",
+        "gyro_x_rps",
+        "gyro_y_rps",
+        "gyro_z_rps"
+      ],
+      "imu_synchronized_residual_rows": 34611,
+      "inner_training_sequences": [
+        "advio-02",
+        "advio-03",
+        "advio-04",
+        "advio-06",
+        "advio-07",
+        "advio-08",
+        "advio-11",
+        "advio-12",
+        "advio-13",
+        "advio-14",
+        "advio-16",
+        "advio-18",
+        "advio-20",
+        "advio-21"
+      ],
+      "pressure_ar1_rho_per_native_event": 0.8893739976089104,
+      "pressure_residual_count": 344,
+      "pressure_sigma_pa": 2.1752257236953794,
+      "selected_low_motion_intervals": 21,
+      "selection_rule": "lowest quintile of mean within-fold ranks of accelerometer-norm MAD and gyro-norm median"
+    }
+  },
+  "schema_version": 1
+}

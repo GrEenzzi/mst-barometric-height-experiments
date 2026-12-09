@@ -1,0 +1,14 @@
+\begin{tabular}{lrrrrrrr}
+\toprule
+method & seed_count & vertical_ate_mean_m & vertical_ate_std_m & endpoint_error_mean_m & endpoint_error_std_m & improved_sequence_count_vs_vio & sequence_count \\
+\midrule
+vio_only & 0 & 1.1567 & 0.0000 & 1.9538 & 0.0000 & 0 & 22 \\
+physics_static & 0 & 0.7763 & 0.0000 & 1.1374 & 0.0000 & 18 & 22 \\
+mlp_static & 3 & 0.8455 & 0.0575 & 1.1731 & 0.0958 & 14 & 22 \\
+full_static & 3 & 0.8494 & 0.0776 & 1.3307 & 0.1471 & 15 & 22 \\
+bounded_rate_static & 3 & 0.9156 & 0.0857 & 1.3887 & 0.1239 & 15 & 22 \\
+full_dynamic_calibrated & 3 & 0.8945 & 0.0991 & 1.6373 & 0.2624 & 14 & 22 \\
+full_dynamic_shuffled & 3 & 0.8898 & 0.1043 & 1.5185 & 0.2324 & 14 & 22 \\
+full_dynamic_constant & 3 & 0.8468 & 0.0887 & 1.3556 & 0.1647 & 15 & 22 \\
+\bottomrule
+\end{tabular}

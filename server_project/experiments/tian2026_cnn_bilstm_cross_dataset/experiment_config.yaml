@@ -1,0 +1,25 @@
+schema_version: 1
+display_name: "Adapted CNN-BiLSTM coarse–fine baseline (Tian et al., 2026)"
+internal_name: Tian2026-CNNBiLSTM-CF
+development_dataset: ADVIO
+external_dataset: PerfLoc
+input_channels: [acc_x_mps2, acc_y_mps2, acc_z_mps2, gyro_x_rps, gyro_y_rps, gyro_z_rps]
+sequence_length: 120
+seeds: [260730, 20260731, 314159]
+optimizer: AdamW
+learning_rate: 1.0e-4
+weight_decay: 1.0e-4
+batch_size: 32
+maximum_epochs: 200
+smooth_l1_beta_m: 0.10
+gradient_clip_max_norm: 5.0
+early_stopping_patience: 20
+scheduler:
+  name: ReduceLROnPlateau
+  mode: min
+  factor: 0.5
+  patience: 8
+  min_lr: 1.0e-6
+checkpoint_criterion: inner-validation sequence-macro native 16-s RMSE
+final_equation: delta_h_hat = delta_h_hyp + unconstrained_residual_m
+perfloc_before_freeze: forbidden

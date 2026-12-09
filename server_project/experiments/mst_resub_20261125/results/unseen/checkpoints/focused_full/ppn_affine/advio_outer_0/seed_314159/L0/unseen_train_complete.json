@@ -1,0 +1,25 @@
+{
+  "checkpoint_selection_view": "native",
+  "checkpoint_sha256": "563db26a406f5cff58fd057ae77bd21d05d7b51f740ff00916f3ed75db8fa2f5",
+  "config_source_sha256": "9851bfbbd35493c1217007cdf4fbda333e51c6246f7687faee2be2ba08039ad1",
+  "fold": 0,
+  "normalizer_sha256": "fc2a423534a58a0c44490dc6932c49322cb8d472da132afc048a9984a937cf85",
+  "normalizer_views": [
+    "native",
+    "causal_0p5hz",
+    "causal_0p25hz"
+  ],
+  "outer_test_access": false,
+  "perfloc_access": false,
+  "prepare_sha256": "043e3df090d1c8c5e447f207a2d6a8a8b22144ef48ca25111659eb88b75c7b10",
+  "seed": 314159,
+  "split_sha256": "2f4413579815f4a5ed3769a98ff0df63d561246c38cb430b5ba8d343fb466012",
+  "trainer_sha256": "228c238588aae00d76f652347080b565ea3320b831ed8c295b243a5708545cac",
+  "training_views": [
+    "native",
+    "causal_0p5hz",
+    "causal_0p25hz",
+    "random_thinning"
+  ],
+  "validation_prediction_sha256": "6bbe37cfa6fb6ead4a4da800456fdab8c289fb6bd3cc3d5d8fce849e92ae85fa"
+}

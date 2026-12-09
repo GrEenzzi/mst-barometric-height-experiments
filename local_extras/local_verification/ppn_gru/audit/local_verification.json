@@ -1,0 +1,19 @@
+{
+  "verified": true,
+  "independent_script_sha256": "983e365f9485df5922662b077e9eede43eb7bbdee84b6e81fca9f3778c79fa6f",
+  "legacy_forecasts_sha256": "a38af108e850184f7e42fa581d544c6d14f32db3c6976594c3e3a51606254ff7",
+  "unique_windows": 3257,
+  "no_of_sequences": 23,
+  "model_fits": 15,
+  "forecasts": 19542,
+  "number_of_sequence_metrics": 32,
+  "aggregation_orders_and_seeds": 5,
+  "bootstrap_unit": "complete sequence",
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 1100314,
+  "affine_max_abs_difference_m": [
+    8.625153693486709e-07,
+    1.1007275020347151e-06
+  ],
+  "scale_and_drift_bounds_passed": true
+}

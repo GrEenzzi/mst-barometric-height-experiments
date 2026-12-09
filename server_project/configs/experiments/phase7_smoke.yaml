@@ -1,0 +1,52 @@
+schema_version: 1
+phase: 7
+stage: smoke
+fold_ids: [advio_outer_0]
+seeds: [260730]
+conditional_three_seeds: [260730, 260731, 260732]
+backbones: [barometer_mlp]
+diagnostic_backbones: []
+variance_types: [heteroscedastic]
+strategy_screen_fold: advio_outer_0
+strategy_candidates: [frozen_mean]
+screening_strategy: frozen_mean
+device: cuda
+epochs: 2
+patience: 3
+batch_size_sequences: 2
+max_train_batches: 2
+max_validation_batches: 1
+learning_rate: 0.001
+staged_mean_lr_multiplier: 0.1
+staged_frozen_epochs: 1
+weight_decay: 0.0001
+gradient_clip_norm: 5.0
+mean_rmse_tolerance_relative: 0.01
+deterministic: true
+resume_validation: true
+uncertainty:
+  variance_hidden: 32
+  horizon_hidden: 32
+  sigma_min_m: 0.01
+  log_variance_min: -12.0
+  log_variance_max: 8.0
+loss:
+  event: 1.0
+  event_horizon: 0.5
+  time_horizon: 0.5
+  direct_horizon: 0.25
+calibration:
+  objective: gaussian_nll
+  alpha_bounds: [0.05, 20.0]
+  event_global: true
+  event_count_horizon_specific: [1, 2, 4, 8]
+  time_duration_horizon_specific_s: [2, 4, 8, 16]
+high_error_threshold:
+  source: validation_absolute_error_p90
+three_seed_gate:
+  nll_improved_folds_required: 4
+  mean_rmse_relative_tolerance: 0.01
+  require_coverage95_closer: true
+  require_auroc_improvement: true
+  require_no_long_horizon_collapse: true
+  run_five_seeds: false

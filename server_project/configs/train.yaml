@@ -1,0 +1,36 @@
+implementation_status: not_implemented_phase_0
+seed_policy:
+  unit_and_smoke:
+    - 0
+  development:
+    - 0
+  preliminary_and_non_core:
+    - 0
+    - 1
+    - 2
+  final_per_outer_fold:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+split_protocol:
+  status: provisional_until_phase_4
+  advio_outer: grouped_complete_sequences
+  advio_inner_validation: grouped_complete_sequences
+  allow_fold_count_change_after_audit: true
+  random_overlapping_window_split: false
+loss_weights:
+  dense: 1.0
+  sparse: 1.0
+  residual: 0.1
+  smooth: 0.01
+  variance: 0.001
+dense_horizons:
+  - 1
+  - 2
+  - 4
+  - 8
+checkpoint:
+  resumable: true
+  save_config_seed_commit_environment: true

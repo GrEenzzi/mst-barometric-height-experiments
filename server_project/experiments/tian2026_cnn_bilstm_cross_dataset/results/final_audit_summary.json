@@ -1,0 +1,82 @@
+{
+  "10_cnn_minus_ppn_four_run_macro_mae_m": -0.06580950379129868,
+  "10_ppn_reduction_vs_cnn_four_run_macro_percent": -23.86920385133425,
+  "11_perfloc_never_used_for_baseline_development": true,
+  "12_frozen_and_hashed_before_perfloc_inference": true,
+  "13_missing_sensor_rows": 0,
+  "13_protocol_failures": [],
+  "1_all_388_perfloc_intervals_valid": true,
+  "2_advio_fold_interval_counts": [
+    {
+      "fold": 0,
+      "test_16s_intervals": 700,
+      "train_intervals": 8073,
+      "validation_intervals": 2744
+    },
+    {
+      "fold": 1,
+      "test_16s_intervals": 655,
+      "train_intervals": 8034,
+      "validation_intervals": 2963
+    },
+    {
+      "fold": 2,
+      "test_16s_intervals": 702,
+      "train_intervals": 8079,
+      "validation_intervals": 2699
+    },
+    {
+      "fold": 3,
+      "test_16s_intervals": 636,
+      "train_intervals": 8631,
+      "validation_intervals": 2411
+    },
+    {
+      "fold": 4,
+      "test_16s_intervals": 564,
+      "train_intervals": 8406,
+      "validation_intervals": 2924
+    }
+  ],
+  "3_parameter_count": 135649,
+  "4_advio_sequence_macro_16s_rmse_m": {
+    "PPN_Affine": 0.37414660582271786,
+    "Tian2026_CNNBiLSTM_CF": 0.42667936094650394,
+    "fixed_hypsometric": 0.42193895447512636
+  },
+  "5_perfloc_four_run_macro_mae_m": {
+    "Fixed hypsometric": 0.26076482120803013,
+    "PPN-Affine": 0.3415183384938857,
+    "Tian2026-CNNBiLSTM-CF": 0.275708834702587
+  },
+  "6_perfloc_interval_pooled_mae_m": {
+    "Fixed hypsometric": 0.2679025963407907,
+    "PPN-Affine": 0.26465256033431317,
+    "Tian2026-CNNBiLSTM-CF": 0.27074307114389756
+  },
+  "7_perfloc_per_run_mae_m": {
+    "AS4-2017101603": {
+      "Fixed hypsometric": 0.16381688855664578,
+      "PPN-Affine": 0.16159913945808502,
+      "Tian2026-CNNBiLSTM-CF": 0.1760061257403139
+    },
+    "AS4-2017111601": {
+      "Fixed hypsometric": 0.2995541978679836,
+      "PPN-Affine": 0.28000308189976575,
+      "Tian2026-CNNBiLSTM-CF": 0.2986154466938568
+    },
+    "AS5-2017111702": {
+      "Fixed hypsometric": 0.3152037760972976,
+      "PPN-Affine": 0.4993336303904652,
+      "Tian2026-CNNBiLSTM-CF": 0.31170455131530755
+    },
+    "AS5-2017111703": {
+      "Fixed hypsometric": 0.2644844223101934,
+      "PPN-Affine": 0.42513750222722685,
+      "Tian2026-CNNBiLSTM-CF": 0.31650921506086965
+    }
+  },
+  "8_ppn_lower_than_cnn_run_count": 2,
+  "9_ppn_lower_than_cnn_device_run_count": 4,
+  "9_represented_device_run_rows": 8
+}

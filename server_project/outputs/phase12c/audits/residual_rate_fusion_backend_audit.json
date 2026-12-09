@@ -1,0 +1,38 @@
+{
+  "phase": "12C",
+  "backend_sha256": "8e72decbddaaa027331a43975d3d6ca8d3c6d700503ea70a1d75b60f1082ec9a",
+  "same_backend_for_every_method": true,
+  "same_folds": true,
+  "same_22_main_sequences": true,
+  "validation_only_static_covariance": true,
+  "test_tuning": false,
+  "run_manifests": [
+    {
+      "seed": 260730,
+      "backend": "scripts/run_advio_height_fusion.py",
+      "backend_sha256": "8e72decbddaaa027331a43975d3d6ca8d3c6d700503ea70a1d75b60f1082ec9a",
+      "sequence_metric_path": "/root/autodl-tmp/baro_height_fusion/outputs/phase12c/metrics/phase12c_residual_rate_fusion_seed_260730_sequence_metrics.csv",
+      "sequence_metric_sha256": "8554e9a48313a6862e4c493629830c2048453df4c5aaac59125d915333c947ad",
+      "test_reference_covariance_fit": false,
+      "test_tuning": false
+    },
+    {
+      "seed": 20260731,
+      "backend": "scripts/run_advio_height_fusion.py",
+      "backend_sha256": "8e72decbddaaa027331a43975d3d6ca8d3c6d700503ea70a1d75b60f1082ec9a",
+      "sequence_metric_path": "/root/autodl-tmp/baro_height_fusion/outputs/phase12c/metrics/phase12c_residual_rate_fusion_seed_20260731_sequence_metrics.csv",
+      "sequence_metric_sha256": "ab55e82b242cb366ba7335204cf4cbff1be85e84879f9afdcbd7879cdf60732c",
+      "test_reference_covariance_fit": false,
+      "test_tuning": false
+    },
+    {
+      "seed": 314159,
+      "backend": "scripts/run_advio_height_fusion.py",
+      "backend_sha256": "8e72decbddaaa027331a43975d3d6ca8d3c6d700503ea70a1d75b60f1082ec9a",
+      "sequence_metric_path": "/root/autodl-tmp/baro_height_fusion/outputs/phase12c/metrics/phase12c_residual_rate_fusion_seed_314159_sequence_metrics.csv",
+      "sequence_metric_sha256": "cde4c407c768e41ea8258e56351b5c70c2e4ee406d5a7995895f51c4a03456dd",
+      "test_reference_covariance_fit": false,
+      "test_tuning": false
+    }
+  ]
+}

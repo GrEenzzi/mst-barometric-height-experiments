@@ -1,0 +1,70 @@
+{
+  "fixed_fusion": {
+    "conditions": {
+      "macro_ate_improved": true,
+      "at_least_16_of_22_improved": true,
+      "bootstrap_ci_supports_improvement": true,
+      "wilcoxon_and_effect_direction": true
+    },
+    "qualified": true,
+    "macro_vio_ate_m": 1.1567340797599375,
+    "macro_physics_ate_m": 0.7762675426222873,
+    "relative_improvement_percent": 32.89144357332415,
+    "improved_sequences": 18
+  },
+  "full": {
+    "conditions": {
+      "three_of_three_seed_macro_wins": false,
+      "three_seed_mean_win": false,
+      "paired_bootstrap_direction_stable": false,
+      "not_driven_by_one_or_two_sequences": false,
+      "at_least_15_of_22_not_worse": false,
+      "terminal_or_multihorizon_not_clearly_worse": false
+    },
+    "qualified": false,
+    "seed_macro_wins": 1,
+    "mean_full_ate_m": 0.8494328821731186,
+    "mean_physics_ate_m": 0.776267542622287,
+    "not_worse_sequence_count": 9,
+    "maximum_long_metric_ratio": 2.0629511806559035
+  },
+  "dynamic": {
+    "conditions": {
+      "at_least_two_seeds_better_static": false,
+      "mean_better_shuffled": false,
+      "mean_better_constant": false,
+      "majority_sequences_improved": false,
+      "not_single_sequence_dependent": false
+    },
+    "qualified": false,
+    "seed_wins_vs_static": 0,
+    "mean_dynamic_ate_m": 0.894512413142169,
+    "mean_static_ate_m": 0.8494328821731186,
+    "mean_shuffled_ate_m": 0.8897903086529096,
+    "mean_constant_ate_m": 0.8467763572507216
+  },
+  "sampling": {
+    "direct_conditions": {
+      "positive_error_rate_correlation": true,
+      "one_hz_error_lower": true,
+      "multiple_seed_run_reproduction": true
+    },
+    "direct_sampling_rate_failure": true,
+    "error_event_rate_spearman": 0.3241032951263998,
+    "error_event_rate_pvalue": 7.224778162701347e-297,
+    "native_mae_m": 1.7433576766377465,
+    "one_hz_mae_m": 0.2749158062159871,
+    "bounded_conditions": {
+      "zero_catastrophic_all_rates": true,
+      "mae_within_110_percent_physics": false,
+      "no_event_count_accumulation": true,
+      "per_second_more_stable": true
+    },
+    "bounded_safe": false,
+    "correction_per_event_cv": 4.621776004293358,
+    "correction_per_second_cv": 2.894988822471455,
+    "gates_not_all_fallback": false,
+    "mean_ood_fallback_rate": 0.9634862052436584,
+    "mean_disagreement_fallback_rate": 0.8864746364746363
+  }
+}

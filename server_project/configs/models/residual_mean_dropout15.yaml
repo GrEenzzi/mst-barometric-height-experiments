@@ -1,0 +1,14 @@
+schema_version: 1
+phase: 6.5
+diagnostic_name: dropout15
+target: fixed_physics_residual_mean
+outputs_variance: false
+event_feature_dim: 13
+model:
+  imu_channels: [24, 32, 48]
+  imu_kernel_size: 3
+  imu_dropout: 0.15
+  barometer_hidden: 40
+  event_gru_hidden: 64
+  head_hidden: 32
+  parameter_target_max: 500000

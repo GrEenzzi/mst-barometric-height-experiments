@@ -1,0 +1,512 @@
+schema_version: 1
+study: GUM-compatible conditional input propagation for frozen PPN-Affine
+lock_rule: created before loading outer-test features or reference values
+measurand: relative height Y_i = h(t_b,i) - h(t_a,i) for a specified physical-time
+  interval
+included_sources:
+  pressure_repeatability: fold-specific robust sigma from inner-training low-motion
+    detrended residuals
+  pressure_correlation: fold-specific event-index AR(1)
+  imu_repeatability: fold-specific 6x6 covariance from synchronized detrended inner-training
+    low-motion residuals
+excluded_sources:
+  pressure_quantization: hardware step not unambiguously supported and empirical repeatability
+    already contains quantization effects
+  timestamp_accuracy: stored representation is known but timing accuracy is not documented
+  reference_quantity_uncertainty: not supplied in propagation-ready form
+  neural_parameter_uncertainty: three seeds are fixed algorithmic replicates, not
+    a probability distribution
+  predictive_variance: factor-covariance proxy, not measurement uncertainty
+sensitivity_only_sources:
+  atmospheric_effective_temperature: normalized derivative and T0 +/- 1 K finite difference;
+    no probability distribution
+sampling_policy_descriptor: fixed at native configured value -1
+pressure_distribution: zero-mean multivariate normal with Cov(e_i,e_j)=sigma_p^2*rho^|i-j|
+imu_distribution: zero-mean multivariate normal empirical component with retained
+  6x6 covariance
+timestamp_distribution: null
+monte_carlo:
+  seed: 20260811
+  samples_per_instance: 10000
+  draw_batch: 500
+  window_batch: 128
+  evaluated_horizons_s:
+  - 2
+  - 4
+  - 8
+  - 16
+  reported_statistics:
+  - nominal
+  - mc_mean
+  - mc_bias
+  - standard_deviation
+  - q025
+  - q975
+  convergence_sample_sizes:
+  - 2000
+  - 5000
+  - 10000
+  convergence_subset: deterministic stratified 3 windows per fold and horizon
+  convergence_criterion: relative change from M=5000 to M=10000 <=2% for u_in and
+    <=0.5 mm absolute for each interval endpoint in at least 95% of subset rows
+fold_parameters:
+  '0':
+    candidate_nonoverlap_16s_intervals: 134
+    classification: empirical short-term repeatability component under inner-training
+      low-motion conditions; not calibration-certified
+    fold_id: advio_outer_0
+    imu_covariance:
+    - - 0.139884950590854
+      - -0.005508691345731798
+      - 0.0012928534578236952
+      - 0.0010400015069407958
+      - -0.012641275221969226
+      - -0.006682190239101547
+    - - -0.005508691345731798
+      - 0.3915836054445065
+      - 0.10425837116792425
+      - -0.01342617511822202
+      - 0.00411162466358395
+      - -0.003250041172291243
+    - - 0.0012928534578236952
+      - 0.10425837116792425
+      - 0.8102353249876074
+      - -0.010043029030328086
+      - -0.006666174979724281
+      - -0.005902308310687377
+    - - 0.0010400015069407958
+      - -0.01342617511822202
+      - -0.010043029030328086
+      - 0.02665707007239336
+      - 0.0009405565431189886
+      - -0.0009189460925720165
+    - - -0.012641275221969226
+      - 0.00411162466358395
+      - -0.006666174979724281
+      - 0.0009405565431189886
+      - 0.023477238494016072
+      - 0.0033653276298212637
+    - - -0.006682190239101547
+      - -0.003250041172291243
+      - -0.005902308310687377
+      - -0.0009189460925720165
+      - 0.0033653276298212637
+      - 0.006283676677755332
+    imu_covariance_order:
+    - acc_x_mps2
+    - acc_y_mps2
+    - acc_z_mps2
+    - gyro_x_rps
+    - gyro_y_rps
+    - gyro_z_rps
+    imu_synchronized_residual_rows: 30082
+    inner_training_sequences:
+    - advio-02
+    - advio-03
+    - advio-07
+    - advio-08
+    - advio-09
+    - advio-10
+    - advio-11
+    - advio-12
+    - advio-13
+    - advio-16
+    - advio-17
+    - advio-18
+    - advio-19
+    - advio-21
+    - advio-23
+    pressure_ar1_rho_per_native_event: 0.8837450091378292
+    pressure_residual_count: 294
+    pressure_sigma_pa: 2.042571452720497
+    selected_low_motion_intervals: 18
+    selection_rule: lowest quintile of mean within-fold ranks of accelerometer-norm
+      MAD and gyro-norm median
+  '1':
+    candidate_nonoverlap_16s_intervals: 134
+    classification: empirical short-term repeatability component under inner-training
+      low-motion conditions; not calibration-certified
+    fold_id: advio_outer_1
+    imu_covariance:
+    - - 0.09420221444130464
+      - 0.001683884845932094
+      - -0.010305972646905874
+      - 0.001660775913635189
+      - -0.011446260972540995
+      - -0.003993131106752425
+    - - 0.001683884845932094
+      - 0.3915053721626224
+      - 0.02699190748808445
+      - -0.0018715454799367265
+      - 0.0035489472785621774
+      - -0.0019557205546739814
+    - - -0.010305972646905874
+      - 0.02699190748808445
+      - 0.7690685266789019
+      - -0.005717891805308841
+      - -0.01298147047158481
+      - -0.003404121875717886
+    - - 0.001660775913635189
+      - -0.0018715454799367265
+      - -0.005717891805308841
+      - 0.016486465292685517
+      - 0.0004580855659568031
+      - -0.0003431043679867526
+    - - -0.011446260972540995
+      - 0.0035489472785621774
+      - -0.01298147047158481
+      - 0.0004580855659568031
+      - 0.028436335307772183
+      - 0.003590446283847385
+    - - -0.003993131106752425
+      - -0.0019557205546739814
+      - -0.003404121875717886
+      - -0.0003431043679867526
+      - 0.003590446283847385
+      - 0.0044161779684801115
+    imu_covariance_order:
+    - acc_x_mps2
+    - acc_y_mps2
+    - acc_z_mps2
+    - gyro_x_rps
+    - gyro_y_rps
+    - gyro_z_rps
+    imu_synchronized_residual_rows: 31549
+    inner_training_sequences:
+    - advio-01
+    - advio-03
+    - advio-05
+    - advio-08
+    - advio-09
+    - advio-10
+    - advio-11
+    - advio-15
+    - advio-16
+    - advio-17
+    - advio-18
+    - advio-19
+    - advio-22
+    - advio-23
+    pressure_ar1_rho_per_native_event: 0.8926434198837573
+    pressure_residual_count: 308
+    pressure_sigma_pa: 1.7308760355877892
+    selected_low_motion_intervals: 19
+    selection_rule: lowest quintile of mean within-fold ranks of accelerometer-norm
+      MAD and gyro-norm median
+  '2':
+    candidate_nonoverlap_16s_intervals: 134
+    classification: empirical short-term repeatability component under inner-training
+      low-motion conditions; not calibration-certified
+    fold_id: advio_outer_2
+    imu_covariance:
+    - - 0.08524957185077628
+      - -0.0003683870545004738
+      - -0.0009878777145132858
+      - 0.0004754497310453136
+      - -0.005041587126446887
+      - -0.0034542349826868265
+    - - -0.0003683870545004738
+      - 0.3599121032764212
+      - -0.0057572660290345955
+      - 0.0007812218385207768
+      - 0.004578112932622639
+      - -0.0013047761322695797
+    - - -0.0009878777145132858
+      - -0.0057572660290345955
+      - 0.7560464955801122
+      - -5.811093574492476e-05
+      - -0.00995615813806522
+      - -0.00241143650732025
+    - - 0.0004754497310453136
+      - 0.0007812218385207768
+      - -5.811093574492476e-05
+      - 0.016938113565312756
+      - -0.0005187248353551787
+      - 0.00011782892776003927
+    - - -0.005041587126446887
+      - 0.004578112932622639
+      - -0.00995615813806522
+      - -0.0005187248353551787
+      - 0.03813365720105461
+      - 0.006319936227987559
+    - - -0.0034542349826868265
+      - -0.0013047761322695797
+      - -0.00241143650732025
+      - 0.00011782892776003927
+      - 0.006319936227987559
+      - 0.005384387835068946
+    imu_covariance_order:
+    - acc_x_mps2
+    - acc_y_mps2
+    - acc_z_mps2
+    - gyro_x_rps
+    - gyro_y_rps
+    - gyro_z_rps
+    imu_synchronized_residual_rows: 36415
+    inner_training_sequences:
+    - advio-01
+    - advio-04
+    - advio-05
+    - advio-06
+    - advio-09
+    - advio-10
+    - advio-14
+    - advio-15
+    - advio-17
+    - advio-19
+    - advio-20
+    - advio-22
+    - advio-23
+    pressure_ar1_rho_per_native_event: 0.8892629265187614
+    pressure_residual_count: 358
+    pressure_sigma_pa: 1.994746352603381
+    selected_low_motion_intervals: 22
+    selection_rule: lowest quintile of mean within-fold ranks of accelerometer-norm
+      MAD and gyro-norm median
+  '3':
+    candidate_nonoverlap_16s_intervals: 141
+    classification: empirical short-term repeatability component under inner-training
+      low-motion conditions; not calibration-certified
+    fold_id: advio_outer_3
+    imu_covariance:
+    - - 0.08493241914529719
+      - -0.010301122342202734
+      - -0.0006508216027630388
+      - -3.776588654927602e-05
+      - -0.004365265561226025
+      - -0.0028993714707997633
+    - - -0.010301122342202734
+      - 0.2917397869229431
+      - -0.06107657825484924
+      - 0.0014955279480587907
+      - 0.005099353772129481
+      - -5.4802671884592174e-05
+    - - -0.0006508216027630388
+      - -0.06107657825484924
+      - 0.505170145194853
+      - 0.002268101039785815
+      - -0.004930558510957802
+      - -0.0008153510985222584
+    - - -3.776588654927602e-05
+      - 0.0014955279480587907
+      - 0.002268101039785815
+      - 0.016039681022524142
+      - -0.0005702692597197467
+      - 6.608918039197556e-05
+    - - -0.004365265561226025
+      - 0.005099353772129481
+      - -0.004930558510957802
+      - -0.0005702692597197467
+      - 0.03322314849074844
+      - 0.004854054723859623
+    - - -0.0028993714707997633
+      - -5.4802671884592174e-05
+      - -0.0008153510985222584
+      - 6.608918039197556e-05
+      - 0.004854054723859623
+      - 0.0045151009574758835
+    imu_covariance_order:
+    - acc_x_mps2
+    - acc_y_mps2
+    - acc_z_mps2
+    - gyro_x_rps
+    - gyro_y_rps
+    - gyro_z_rps
+    imu_synchronized_residual_rows: 39855
+    inner_training_sequences:
+    - advio-01
+    - advio-02
+    - advio-04
+    - advio-05
+    - advio-06
+    - advio-07
+    - advio-12
+    - advio-13
+    - advio-14
+    - advio-15
+    - advio-20
+    - advio-21
+    - advio-22
+    pressure_ar1_rho_per_native_event: 0.8851374848965882
+    pressure_residual_count: 391
+    pressure_sigma_pa: 2.3913719135530815
+    selected_low_motion_intervals: 24
+    selection_rule: lowest quintile of mean within-fold ranks of accelerometer-norm
+      MAD and gyro-norm median
+  '4':
+    candidate_nonoverlap_16s_intervals: 138
+    classification: empirical short-term repeatability component under inner-training
+      low-motion conditions; not calibration-certified
+    fold_id: advio_outer_4
+    imu_covariance:
+    - - 0.12041567061988465
+      - -0.010223347372939857
+      - -0.0075119283360397145
+      - -0.0015061746083534567
+      - -0.00408237276318839
+      - -0.005035860162577046
+    - - -0.010223347372939857
+      - 0.2223157478049698
+      - -0.04544902574222205
+      - -0.0053784662516245686
+      - 0.0049004181693779805
+      - -0.0006016534277729047
+    - - -0.0075119283360397145
+      - -0.04544902574222205
+      - 0.3817789993627453
+      - 0.0038574916993032262
+      - 0.0019070614736063233
+      - -0.0007238386341551197
+    - - -0.0015061746083534567
+      - -0.0053784662516245686
+      - 0.0038574916993032262
+      - 0.02162026373200849
+      - -0.000976905352565714
+      - -0.0001976335681405124
+    - - -0.00408237276318839
+      - 0.0049004181693779805
+      - 0.0019070614736063233
+      - -0.000976905352565714
+      - 0.035286347602466885
+      - 0.007027410214428743
+    - - -0.005035860162577046
+      - -0.0006016534277729047
+      - -0.0007238386341551197
+      - -0.0001976335681405124
+      - 0.007027410214428743
+      - 0.006612013759665774
+    imu_covariance_order:
+    - acc_x_mps2
+    - acc_y_mps2
+    - acc_z_mps2
+    - gyro_x_rps
+    - gyro_y_rps
+    - gyro_z_rps
+    imu_synchronized_residual_rows: 34611
+    inner_training_sequences:
+    - advio-02
+    - advio-03
+    - advio-04
+    - advio-06
+    - advio-07
+    - advio-08
+    - advio-11
+    - advio-12
+    - advio-13
+    - advio-14
+    - advio-16
+    - advio-18
+    - advio-20
+    - advio-21
+    pressure_ar1_rho_per_native_event: 0.8893739976089104
+    pressure_residual_count: 344
+    pressure_sigma_pa: 2.1752257236953794
+    selected_low_motion_intervals: 21
+    selection_rule: lowest quintile of mean within-fold ranks of accelerometer-norm
+      MAD and gyro-norm median
+frozen_model:
+  config_path: experiments/accuracy_upgrade/frozen_final_config.yaml
+  config_sha256: 2d1c9734b88f9a25cfebf0b1db72ec10da978e51036841a4eea351d90d0f177e
+  model: ppn_affine
+  method: bounded_cumulative_anchor
+  loss_set: L0
+  seeds:
+  - 260730
+  - 20260731
+  - 314159
+  checkpoints:
+    advio_outer_0:
+      '260730':
+        path: checkpoints/focused_full/ppn_affine/advio_outer_0/seed_260730/L0/best_checkpoint.pt
+        sha256: 149333b73743119998641677bc7b96057ca4059428099b4e3b5bb53eaa9560e2
+      '20260731':
+        path: checkpoints/focused_full/ppn_affine/advio_outer_0/seed_20260731/L0/best_checkpoint.pt
+        sha256: 685813b630024b89a90cd30b97034504ec4b2248ce0b142532b3c06ca5d7cbe3
+      '314159':
+        path: checkpoints/focused_full/ppn_affine/advio_outer_0/seed_314159/L0/best_checkpoint.pt
+        sha256: 7a5d214050ddef21adc8a93608d18c8856eb3c2aa251bed597954c2786fb1c81
+    advio_outer_1:
+      '260730':
+        path: checkpoints/focused_full/ppn_affine/advio_outer_1/seed_260730/L0/best_checkpoint.pt
+        sha256: 320f8984b94aa53b90041ca56f47514359ab9866d7482efcbc45e2d99b15410a
+      '20260731':
+        path: checkpoints/focused_full/ppn_affine/advio_outer_1/seed_20260731/L0/best_checkpoint.pt
+        sha256: 9bce04fbe8e5e2d53adecce797a7a78cc536aa66cd249a8c32de59e3414b3adc
+      '314159':
+        path: checkpoints/focused_full/ppn_affine/advio_outer_1/seed_314159/L0/best_checkpoint.pt
+        sha256: 9c9bdde38476b8a9976fd2f3818a8cd55c8979da3a717b0d6a6fe1c21e9e3bf8
+    advio_outer_2:
+      '260730':
+        path: checkpoints/focused_full/ppn_affine/advio_outer_2/seed_260730/L0/best_checkpoint.pt
+        sha256: f527a8408add118fcdd149b280e27812ce30d2b50dafaed38be4b1a702d86187
+      '20260731':
+        path: checkpoints/focused_full/ppn_affine/advio_outer_2/seed_20260731/L0/best_checkpoint.pt
+        sha256: bbb69da115a908185764fbe6750efb89dc5f1dbc9c49030a2568c674b3c49121
+      '314159':
+        path: checkpoints/focused_full/ppn_affine/advio_outer_2/seed_314159/L0/best_checkpoint.pt
+        sha256: b7aac2f2c558fc67f61226d005a6c3d8be062bb7e9c629631f04a0cd4fe82044
+    advio_outer_3:
+      '260730':
+        path: checkpoints/focused_full/ppn_affine/advio_outer_3/seed_260730/L0/best_checkpoint.pt
+        sha256: 1b7d23f6b1bf2d423bb6afde93153fa56fd1fca72b821252cba206d74d228310
+      '20260731':
+        path: checkpoints/focused_full/ppn_affine/advio_outer_3/seed_20260731/L0/best_checkpoint.pt
+        sha256: e4cd7c5e2be760f777d11fd84e4850a1687b1ce089230df4ecc872df670d233f
+      '314159':
+        path: checkpoints/focused_full/ppn_affine/advio_outer_3/seed_314159/L0/best_checkpoint.pt
+        sha256: 947e4cded9748a63b4db1815c6b1680da9314192990dceb647ea34caf86ea3af
+    advio_outer_4:
+      '260730':
+        path: checkpoints/focused_full/ppn_affine/advio_outer_4/seed_260730/L0/best_checkpoint.pt
+        sha256: 72f74bae4d59f0554eb03da5f164c2813da662d1dc64feaf939c8a0478835458
+      '20260731':
+        path: checkpoints/focused_full/ppn_affine/advio_outer_4/seed_20260731/L0/best_checkpoint.pt
+        sha256: cd344ae9d3e22decc16e3b274eb27eb204889fe7325c0881cce49d158f18e941
+      '314159':
+        path: checkpoints/focused_full/ppn_affine/advio_outer_4/seed_314159/L0/best_checkpoint.pt
+        sha256: 4ed82577b9d527b66c7b6d430ab182a60b1a4cebbcf630f034b5f021b71bc276
+  foldwise_beta_tau_dmax:
+    advio_outer_0:
+      beta: 0.75
+      tau_seconds: .inf
+      max_deviation_m: 0.25
+      bound_mode: hard
+      reset_on_index_gap: true
+      config_id: beta=0.75__tau=inf__dmax=0.25__bound=hard
+      selection_scope: inner_validation_foldwise
+    advio_outer_1:
+      beta: 1.0
+      tau_seconds: .inf
+      max_deviation_m: 0.25
+      bound_mode: hard
+      reset_on_index_gap: true
+      config_id: beta=1__tau=inf__dmax=0.25__bound=hard
+      selection_scope: inner_validation_foldwise
+    advio_outer_2:
+      beta: 0.75
+      tau_seconds: .inf
+      max_deviation_m: 1.5
+      bound_mode: hard
+      reset_on_index_gap: true
+      config_id: beta=0.75__tau=inf__dmax=1.5__bound=hard
+      selection_scope: inner_validation_foldwise
+    advio_outer_3:
+      beta: 0.25
+      tau_seconds: .inf
+      max_deviation_m: 1.5
+      bound_mode: hard
+      reset_on_index_gap: true
+      config_id: beta=0.25__tau=inf__dmax=1.5__bound=hard
+      selection_scope: inner_validation_foldwise
+    advio_outer_4:
+      beta: 1.0
+      tau_seconds: .inf
+      max_deviation_m: 0.75
+      bound_mode: hard
+      reset_on_index_gap: true
+      config_id: beta=1__tau=inf__dmax=0.75__bound=hard
+      selection_scope: inner_validation_foldwise
+outer_reference_access: forbidden during propagation; optional descriptive coverage
+  only after output lock
+terminal_chain_propagation: not performed because the short-term AR(1) model is not
+  defended over full-sequence accumulation

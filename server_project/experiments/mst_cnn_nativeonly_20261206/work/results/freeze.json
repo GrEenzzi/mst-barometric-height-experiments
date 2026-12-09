@@ -1,0 +1,193 @@
+{
+  "bootstrap": {
+    "ci": "2.5th and 97.5th percentiles of paired sequence macro means, no multiplicity adjustment",
+    "draws": 10000,
+    "seed": 1100314,
+    "unit": "complete ADVIO sequence"
+  },
+  "comparison": "A native unexpanded CNN, B native-only expanded CNN, C5 full five-policy expanded CNN, C4 four-policy holdout expanded CNN",
+  "duration_s": 16,
+  "expected_archived_ac5_sha256": "372efce618ce1b7b56742749d8d863e77384de46a278762e9928ea6813b32651",
+  "expected_archived_c4_sha256": "a38af108e850184f7e42fa581d544c6d14f32db3c6976594c3e3a51606254ff7",
+  "folds": [
+    {
+      "fold": 0,
+      "fold_id": "advio_outer_0",
+      "imu_normalizer_sha256": "94a614d397c645fa3b86943b2a6d2754cd28b1930deb62f53ee2053b751bffd0",
+      "normalizer_sha256": "906c6dd75ff8883bcc7ab5b06bd69fd6eec63e9dfb8d504ad6165afadbc37e00",
+      "prepare_sha256": "b44af88dbff08ca1242e3db923529fd25dc482be18206d09be8eb8021020e15f",
+      "runs": [
+        {
+          "checkpoint_sha256": "1656ec3d947aeb3a89b2a21ebcbf7c95897735199bd9b562c6d0066463d4e605",
+          "complete_sha256": "8882a8b58407654b5ef4eb6fe35159d58c24d050b5814dbd1073dd365f78239f",
+          "seed": 260730
+        },
+        {
+          "checkpoint_sha256": "43382a8a0a72260a7b95bfaaf3d9237f02f2e8d52786d3e293b6cf74ce112a35",
+          "complete_sha256": "1187ab46d9d3e9ca20254e24f2c44c2e67b3c204ed3ee0e73c7298f5a2b092b5",
+          "seed": 20260731
+        },
+        {
+          "checkpoint_sha256": "b9c727b896b3098051fe73a812978968a4b434c0471b1840a258e2a28d845fe1",
+          "complete_sha256": "6f1e64f4a29cb9944e2949053f99c79d317a24340fde8ea5daaf39bd158fc42a",
+          "seed": 314159
+        }
+      ],
+      "test_groups": [
+        "advio-01",
+        "advio-05",
+        "advio-15",
+        "advio-22"
+      ]
+    },
+    {
+      "fold": 1,
+      "fold_id": "advio_outer_1",
+      "imu_normalizer_sha256": "9463c0075a69352df334ddff9ee54c0737da3bd1ba5077cbe402333b3f7fcd53",
+      "normalizer_sha256": "2761c74aff000f8119141aa3de6fca4d8d7271de8ae1ad570736dfc59f6c09b8",
+      "prepare_sha256": "9dc79591e57c13a4ad070a1a85bd566ef9578ed573ee7e83b191943df4bf0319",
+      "runs": [
+        {
+          "checkpoint_sha256": "b3861a461793f90b6dd8d76f6360fc59b014654a35a405ad50f4e332e03b8260",
+          "complete_sha256": "8777aaad1b7f7191c9b082d33647fd510ef0eab22b2e41a252f7f50f40e7f013",
+          "seed": 260730
+        },
+        {
+          "checkpoint_sha256": "d7f212849f925d212725b1fb9e092fc4e103c7aa3a0fe2a20c515d5eba2237e0",
+          "complete_sha256": "c8ee6e6cc0c17d793a6fb06c2ba0cfe1d30dc12b0c488cc46924c93dd8941ae9",
+          "seed": 20260731
+        },
+        {
+          "checkpoint_sha256": "dbb95d0b53c9f270e12be58a3785287d0e7249edcd09440096e890b38aed2709",
+          "complete_sha256": "e9b3dcc3b89dc01ba1a221857211b514824f99d240a805ac446d4d84f36d66af",
+          "seed": 314159
+        }
+      ],
+      "test_groups": [
+        "advio-04",
+        "advio-06",
+        "advio-14",
+        "advio-20"
+      ]
+    },
+    {
+      "fold": 2,
+      "fold_id": "advio_outer_2",
+      "imu_normalizer_sha256": "4ddf68c63682880ecb5eb4b9527065b0f1a1b495d5abe0819e9449955f9a68d1",
+      "normalizer_sha256": "f5f69ac049863ad5c5d8dfa23a3356f171ea0d368f0b34d2bef2dbbaca8160fb",
+      "prepare_sha256": "98be72c038010e4218c05b4981283f5e64353c92db98c647bd3156231a69cc15",
+      "runs": [
+        {
+          "checkpoint_sha256": "0d956302cca83b924486a76849592169e3b82ed05208104d7dfed66bc7f4a46a",
+          "complete_sha256": "0f992fbfa152713917104efe914ec8d6a3fc605f1cb9690ee9a6bfcac046b67e",
+          "seed": 260730
+        },
+        {
+          "checkpoint_sha256": "cf04e207a47cd8fde235434e2cd9240a201aed4e2714ef47db8dfa35b144898c",
+          "complete_sha256": "ace2d25a3039ffb1184acc32f6e61274481426729d6618449d440f0e4c304aff",
+          "seed": 20260731
+        },
+        {
+          "checkpoint_sha256": "baf4ec7d2ff0b4a6ed2e563660e07c097eaeb5280582589c11d921d2503e377c",
+          "complete_sha256": "f5063e088ceff8e963db7215fe1f0109a7cca75b608513e06c43ef5279030e98",
+          "seed": 314159
+        }
+      ],
+      "test_groups": [
+        "advio-02",
+        "advio-07",
+        "advio-12",
+        "advio-13",
+        "advio-21"
+      ]
+    },
+    {
+      "fold": 3,
+      "fold_id": "advio_outer_3",
+      "imu_normalizer_sha256": "f4a3aac7df000c07ecd262d74cd157a3b4c85df3be5796058a33c5d24ef25e70",
+      "normalizer_sha256": "b6cd4ddf4047d0df92c23d55516a8b2ffa51ff31a9c5aa8c8f60d98e112fe4f7",
+      "prepare_sha256": "42f2236a8963a8486c890944dccfa26c851525dd5e60fd3d4e1d5d069624c4e0",
+      "runs": [
+        {
+          "checkpoint_sha256": "b03bfe188ffdfe57b429e816bee4c96636b8b2bda09f13eef58f92ee4a955c2f",
+          "complete_sha256": "72213d3f1b7c8241b400bddd5d8feab5b50c998d4a2275ffc1e63cf580537d51",
+          "seed": 260730
+        },
+        {
+          "checkpoint_sha256": "7a555b2021624757f3105ccfa225baf80bf2d04d59c7fddec3d89fb96e6452f6",
+          "complete_sha256": "5b286796cc732783d8d6ebd93838327b842c0c72801e6c90ce3b39a4759df760",
+          "seed": 20260731
+        },
+        {
+          "checkpoint_sha256": "e259d44fb1ae98e5dd4dd65fad9e20077ea0057a01d474db62ae60603e688539",
+          "complete_sha256": "d8b92bf80cfe49ebcf348133a0651d92434c5bc0ce7eab6fa9ea973e19623d16",
+          "seed": 314159
+        }
+      ],
+      "test_groups": [
+        "advio-03",
+        "advio-08",
+        "advio-11",
+        "advio-16",
+        "advio-18"
+      ]
+    },
+    {
+      "fold": 4,
+      "fold_id": "advio_outer_4",
+      "imu_normalizer_sha256": "51553a39e6a7e682498b3d8e17e485bd8a8524ccc27059fdcc9bd87eb5a15ff6",
+      "normalizer_sha256": "b3fe4c3efd20e29e76d156a173ef26614fa63b440d360a0a623f7fa1ea656ce4",
+      "prepare_sha256": "412fabdf839e17256bbabec9fcc8bfb7b16f0752caecb0a8851eaffb20f1b10e",
+      "runs": [
+        {
+          "checkpoint_sha256": "87167bd8be5cb9737bd0b40a7b9b58a36000e4cc4dbb99246380b4429d49728d",
+          "complete_sha256": "316e7ca8866c0398de2f22f805e6f2de694af1a1236c4147915adc343803b469",
+          "seed": 260730
+        },
+        {
+          "checkpoint_sha256": "f09ee4a59ae49a30a02e78a8f1021c83dce420a4ec131e180f58417a6c02ca8a",
+          "complete_sha256": "6bd5d74c6aff98183ae1e11259599dba264da89d89747276d233d985d3fae03f",
+          "seed": 20260731
+        },
+        {
+          "checkpoint_sha256": "b3c18253e2efc26dab367f85732fdad5421d7d64afa57ebfa81798293dc2ce89",
+          "complete_sha256": "577e3aa4e94167deb342c2d6de736bb15af93ce1142d429cc9206f471a78b8cb",
+          "seed": 314159
+        }
+      ],
+      "test_groups": [
+        "advio-09",
+        "advio-10",
+        "advio-17",
+        "advio-19",
+        "advio-23"
+      ]
+    }
+  ],
+  "formula": "prediction = physical endpoint height change + CNN residual. No gain fit.",
+  "gain": 1,
+  "held_view": "causal_0p75hz",
+  "primary_estimand": "mean_of_seed_metrics",
+  "ready_sha256": "c5e5a6db28deca60630d90a6ff5235b6ca63ac7a775b4f42007e155e70023db6",
+  "scalar_constant_handling": "Fit native train only; mask train-constant coordinates for both native and 0.75 Hz inference",
+  "scalar_normalizer_views": [
+    "native"
+  ],
+  "scripts_sha256": {
+    "cnn_common": "4c57446e4ed3491fe95fe01dfdf0b4b43b82c7f3998cb19f646c9bddf92e87e8",
+    "cnn_imu": "4f75594f54de0198f9cae4eb096054e1c4fd91d33320fff4b98849239beab5dc",
+    "cnn_model": "36fd50ac6e4c0f20abc3aa20b4f5239ae3d7f5c201d111d9a7dbdafe6ac84922",
+    "fair_cnn": "4be38fb62a7f09d687421b2ef2a5099e65605599d98f4cb2967ab4583a19b140",
+    "native_eval": "92b34b17983734ed0ec6cd1fe13adeefabe6d749bf9693147f7eadae602a7c4e",
+    "native_train": "402b4df766d37367a08cdc033db8b5a51f33f52117aa67b9c889064f88ed84f1",
+    "ppn_common": "2bb9b65d7c2c80929d3637b5881d6271439ecae1465f7ceff87488845b6bef06",
+    "ppn_features": "5892568ac3a9be0959af774715507c6cfe7c9be8cd3b69a7762665420cd6e2c1",
+    "predeclared_protocol": "9de15166c102abf40ce1883f4a9ded18012e106d6298f7115c59e333341ab9c7"
+  },
+  "secondary_estimand": "ensemble",
+  "selection": "inner native 16s sequence-macro RMSE",
+  "split_sha256": "2f4413579815f4a5ed3769a98ff0df63d561246c38cb430b5ba8d343fb466012",
+  "training_views": [
+    "native"
+  ]
+}

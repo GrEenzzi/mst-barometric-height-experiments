@@ -1,0 +1,69 @@
+{
+  "architecture": "PPN-Affine with chronological 120x6 IMU single-layer unidirectional GRU(6,8)",
+  "best_epoch": 2,
+  "beta": 1,
+  "checkpoint_criterion": "pooled native inner-validation 16-s RMSE",
+  "checkpoint_selection_view": "native",
+  "checkpoint_sha256": "d12c2468a9bdded2124ef2ae0d74b4f28fac3721b85de28df770890040ee623f",
+  "config_source_sha256": "9851bfbbd35493c1217007cdf4fbda333e51c6246f7687faee2be2ba08039ad1",
+  "count_estimation_path": 7682,
+  "epochs_completed": 18,
+  "fold": 3,
+  "imu_normalizer_sha256": "f4a3aac7df000c07ecd262d74cd157a3b4c85df3be5796058a33c5d24ef25e70",
+  "model_source_sha256": {
+    "gru_ppn.py": "7d7c0aab4865df05244865181b833b2341331e8d423ce863a76109da4b40f3bf",
+    "gru_train.py": "279fdb2b80da2f6be80c3b844ca6c32dbae33d026cb38a99f4dfe028f4c032db",
+    "imu_inputs.py": "4785d1105a90c2216a3c006b90ec1b9fbc188e46aba33ea21471846c75a24b5e",
+    "models.py": "3bf1a2276676745e75b497fae9f18d0aba62e22c0199fe5ff917924183a86513",
+    "train_window.py": "228c238588aae00d76f652347080b565ea3320b831ed8c295b243a5708545cac",
+    "window_data.py": "5892568ac3a9be0959af774715507c6cfe7c9be8cd3b69a7762665420cd6e2c1"
+  },
+  "native_validation_rmse_16s_m": 0.3900836827292869,
+  "normalizer_views": [
+    "native",
+    "causal_0p5hz",
+    "causal_0p25hz"
+  ],
+  "outer_test_access": false,
+  "parameter_count_including_variance": 7747,
+  "perfloc_access": false,
+  "ppn_constants": {
+    "drift_rate_limit_mps": 0.05,
+    "reference_temperature_k": 288.15,
+    "scale_limit": 0.15,
+    "teff_log_limit": 0.1
+  },
+  "prepare_sha256": "48fb6fef287ac5bd10e91edf607874c1aa08b161e58af412ed5d3066f4489b8f",
+  "scalar_normalizer_sha256": "95fee2ab24581b91d4cb8df1d957e6289c434473d261993eca0228269f61b7bd",
+  "seed": 314159,
+  "split_sha256": "2f4413579815f4a5ed3769a98ff0df63d561246c38cb430b5ba8d343fb466012",
+  "train_sequences": [
+    "advio-01",
+    "advio-02",
+    "advio-04",
+    "advio-05",
+    "advio-06",
+    "advio-07",
+    "advio-12",
+    "advio-13",
+    "advio-14",
+    "advio-15",
+    "advio-20",
+    "advio-21",
+    "advio-22"
+  ],
+  "training_views": [
+    "native",
+    "causal_0p5hz",
+    "causal_0p25hz",
+    "random_thinning"
+  ],
+  "validation_prediction_sha256": "b461dfad3f496f527b18e23df7d7fd3001d7dd83eaf939528c56b9b9ef5f7cca",
+  "validation_sequences": [
+    "advio-09",
+    "advio-10",
+    "advio-17",
+    "advio-19",
+    "advio-23"
+  ]
+}

@@ -1,0 +1,9 @@
+model,method_display,train_view,test_view,sequence_count,seed_count,macro_sequence_rmse_m,seed_macro_rmse_population_sd_m,macro_sequence_mae_m,sd_ddof
+direct_bounded,Factorial-DB-QT,causal_0p5hz,causal_0p25hz,23,3,0.4451512917408639,0.018487963249875485,0.3490676016702713,0
+direct_bounded,Factorial-DB-QT,native,causal_0p25hz,23,3,0.44306759493254805,0.0191908244039169,0.34632712534316396,0
+direct_unbounded,Factorial-DU,causal_0p5hz,causal_0p25hz,23,3,0.464563680522187,0.0387439193518906,0.3683319266020387,0
+direct_unbounded,Factorial-DU,native,causal_0p25hz,23,3,0.5085929599421317,0.04353357925438289,0.4102200746150639,0
+rate_bounded,Factorial-RB-QT,causal_0p5hz,causal_0p25hz,23,3,0.4909114985573418,0.033585986149409844,0.3934625732431752,0
+rate_bounded,Factorial-RB-QT,native,causal_0p25hz,23,3,0.5674436440739585,0.10638974217570073,0.4704864591956072,0
+rate_unbounded,Factorial-RU,causal_0p5hz,causal_0p25hz,23,3,0.5977658053270004,0.0792324324240232,0.49681554283196744,0
+rate_unbounded,Factorial-RU,native,causal_0p25hz,23,3,1.0227972513791745,0.19439715789783832,0.9319279984532408,0

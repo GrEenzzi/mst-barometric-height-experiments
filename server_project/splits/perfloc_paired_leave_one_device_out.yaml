@@ -1,0 +1,117 @@
+schema_version: 1
+status: frozen_phase5_auxiliary
+protocol: paired_leave_one_device_out_within_run
+independent_route_generalization: false
+folds:
+- fold_id: perfloc-additional-as4-2017111601__test__LGE_VS986_lge
+  collection_run_id: perfloc-additional-as4-2017111601
+  train_groups:
+  - OnePlus_ONE_A2001_OnePlus
+  - samsung_SM_G920V_Verizon
+  validation_groups:
+  - motorola_Nexus_6_google
+  test_groups:
+  - LGE_VS986_lge
+  group_column: device_id
+  test_core_barometer_eligible: true
+  validation_core_barometer_eligible: true
+  independent_route_generalization: false
+  oneplus_inherits_split_but_is_not_core_baro: true
+- fold_id: perfloc-additional-as4-2017111601__test__OnePlus_ONE_A2001_OnePlus
+  collection_run_id: perfloc-additional-as4-2017111601
+  train_groups:
+  - motorola_Nexus_6_google
+  - samsung_SM_G920V_Verizon
+  validation_groups:
+  - LGE_VS986_lge
+  test_groups:
+  - OnePlus_ONE_A2001_OnePlus
+  group_column: device_id
+  test_core_barometer_eligible: false
+  validation_core_barometer_eligible: true
+  independent_route_generalization: false
+  oneplus_inherits_split_but_is_not_core_baro: true
+- fold_id: perfloc-additional-as4-2017111601__test__motorola_Nexus_6_google
+  collection_run_id: perfloc-additional-as4-2017111601
+  train_groups:
+  - OnePlus_ONE_A2001_OnePlus
+  - samsung_SM_G920V_Verizon
+  validation_groups:
+  - LGE_VS986_lge
+  test_groups:
+  - motorola_Nexus_6_google
+  group_column: device_id
+  test_core_barometer_eligible: true
+  validation_core_barometer_eligible: true
+  independent_route_generalization: false
+  oneplus_inherits_split_but_is_not_core_baro: true
+- fold_id: perfloc-additional-as4-2017111601__test__samsung_SM_G920V_Verizon
+  collection_run_id: perfloc-additional-as4-2017111601
+  train_groups:
+  - OnePlus_ONE_A2001_OnePlus
+  - motorola_Nexus_6_google
+  validation_groups:
+  - LGE_VS986_lge
+  test_groups:
+  - samsung_SM_G920V_Verizon
+  group_column: device_id
+  test_core_barometer_eligible: true
+  validation_core_barometer_eligible: true
+  independent_route_generalization: false
+  oneplus_inherits_split_but_is_not_core_baro: true
+- fold_id: perfloc-additional-as5-2017111702__test__LGE_VS986_lge
+  collection_run_id: perfloc-additional-as5-2017111702
+  train_groups:
+  - OnePlus_ONE_A2001_OnePlus
+  - samsung_SM_G920V_Verizon
+  validation_groups:
+  - motorola_Nexus_6_google
+  test_groups:
+  - LGE_VS986_lge
+  group_column: device_id
+  test_core_barometer_eligible: true
+  validation_core_barometer_eligible: true
+  independent_route_generalization: false
+  oneplus_inherits_split_but_is_not_core_baro: true
+- fold_id: perfloc-additional-as5-2017111702__test__OnePlus_ONE_A2001_OnePlus
+  collection_run_id: perfloc-additional-as5-2017111702
+  train_groups:
+  - motorola_Nexus_6_google
+  - samsung_SM_G920V_Verizon
+  validation_groups:
+  - LGE_VS986_lge
+  test_groups:
+  - OnePlus_ONE_A2001_OnePlus
+  group_column: device_id
+  test_core_barometer_eligible: false
+  validation_core_barometer_eligible: true
+  independent_route_generalization: false
+  oneplus_inherits_split_but_is_not_core_baro: true
+- fold_id: perfloc-additional-as5-2017111702__test__motorola_Nexus_6_google
+  collection_run_id: perfloc-additional-as5-2017111702
+  train_groups:
+  - OnePlus_ONE_A2001_OnePlus
+  - samsung_SM_G920V_Verizon
+  validation_groups:
+  - LGE_VS986_lge
+  test_groups:
+  - motorola_Nexus_6_google
+  group_column: device_id
+  test_core_barometer_eligible: true
+  validation_core_barometer_eligible: true
+  independent_route_generalization: false
+  oneplus_inherits_split_but_is_not_core_baro: true
+- fold_id: perfloc-additional-as5-2017111702__test__samsung_SM_G920V_Verizon
+  collection_run_id: perfloc-additional-as5-2017111702
+  train_groups:
+  - OnePlus_ONE_A2001_OnePlus
+  - motorola_Nexus_6_google
+  validation_groups:
+  - LGE_VS986_lge
+  test_groups:
+  - samsung_SM_G920V_Verizon
+  group_column: device_id
+  test_core_barometer_eligible: true
+  validation_core_barometer_eligible: true
+  independent_route_generalization: false
+  oneplus_inherits_split_but_is_not_core_baro: true

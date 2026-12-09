@@ -1,0 +1,230 @@
+schema_version: 2
+phase: accuracy_upgrade_final_locked
+locked_utc: '2026-08-07T18:40:50.255207+00:00'
+git_commit: f47947d07b8c3689d68c5b2c5b4b65058d69b642
+base_config_sha256: 9851bfbbd35493c1217007cdf4fbda333e51c6246f7687faee2be2ba08039ad1
+split_path: splits/advio_grouped_cv.yaml
+split_sha256: 2f4413579815f4a5ed3769a98ff0df63d561246c38cb430b5ba8d343fb466012
+model: ppn_affine
+model_spec:
+  family: ppn_affine
+  hidden: 64
+  layers: 2
+method: bounded_cumulative_anchor
+loss_set: L0
+loss_weights:
+  consistency: 0.0
+  long: 0.1
+  terminal: 0.1
+  physics: 0.001
+  smooth: 0.0
+seeds:
+- 260730
+- 20260731
+- 314159
+checkpoint_stage: focused_full
+checkpoint_sha256:
+  advio_outer_0:
+    '260730': 149333b73743119998641677bc7b96057ca4059428099b4e3b5bb53eaa9560e2
+    '20260731': 685813b630024b89a90cd30b97034504ec4b2248ce0b142532b3c06ca5d7cbe3
+    '314159': 7a5d214050ddef21adc8a93608d18c8856eb3c2aa251bed597954c2786fb1c81
+  advio_outer_1:
+    '260730': 320f8984b94aa53b90041ca56f47514359ab9866d7482efcbc45e2d99b15410a
+    '20260731': 9bce04fbe8e5e2d53adecce797a7a78cc536aa66cd249a8c32de59e3414b3adc
+    '314159': 9c9bdde38476b8a9976fd2f3818a8cd55c8979da3a717b0d6a6fe1c21e9e3bf8
+  advio_outer_2:
+    '260730': f527a8408add118fcdd149b280e27812ce30d2b50dafaed38be4b1a702d86187
+    '20260731': bbb69da115a908185764fbe6750efb89dc5f1dbc9c49030a2568c674b3c49121
+    '314159': b7aac2f2c558fc67f61226d005a6c3d8be062bb7e9c629631f04a0cd4fe82044
+  advio_outer_3:
+    '260730': 1b7d23f6b1bf2d423bb6afde93153fa56fd1fca72b821252cba206d74d228310
+    '20260731': e4cd7c5e2be760f777d11fd84e4850a1687b1ce089230df4ecc872df670d233f
+    '314159': 947e4cded9748a63b4db1815c6b1680da9314192990dceb647ea34caf86ea3af
+  advio_outer_4:
+    '260730': 72f74bae4d59f0554eb03da5f164c2813da662d1dc64feaf939c8a0478835458
+    '20260731': cd344ae9d3e22decc16e3b274eb27eb204889fe7325c0881cce49d158f18e941
+    '314159': 4ed82577b9d527b66c7b6d430ab182a60b1a4cebbcf630f034b5f021b71bc276
+training_epochs: 90
+early_stopping_patience: 15
+fold_calibration:
+  advio_outer_0:
+    coefficient: 0.75
+    gate_penalty: null
+    validation_composite_score: 0.8125307158021751
+    fusion_covariance:
+      protocol: phase10a_phase12d_validation_static
+      calibration_sequences:
+      - advio-04
+      - advio-06
+      - advio-14
+      - advio-20
+      evaluation_sequences_excluded: true
+      test_reference_used_for_fit: false
+      vio_variance_m2: 0.0670654725133237
+      physics_static_variance_m2: 0.0091276496150754
+      candidate_static_variance_m2: 0.0087885133069394
+      vio_fit_event_count: 707
+      physics_fit_event_count: 711
+      candidate_fit_event_count: 711
+    physics_anchor:
+      beta: 0.75
+      tau_seconds: .inf
+      max_deviation_m: 0.25
+      bound_mode: hard
+      reset_on_index_gap: true
+      config_id: beta=0.75__tau=inf__dmax=0.25__bound=hard
+      selection_scope: inner_validation_foldwise
+  advio_outer_1:
+    coefficient: 1.0
+    gate_penalty: null
+    validation_composite_score: 0.727563087905071
+    fusion_covariance:
+      protocol: phase10a_phase12d_validation_static
+      calibration_sequences:
+      - advio-02
+      - advio-07
+      - advio-12
+      - advio-13
+      - advio-21
+      evaluation_sequences_excluded: true
+      test_reference_used_for_fit: false
+      vio_variance_m2: 0.0273272224120073
+      physics_static_variance_m2: 0.0137848138506154
+      candidate_static_variance_m2: 0.012778664508073
+      vio_fit_event_count: 767
+      physics_fit_event_count: 772
+      candidate_fit_event_count: 772
+    physics_anchor:
+      beta: 1.0
+      tau_seconds: .inf
+      max_deviation_m: 0.25
+      bound_mode: hard
+      reset_on_index_gap: true
+      config_id: beta=1__tau=inf__dmax=0.25__bound=hard
+      selection_scope: inner_validation_foldwise
+  advio_outer_2:
+    coefficient: 0.75
+    gate_penalty: null
+    validation_composite_score: 0.7340753235747707
+    fusion_covariance:
+      protocol: phase10a_phase12d_validation_static
+      calibration_sequences:
+      - advio-03
+      - advio-08
+      - advio-11
+      - advio-16
+      - advio-18
+      evaluation_sequences_excluded: true
+      test_reference_used_for_fit: false
+      vio_variance_m2: 0.0056369219386563
+      physics_static_variance_m2: 0.0151016817148802
+      candidate_static_variance_m2: 0.0143104922858399
+      vio_fit_event_count: 701
+      physics_fit_event_count: 706
+      candidate_fit_event_count: 706
+    physics_anchor:
+      beta: 0.75
+      tau_seconds: .inf
+      max_deviation_m: 1.5
+      bound_mode: hard
+      reset_on_index_gap: true
+      config_id: beta=0.75__tau=inf__dmax=1.5__bound=hard
+      selection_scope: inner_validation_foldwise
+  advio_outer_3:
+    coefficient: 0.25
+    gate_penalty: null
+    validation_composite_score: 0.8383194263258729
+    fusion_covariance:
+      protocol: phase10a_phase12d_validation_static
+      calibration_sequences:
+      - advio-09
+      - advio-10
+      - advio-17
+      - advio-19
+      - advio-23
+      evaluation_sequences_excluded: true
+      test_reference_used_for_fit: false
+      vio_variance_m2: 0.0062608378418345
+      physics_static_variance_m2: 0.0071878658683936
+      candidate_static_variance_m2: 0.00698235861249
+      vio_fit_event_count: 449
+      physics_fit_event_count: 634
+      candidate_fit_event_count: 634
+    physics_anchor:
+      beta: 0.25
+      tau_seconds: .inf
+      max_deviation_m: 1.5
+      bound_mode: hard
+      reset_on_index_gap: true
+      config_id: beta=0.25__tau=inf__dmax=1.5__bound=hard
+      selection_scope: inner_validation_foldwise
+  advio_outer_4:
+    coefficient: 1.0
+    gate_penalty: null
+    validation_composite_score: 0.747559553142287
+    fusion_covariance:
+      protocol: phase10a_phase12d_validation_static
+      calibration_sequences:
+      - advio-01
+      - advio-05
+      - advio-15
+      - advio-22
+      evaluation_sequences_excluded: true
+      test_reference_used_for_fit: false
+      vio_variance_m2: 0.005421431790038
+      physics_static_variance_m2: 0.0073771697294265
+      candidate_static_variance_m2: 0.0067990350691595
+      vio_fit_event_count: 752
+      physics_fit_event_count: 756
+      candidate_fit_event_count: 756
+    physics_anchor:
+      beta: 1.0
+      tau_seconds: .inf
+      max_deviation_m: 0.75
+      bound_mode: hard
+      reset_on_index_gap: true
+      config_id: beta=1__tau=inf__dmax=0.75__bound=hard
+      selection_scope: inner_validation_foldwise
+selection_source: physics_anchor_full
+selection_criterion: eligible fold count descending, then mean frozen validation composite
+  score
+selection_score_weights:
+  rmse_16s: 0.3
+  terminal: 0.2
+  mismatch: 0.15
+  rate_stress: 0.15
+  fusion: 0.2
+validation_mean_composite_score: 0.7720096213500354
+validation_eligible_fold_count: 5
+primary_learned_before_safe_fusion: ppn_affine
+safe_fusion_validation_winner:
+  model: ppn_affine
+  loss_set: L0
+  method: global_blend
+  eligible_fold_count: 5
+  mean_composite_score: 0.7893839663076416
+physics_anchor_validation_winner:
+  model: ppn_affine
+  loss_set: L0
+  method: bounded_cumulative_anchor
+  eligible_fold_count: 5
+  mean_composite_score: 0.7720096213500354
+outer_evaluation_count: 1
+perfloc_protocol: zero_shot_no_target_calibration_388_intervals_4_runs
+script_sha256:
+  common.py: 2bb9b65d7c2c80929d3637b5881d6271439ecae1465f7ceff87488845b6bef06
+  build_cache.py: 536bc68f1e714492caa65ec814749ae296bd0982bb30f18fed3ea43395e9af2c
+  window_data.py: 6bb930007eb932df6ec933d9d40c68438d53ca20504c574f514d12cf44d8ade0
+  models.py: 3bf1a2276676745e75b497fae9f18d0aba62e22c0199fe5ff917924183a86513
+  metrics.py: 0a16c8c57295d4e4fa745f85bf1a4d915e24ccef58375d8fa51bd5fe454b5a15
+  evaluate_dev.py: 9bfe8dfbf63f363c2a4a5458bcea7c72dac6a63e51f008ffef0ad10df87755f1
+  fusion_protocol.py: f6d1e4dec7541aecc6d1c46fc3531d36a049d7ef58bae50a689d1dc8b8d67cdc
+  safe_fusion.py: 9acbe2a778b419bb4494ed9a0af79a3fd7e604cd6917752e11ac780bb23cade3
+  run_final_locked.py: b00b9978ff42de81987ff7225deed451de95c527ba1012746120962a6b3c81b0
+  physics_anchor.py: 8494c0ce07a566171b0270fcf122a5f8ebcc733ee8bdfaf7a0d4c36a1e7c94b0
+force_overwrite_allowed: false
+physics_anchor_config_sha256: 345ff732e8054e8e343ffc96f1b203ad6037a836de5ce622f0133609aef6c37c
+physics_anchor_search_artifacts:
+  summary_sha256: ee8996061053e55fa50ba82c3084b713d72787fb1626a75ee9ece45173220b92
+  foldwise_selected_sha256: 1a25bceb5ea333d61c6a4e6320e1ffd79f0a13d3244752cce29f916959c4eb47
+  ranking_sha256: ae92a96d919e4c38c4ea9eeeb327adc26a0590382b0b0b557cce6e1605819296

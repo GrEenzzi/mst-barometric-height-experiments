@@ -1,0 +1,43 @@
+\documentclass[tikz,border=3pt]{standalone}
+\definecolor{candidate}{RGB}{47,107,154}
+\begin{document}
+% Frozen source: .accuracy_upgrade_edit/experiments/accuracy_upgrade/tables/
+% table2_final_advio_height.csv. Percentages use the exact source values.
+\begin{tikzpicture}[font=\sffamily\footnotesize,x=1.55cm,y=10.5cm]
+  \draw[->] (-0.65,0)--(4.15,0);
+  \draw[->] (-0.65,0)--(-0.65,0.49);
+  \foreach \y/\lab in {0/0,0.1/0.1,0.2/0.2,0.3/0.3,0.4/0.4}
+    {\draw (-0.70,\y)--(-0.60,\y) node[left=2pt] {\lab};}
+  \node[rotate=90] at (-1.18,0.245) {Sequence-macro RMSE (m)};
+
+  % Fixed hypsometric / PPN-Affine: exact frozen 2, 4, 8, and 16-s values.
+  \foreach \x/\a/\b in {
+    0/0.17767761374713342/0.17050179525717640,
+    1/0.27076436238949640/0.25158684836633466,
+    2/0.35527022006148423/0.31451816409653540,
+    3/0.42193895390293434/0.37414660582271786}{
+    \fill[black!60] (\x-0.28,0) rectangle (\x-0.02,\a);
+    \fill[candidate] (\x+0.02,0) rectangle (\x+0.28,\b);
+  }
+
+  \foreach \x/\lab/\pct in {0/{2 s}/{4.0\%},1/{4 s}/{7.1\%},2/{8 s}/{11.5\%},3/{16 s}/{11.3\%}}{
+    \node[align=center,below=4pt] at (\x,0) {\lab\\[-1pt]\textcolor{candidate}{\scriptsize $-\pct$}};
+  }
+
+  \node[above,font=\scriptsize] at (-0.23,0.17767761374713342) {0.178};
+  \node[above,font=\scriptsize,text=candidate] at (0.23,0.17050179525717640) {0.171};
+  \node[above,font=\scriptsize] at (0.77,0.27076436238949640) {0.271};
+  \node[above,font=\scriptsize,text=candidate] at (1.23,0.25158684836633466) {0.252};
+  \node[above,font=\scriptsize] at (1.77,0.35527022006148423) {0.355};
+  \node[above,font=\scriptsize,text=candidate] at (2.23,0.31451816409653540) {0.315};
+  \node[above,font=\scriptsize] at (2.77,0.42193895390293434) {0.422};
+  \node[above,font=\scriptsize,text=candidate] at (3.23,0.37414660582271786) {0.374};
+
+  \fill[black!60] (-0.10,0.525) rectangle (0.12,0.541);
+  \node[anchor=west] at (0.18,0.533) {Fixed hypsometric};
+  \fill[candidate] (1.95,0.525) rectangle (2.17,0.541);
+  \node[anchor=west] at (2.23,0.533) {PPN-Affine};
+  \node[font=\bfseries\large] at (1.50,0.585)
+    {Local relative-height error across measurement horizons};
+\end{tikzpicture}
+\end{document}

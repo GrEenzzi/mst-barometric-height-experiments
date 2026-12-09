@@ -1,0 +1,40 @@
+\begin{table}
+\caption{Event-count accumulation analyses using sequence/run independent units.}
+\label{tab:phase11_7_accumulation}
+\begin{tabular}{llllrrrlrrrlrrrr}
+\toprule
+dataset\_scope & model & train\_rate & tested\_predictor & partial\_r2 & n\_observations & independent\_group\_count & analysis & beta\_event\_count & r2\_within & n\_intervals & test\_rate & event\_predictor\_r2 & duration\_predictor\_r2 & event\_predictor\_mae\_m & duration\_predictor\_mae\_m \\
+\midrule
+ADVIO & barometer\_mlp\_direct & causal\_0p5hz & event\_count & 0.4417 & 681 & 23 & partial\_r2 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+ADVIO & barometer\_mlp\_direct & causal\_0p5hz & duration\_s & 0.003219 & 681 & 23 & partial\_r2 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+ADVIO & barometer\_mlp\_direct & native & event\_count & 0.09422 & 681 & 23 & partial\_r2 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+ADVIO & barometer\_mlp\_direct & native & duration\_s & 0.002597 & 681 & 23 & partial\_r2 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+ADVIO & bounded\_residual\_rate & causal\_0p5hz & event\_count & 0.03068 & 681 & 23 & partial\_r2 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+ADVIO & bounded\_residual\_rate & causal\_0p5hz & duration\_s & 0.01743 & 681 & 23 & partial\_r2 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+ADVIO & bounded\_residual\_rate & native & event\_count & 0.02629 & 681 & 23 & partial\_r2 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+ADVIO & bounded\_residual\_rate & native & duration\_s & 2.914e-05 & 681 & 23 & partial\_r2 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+PerfLoc & barometer\_mlp\_direct & native & event\_count & 0.2739 & 2231 & 4 & partial\_r2 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+PerfLoc & barometer\_mlp\_direct & native & duration\_s & 0.001233 & 2231 & 4 & partial\_r2 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+PerfLoc & bounded\_residual\_rate & native & event\_count & 0.0008339 & 2231 & 4 & partial\_r2 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+PerfLoc & bounded\_residual\_rate & native & duration\_s & 0.1692 & 2231 & 4 & partial\_r2 & NaN & NaN & NaN & NaN & NaN & NaN & NaN & NaN \\
+ADVIO & barometer\_mlp\_direct & causal\_0p5hz & NaN & NaN & 681 & NaN & interval\_fixed\_effect & -0.09875 & 0.5673 & 227 & NaN & NaN & NaN & NaN & NaN \\
+ADVIO & barometer\_mlp\_direct & native & NaN & NaN & 681 & NaN & interval\_fixed\_effect & -0.01277 & 0.1354 & 227 & NaN & NaN & NaN & NaN & NaN \\
+ADVIO & bounded\_residual\_rate & causal\_0p5hz & NaN & NaN & 681 & NaN & interval\_fixed\_effect & 0.003359 & 0.09738 & 227 & NaN & NaN & NaN & NaN & NaN \\
+ADVIO & bounded\_residual\_rate & native & NaN & NaN & 681 & NaN & interval\_fixed\_effect & -0.003386 & 0.05639 & 227 & NaN & NaN & NaN & NaN & NaN \\
+PerfLoc & barometer\_mlp\_direct & native & NaN & NaN & 2231 & NaN & interval\_fixed\_effect & -0.0007352 & 0.3265 & 388 & NaN & NaN & NaN & NaN & NaN \\
+PerfLoc & bounded\_residual\_rate & native & NaN & NaN & 2231 & NaN & interval\_fixed\_effect & 9.459e-06 & 0.005024 & 388 & NaN & NaN & NaN & NaN & NaN \\
+ADVIO & barometer\_mlp\_direct & causal\_0p5hz & NaN & NaN & NaN & NaN & leave\_group\_out & NaN & NaN & NaN & causal\_0p5hz & 0.03767 & 0.07181 & 0.221 & 0.2212 \\
+ADVIO & barometer\_mlp\_direct & causal\_0p5hz & NaN & NaN & NaN & NaN & leave\_group\_out & NaN & NaN & NaN & native & 0.4019 & 0.581 & 0.6865 & 0.6888 \\
+ADVIO & barometer\_mlp\_direct & native & NaN & NaN & NaN & NaN & leave\_group\_out & NaN & NaN & NaN & causal\_0p5hz & 0.1326 & 0.6965 & 0.06526 & 0.06518 \\
+ADVIO & barometer\_mlp\_direct & native & NaN & NaN & NaN & NaN & leave\_group\_out & NaN & NaN & NaN & native & 0.1007 & 0.1048 & 0.2287 & 0.2287 \\
+ADVIO & bounded\_residual\_rate & causal\_0p5hz & NaN & NaN & NaN & NaN & leave\_group\_out & NaN & NaN & NaN & causal\_0p5hz & 0.1936 & 0.2741 & 0.07226 & 0.07233 \\
+ADVIO & bounded\_residual\_rate & causal\_0p5hz & NaN & NaN & NaN & NaN & leave\_group\_out & NaN & NaN & NaN & native & 0.3601 & 0.4471 & 0.05669 & 0.05659 \\
+ADVIO & bounded\_residual\_rate & native & NaN & NaN & NaN & NaN & leave\_group\_out & NaN & NaN & NaN & causal\_0p5hz & 0.7887 & 0.8222 & 0.05393 & 0.05393 \\
+ADVIO & bounded\_residual\_rate & native & NaN & NaN & NaN & NaN & leave\_group\_out & NaN & NaN & NaN & native & 0.2733 & 0.278 & 0.1085 & 0.1085 \\
+PerfLoc & barometer\_mlp\_direct & native & NaN & NaN & NaN & NaN & leave\_group\_out & NaN & NaN & NaN & causal\_1hz & 0.3391 & 0.296 & 0.03688 & 0.03732 \\
+PerfLoc & barometer\_mlp\_direct & native & NaN & NaN & NaN & NaN & leave\_group\_out & NaN & NaN & NaN & native & 0.3555 & 0.06317 & 0.1187 & 0.1482 \\
+PerfLoc & bounded\_residual\_rate & native & NaN & NaN & NaN & NaN & leave\_group\_out & NaN & NaN & NaN & causal\_1hz & 0.1569 & 0.1647 & 0.01388 & 0.01413 \\
+PerfLoc & bounded\_residual\_rate & native & NaN & NaN & NaN & NaN & leave\_group\_out & NaN & NaN & NaN & native & 0.07461 & 0.8498 & 0.02226 & 0.003678 \\
+\bottomrule
+\end{tabular}
+\end{table}

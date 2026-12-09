@@ -1,0 +1,9 @@
+{
+  "complete": true,
+  "mean_validation_composite_score": 0.7893839663076416,
+  "outer_test_loaded": false,
+  "perfloc_loaded": false,
+  "selected_loss_set": "L0",
+  "selected_method": "global_blend",
+  "selected_model": "ppn_affine"
+}

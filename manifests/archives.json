@@ -1,0 +1,254 @@
+[
+  {
+    "members": 3880,
+    "name": "accuracy-upgrade-first",
+    "parts": [
+      {
+        "bytes": 33554432,
+        "path": "bundles/accuracy-upgrade-first.tgz.part000",
+        "sha256": "98531f0142298b629449d634950815c856d6adf4f853d225046145e383ef9c86"
+      },
+      {
+        "bytes": 33554432,
+        "path": "bundles/accuracy-upgrade-first.tgz.part001",
+        "sha256": "c8c9476f1c457b9942f7511407d04b8776a1b4de47d240754f2dcce2dba90aa4"
+      },
+      {
+        "bytes": 33554432,
+        "path": "bundles/accuracy-upgrade-first.tgz.part002",
+        "sha256": "10a86eeee975837806e3199dc185208e32e01586f3752df20456ecf308c53da7"
+      },
+      {
+        "bytes": 33554432,
+        "path": "bundles/accuracy-upgrade-first.tgz.part003",
+        "sha256": "26586fdf54130467d081bc72008f2f2a8d4da783514c94c12584a8d81d4e20f3"
+      },
+      {
+        "bytes": 33554432,
+        "path": "bundles/accuracy-upgrade-first.tgz.part004",
+        "sha256": "08e3e15f584b6d53a87941f90c27dae54ae7d2c4dc7128a1bcfde28073eb99b8"
+      },
+      {
+        "bytes": 33554432,
+        "path": "bundles/accuracy-upgrade-first.tgz.part005",
+        "sha256": "adc18911e1f6df64a7c9c84a53b60d10b4788b14b181a87120ee6f5a3751abde"
+      },
+      {
+        "bytes": 33554432,
+        "path": "bundles/accuracy-upgrade-first.tgz.part006",
+        "sha256": "2267b24defc26fd4e3252f543dbc5c2efd7c95ba2b1013a85eda7b3435eccb6d"
+      },
+      {
+        "bytes": 10442285,
+        "path": "bundles/accuracy-upgrade-first.tgz.part007",
+        "sha256": "47e768a9bad7f5fefbdb4a1c87d81e48165443b622747d2775edd68a5a781e6f"
+      }
+    ]
+  },
+  {
+    "members": 34,
+    "name": "mst-cnn-holdout-20261206-first",
+    "parts": [
+      {
+        "bytes": 33554432,
+        "path": "bundles/mst-cnn-holdout-20261206-first.tgz.part000",
+        "sha256": "922bee007f9a8afd24b37a3b83bab472a7e8df1f78a8ab1980f3f41cd65da4e0"
+      },
+      {
+        "bytes": 6443493,
+        "path": "bundles/mst-cnn-holdout-20261206-first.tgz.part001",
+        "sha256": "f7f59fd78b67744dd00bae212dfc66c6695c7dc7974735cf881283d17f85ad5d"
+      }
+    ]
+  },
+  {
+    "members": 86,
+    "name": "mst-cnn-nativeonly-20261206-first",
+    "parts": [
+      {
+        "bytes": 33554432,
+        "path": "bundles/mst-cnn-nativeonly-20261206-first.tgz.part000",
+        "sha256": "c707a6b710fac196f22e15f23930d00aaf37b0469c4826b202e80f76d16b0804"
+      },
+      {
+        "bytes": 14233341,
+        "path": "bundles/mst-cnn-nativeonly-20261206-first.tgz.part001",
+        "sha256": "0d2d2f88de7ec5ae6ab9770ef4aadc3b4fd772416a73d3ae86c8268777f10911"
+      }
+    ]
+  },
+  {
+    "members": 7,
+    "name": "mst-original-cnn-holdout-20261206-first",
+    "parts": [
+      {
+        "bytes": 2693859,
+        "path": "bundles/mst-original-cnn-holdout-20261206-first.tgz.part000",
+        "sha256": "5accf2416d2dc42212beaffcd192aba91311dfa6259789cdfd99cec113acf6bf"
+      }
+    ]
+  },
+  {
+    "members": 87,
+    "name": "mst-ppn-gru-holdout-20261206-first",
+    "parts": [
+      {
+        "bytes": 4164418,
+        "path": "bundles/mst-ppn-gru-holdout-20261206-first.tgz.part000",
+        "sha256": "f5e67988690c89ef950c7723f3fe4d99f62b147f6c124255fb60abb9b017f826"
+      }
+    ]
+  },
+  {
+    "members": 534,
+    "name": "mst-resub-20261125-first",
+    "parts": [
+      {
+        "bytes": 33554432,
+        "path": "bundles/mst-resub-20261125-first.tgz.part000",
+        "sha256": "8bb9f5654a272daff00dbdb6c63a1ae8ad0f8290e7f15aa9febb624d703a5918"
+      },
+      {
+        "bytes": 22643732,
+        "path": "bundles/mst-resub-20261125-first.tgz.part001",
+        "sha256": "891c47431944aaf61568aff83a22e09ddbb8a3ffe76696ebe2b3ee321e51fdbb"
+      }
+    ]
+  },
+  {
+    "members": 16,
+    "name": "outputs-audits-first",
+    "parts": [
+      {
+        "bytes": 14216,
+        "path": "bundles/outputs-audits-first.tgz.part000",
+        "sha256": "457f2e75bf4049f59438f3d74b0f3c54c46cacf74587050eeef3a91c5999968f"
+      }
+    ]
+  },
+  {
+    "members": 1,
+    "name": "outputs-checkpoints-first",
+    "parts": [
+      {
+        "bytes": 163,
+        "path": "bundles/outputs-checkpoints-first.tgz.part000",
+        "sha256": "f95023252935af1ca7d3bb1ac16d2a74271547f901158ba89364df526d5e0dc2"
+      }
+    ]
+  },
+  {
+    "members": 17,
+    "name": "outputs-figures-first",
+    "parts": [
+      {
+        "bytes": 1439623,
+        "path": "bundles/outputs-figures-first.tgz.part000",
+        "sha256": "4692dce22766b394a688b61862acb3931180e2fc8c61ef478fad2274e9f8dbf3"
+      }
+    ]
+  },
+  {
+    "members": 306,
+    "name": "outputs-logs-first",
+    "parts": [
+      {
+        "bytes": 7140,
+        "path": "bundles/outputs-logs-first.tgz.part000",
+        "sha256": "ff4920d068d28a26517d90bd0a8a80d110132985e7a09a28e79b7e3416bff621"
+      }
+    ]
+  },
+  {
+    "members": 16,
+    "name": "outputs-metrics-first",
+    "parts": [
+      {
+        "bytes": 5522850,
+        "path": "bundles/outputs-metrics-first.tgz.part000",
+        "sha256": "745143103540254cc31926643ed234e2342fd62b28bbca333f05dbf269fbab71"
+      }
+    ]
+  },
+  {
+    "members": 379,
+    "name": "outputs-phase12c-first",
+    "parts": [
+      {
+        "bytes": 33554432,
+        "path": "bundles/outputs-phase12c-first.tgz.part000",
+        "sha256": "30bf648957ff0109f6bdc13a1b3dcb2bdae3af448238055b5e779511a979e2d4"
+      },
+      {
+        "bytes": 33554432,
+        "path": "bundles/outputs-phase12c-first.tgz.part001",
+        "sha256": "cf739ee5fdd8e8a6a2990e15578f8d827d46255dfe2c96c37b6ef45818164dea"
+      },
+      {
+        "bytes": 33554432,
+        "path": "bundles/outputs-phase12c-first.tgz.part002",
+        "sha256": "6dcedbafcc1ef6c7056c31df7bb18e3c31a10e9510297f969fb7b739c750416d"
+      },
+      {
+        "bytes": 25467262,
+        "path": "bundles/outputs-phase12c-first.tgz.part003",
+        "sha256": "ac911daaeae5371df7c5c99d72ca583c4f8ea5695d707b0c050392eeb429283e"
+      }
+    ]
+  },
+  {
+    "members": 541,
+    "name": "outputs-phase12d-first",
+    "parts": [
+      {
+        "bytes": 6588067,
+        "path": "bundles/outputs-phase12d-first.tgz.part000",
+        "sha256": "66bd9c9dad141b069985ea107f8906b2252d0b12528105fb8baf484d7b96f680"
+      }
+    ]
+  },
+  {
+    "members": 273,
+    "name": "outputs-predictions-first",
+    "parts": [
+      {
+        "bytes": 1244560,
+        "path": "bundles/outputs-predictions-first.tgz.part000",
+        "sha256": "515d8dda59dbb05b42117ccfaa69c92e330a98ff90504073d59136092b2d93bd"
+      }
+    ]
+  },
+  {
+    "members": 31,
+    "name": "outputs-reports-first",
+    "parts": [
+      {
+        "bytes": 645,
+        "path": "bundles/outputs-reports-first.tgz.part000",
+        "sha256": "aec5d1bcb0694876668a751fc035d0f6e8cfe84858af986f9c2bc54da1704d95"
+      }
+    ]
+  },
+  {
+    "members": 46,
+    "name": "project-support-first",
+    "parts": [
+      {
+        "bytes": 8700191,
+        "path": "bundles/project-support-first.tgz.part000",
+        "sha256": "3efdb56a76b8abee88c3dc41a7724220753d9f7b159aee44f57b5b315fab7d1e"
+      }
+    ]
+  },
+  {
+    "members": 50,
+    "name": "tian2026-cnn-bilstm-cross-dataset-first",
+    "parts": [
+      {
+        "bytes": 8667323,
+        "path": "bundles/tian2026-cnn-bilstm-cross-dataset-first.tgz.part000",
+        "sha256": "7b1d6ecedc046755a3412904a2d7867a702146fe2b93cf3973c2c752a3ba20c1"
+      }
+    ]
+  }
+]

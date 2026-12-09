@@ -1,0 +1,137 @@
+{
+  "verified": true,
+  "created_utc": "2026-12-06T05:44:24.739265+00:00",
+  "verifier_sha256": "d548db764c0e61785ca922d75aa5f34b261cd7d8626370a464f07b9df078f98c",
+  "verified_native_training_scales": [
+    {
+      "fold": 0,
+      "n_train": 8073,
+      "n_validation": 655,
+      "n_test_sequences": 4,
+      "mask_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "mask_names": [
+        "anomaly_fraction",
+        "pressure_valid_fraction",
+        "temporal_coverage",
+        "view_target_rate_hz"
+      ],
+      "exactly_constant_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "scaler_sha256": "906c6dd75ff8883bcc7ab5b06bd69fd6eec63e9dfb8d504ad6165afadbc37e00",
+      "imu_sha256": "94a614d397c645fa3b86943b2a6d2754cd28b1930deb62f53ee2053b751bffd0"
+    },
+    {
+      "fold": 1,
+      "n_train": 8034,
+      "n_validation": 702,
+      "n_test_sequences": 4,
+      "mask_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "mask_names": [
+        "anomaly_fraction",
+        "pressure_valid_fraction",
+        "temporal_coverage",
+        "view_target_rate_hz"
+      ],
+      "exactly_constant_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "scaler_sha256": "2761c74aff000f8119141aa3de6fca4d8d7271de8ae1ad570736dfc59f6c09b8",
+      "imu_sha256": "9463c0075a69352df334ddff9ee54c0737da3bd1ba5077cbe402333b3f7fcd53"
+    },
+    {
+      "fold": 2,
+      "n_train": 8079,
+      "n_validation": 636,
+      "n_test_sequences": 5,
+      "mask_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "mask_names": [
+        "anomaly_fraction",
+        "pressure_valid_fraction",
+        "temporal_coverage",
+        "view_target_rate_hz"
+      ],
+      "exactly_constant_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "scaler_sha256": "f5f69ac049863ad5c5d8dfa23a3356f171ea0d368f0b34d2bef2dbbaca8160fb",
+      "imu_sha256": "4ddf68c63682880ecb5eb4b9527065b0f1a1b495d5abe0819e9449955f9a68d1"
+    },
+    {
+      "fold": 3,
+      "n_train": 8631,
+      "n_validation": 564,
+      "n_test_sequences": 5,
+      "mask_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "mask_names": [
+        "anomaly_fraction",
+        "pressure_valid_fraction",
+        "temporal_coverage",
+        "view_target_rate_hz"
+      ],
+      "exactly_constant_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "scaler_sha256": "b6cd4ddf4047d0df92c23d55516a8b2ffa51ff31a9c5aa8c8f60d98e112fe4f7",
+      "imu_sha256": "f4a3aac7df000c07ecd262d74cd157a3b4c85df3be5796058a33c5d24ef25e70"
+    },
+    {
+      "fold": 4,
+      "n_train": 8406,
+      "n_validation": 700,
+      "n_test_sequences": 5,
+      "mask_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "mask_names": [
+        "anomaly_fraction",
+        "pressure_valid_fraction",
+        "temporal_coverage",
+        "view_target_rate_hz"
+      ],
+      "exactly_constant_indices": [
+        12,
+        13,
+        14,
+        15
+      ],
+      "scaler_sha256": "b3fe4c3efd20e29e76d156a173ef26614fa63b440d360a0a623f7fa1ea656ce4",
+      "imu_sha256": "51553a39e6a7e682498b3d8e17e485bd8a8524ccc27059fdcc9bd87eb5a15ff6"
+    }
+  ]
+}

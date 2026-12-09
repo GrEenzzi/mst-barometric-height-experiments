@@ -1,0 +1,96 @@
+{
+  "advio_raw_identical": true,
+  "advio_raw_manifests": {
+    "destination_actual": "73a5ea7b476b5cf476474919d88bde56d2dccaf78e1a104730b79aa55755bc07",
+    "destination_expected": "73a5ea7b476b5cf476474919d88bde56d2dccaf78e1a104730b79aa55755bc07",
+    "source_actual": "73a5ea7b476b5cf476474919d88bde56d2dccaf78e1a104730b79aa55755bc07",
+    "source_expected": "73a5ea7b476b5cf476474919d88bde56d2dccaf78e1a104730b79aa55755bc07"
+  },
+  "analysis_artifact_failures": [],
+  "analysis_artifacts_identical": true,
+  "analysis_exit_codes_zero": true,
+  "analysis_manifest_row_count": 7,
+  "canonical_current": {
+    "file_count": 186,
+    "sha256": "295af7e1971092e1650ad44f7eeff3db290638adb1d1abca85396ee13747166a",
+    "total_bytes": 162790311
+  },
+  "canonical_expected": {
+    "file_count": 186,
+    "sha256": "295af7e1971092e1650ad44f7eeff3db290638adb1d1abca85396ee13747166a",
+    "total_bytes": 162790311
+  },
+  "canonical_identical": true,
+  "completed_new_training_job_count": 30,
+  "forbidden_model_manifest_rows": 0,
+  "git_status_at_check": [],
+  "inference_artifact_failures": [],
+  "inference_artifacts_identical": true,
+  "inference_exit_codes_zero": true,
+  "inference_manifest_row_count": 184,
+  "inference_member_count": 180,
+  "missing_required_outputs": [],
+  "native_reuse_count": 30,
+  "new_training_job_count": 30,
+  "paper_main_tex_paths": [],
+  "perfloc_raw_archives": [
+    {
+      "actual": "782afd223d53e6e27002f24ac4c6f6c4bf442333b27632d642b1b35010f7c240",
+      "expected": "782afd223d53e6e27002f24ac4c6f6c4bf442333b27632d642b1b35010f7c240",
+      "identical": true,
+      "name": "Four_Phones.zip"
+    },
+    {
+      "actual": "07fa7b63c9b24d765b9a5e2e882c509bd622785e869fd5e21d7488a41309febd",
+      "expected": "07fa7b63c9b24d765b9a5e2e882c509bd622785e869fd5e21d7488a41309febd",
+      "identical": true,
+      "name": "Google_Pixel_XL.zip"
+    },
+    {
+      "actual": "f15164706ffeffa9fa7ab0eddcbc8ee1a93b6d1bde6cf20b463658884a0a4514",
+      "expected": "f15164706ffeffa9fa7ab0eddcbc8ee1a93b6d1bde6cf20b463658884a0a4514",
+      "identical": true,
+      "name": "Protocol_Buffers.zip"
+    }
+  ],
+  "perfloc_raw_archives_identical": true,
+  "phase11_outputs_identical": true,
+  "phase11_protected_changed": [],
+  "phase11_protected_file_count": 51,
+  "phase11_protected_missing": [],
+  "phase12_paths": [],
+  "phase5_indexes": [
+    {
+      "actual": "452fb27667a10aff895be9ab9a204fcf746277365a09edf8030d541599a5067a",
+      "expected": "452fb27667a10aff895be9ab9a204fcf746277365a09edf8030d541599a5067a",
+      "identical": true,
+      "path": "/root/autodl-tmp/baro_height_fusion/data/processed/indexes/advio_event_horizons.parquet"
+    },
+    {
+      "actual": "8aaae830b8b27ff847f29d379691b476088aec303f51c186e9be821df2521489",
+      "expected": "8aaae830b8b27ff847f29d379691b476088aec303f51c186e9be821df2521489",
+      "identical": true,
+      "path": "/root/autodl-tmp/baro_height_fusion/data/processed/indexes/advio_time_horizons.parquet"
+    },
+    {
+      "actual": "c5ece9d0c783e81cc8a9a4224320714fedecb73080ca77ab9937e49cb991a3d5",
+      "expected": "c5ece9d0c783e81cc8a9a4224320714fedecb73080ca77ab9937e49cb991a3d5",
+      "identical": true,
+      "path": "/root/autodl-tmp/baro_height_fusion/data/processed/indexes/baro_events.parquet"
+    },
+    {
+      "actual": "b628e2bf1876060a3c72b3606472ff680fa5bd2ec7eceb3609bb7a700fcb5826",
+      "expected": "b628e2bf1876060a3c72b3606472ff680fa5bd2ec7eceb3609bb7a700fcb5826",
+      "identical": true,
+      "path": "/root/autodl-tmp/baro_height_fusion/data/processed/indexes/perfloc_anchor_intervals.parquet"
+    }
+  ],
+  "phase5_indexes_identical": true,
+  "processed_data_modification_count": 0,
+  "protected_ok": true,
+  "training_artifact_failures": [],
+  "training_artifacts_identical": true,
+  "training_prediction_failures": [],
+  "training_predictions_identical": true,
+  "vector_figure_count": 14
+}

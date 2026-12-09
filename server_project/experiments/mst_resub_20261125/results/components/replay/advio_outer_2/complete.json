@@ -1,0 +1,9 @@
+{
+  "file_sha256": {
+    "fusion.csv": "9e409bdc829c2453b19b5be960dbea6196991edf479e039fc81a687adff68a86",
+    "local.csv": "8d5b1999a34bee18d14740829b48225bb2331888d9c62caaa66d1cb07f5687fd",
+    "segments.csv": "d3bb67438fb6ff47dad351014fa29921e1991ea6dd9c2c5af684fb60caadab47"
+  },
+  "fold": 2,
+  "fusion_replayed": true
+}

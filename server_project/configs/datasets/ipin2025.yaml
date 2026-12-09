@@ -1,0 +1,24 @@
+dataset_id: ipin2025-track3
+official_record: https://zenodo.org/records/17087349
+official_download_url: https://zenodo.org/api/records/17087349/files/2025_IPIN_Competition_Track03.zip/content
+archive_name: 2025_IPIN_Competition_Track03.zip
+archive_size_bytes: 148299059
+archive_md5: e2d7c6101e9565d857abf228d52c93f4
+doi: 10.5281/zenodo.17087349
+license: CC-BY-4.0
+raw_root: /path/to/read_only_datasets/IPIN2025_Track3/raw
+pressure:
+  raw_unit: mbar
+  canonical_unit: Pa
+  conversion_multiplier: 100.0
+  canonical_clock: application_timestamp_s
+  sampling_policy: preserve_native_events
+vertical_reference:
+  metric_height_from_floor_id: forbidden
+  assumed_floor_height_m: null
+eligibility_gate:
+  full_min_independent_cross_floor_runs: 3
+  full_min_non_overlapping_metric_intervals: 20
+  limited_min_independent_cross_floor_runs: 2
+  limited_min_non_overlapping_metric_intervals: 10
+

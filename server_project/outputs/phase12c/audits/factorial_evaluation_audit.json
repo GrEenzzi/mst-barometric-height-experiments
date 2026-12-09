@@ -1,0 +1,11 @@
+{
+  "phase": "12C",
+  "job_count": 120,
+  "inference_count": 360,
+  "interval_rows": 989352,
+  "sequence_rows": 6432,
+  "architecture_matched": true,
+  "training_matched": true,
+  "test_tuning": false,
+  "git_commit": "f8317acdc370bb8b37be9408e268230d37de95da"
+}

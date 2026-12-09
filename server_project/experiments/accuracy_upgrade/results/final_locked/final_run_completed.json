@@ -1,0 +1,8 @@
+{
+  "completed_utc": "2026-08-07T20:53:46.883704+00:00",
+  "config_sha256": "2d1c9734b88f9a25cfebf0b1db72ec10da978e51036841a4eea351d90d0f177e",
+  "outer_test_loaded_after_lock": true,
+  "perfloc_labels_used_for_calibration": false,
+  "run_ordinal": 1,
+  "tier": "C"
+}

@@ -1,0 +1,891 @@
+schema_version: 2
+phase: 9A
+status: frozen
+source_git_commit: beea5e33ba6a706e91e7c64c4e234589a6c0f03b
+shots:
+- 0
+- 1
+- 3
+- 5
+primary_query_interval_type: non_overlapping_eval_interval
+auxiliary_query_interval_type: adjacent_anchor_interval
+support_interval_type: all_valid_anchor_pair
+support_rules:
+  main_selection: chronological_nested_prefix
+  random_sensitivity_draw_seeds:
+  - 260901
+  - 260902
+  - 260903
+  - 260904
+  - 260905
+  query_excludes_support_identity: true
+  query_excludes_support_anchor_pair: true
+  query_excludes_temporal_overlap: true
+  all_pairs_are_not_query_units: true
+  oneplus_excluded_from_barometer_evaluation: true
+  best_draw_selection_forbidden: true
+groups:
+- scenario_id: AS4
+  collection_run_id: perfloc-additional-as4-2017101603
+  device_id: Google_Pixel_XL_google
+  sequence_id: AS4_2017101603_Google_Pixel_XL_google
+  candidate_interval_ids:
+  - 634572a0651dbdadb81c8e50
+  - 6644902fa7fd4ce8d437e264
+  - 718df6b85eb9b4feff450b06
+  - c59f6439dc1271324d800bc5
+  - 8f27403909a602ba6e26f2d1
+  main_draw:
+    draw_id: chronological_main
+    seed: null
+    shot_prefixes:
+      '0': []
+      '1':
+      - 634572a0651dbdadb81c8e50
+      '3':
+      - 634572a0651dbdadb81c8e50
+      - 6644902fa7fd4ce8d437e264
+      - 718df6b85eb9b4feff450b06
+      '5':
+      - 634572a0651dbdadb81c8e50
+      - 6644902fa7fd4ce8d437e264
+      - 718df6b85eb9b4feff450b06
+      - c59f6439dc1271324d800bc5
+      - 8f27403909a602ba6e26f2d1
+  sensitivity_draws:
+  - draw_id: random_seed_260901
+    seed: 260901
+    shot_prefixes:
+      '0': []
+      '1':
+      - 634572a0651dbdadb81c8e50
+      '3':
+      - 634572a0651dbdadb81c8e50
+      - 8f27403909a602ba6e26f2d1
+      - 6644902fa7fd4ce8d437e264
+      '5':
+      - 634572a0651dbdadb81c8e50
+      - 8f27403909a602ba6e26f2d1
+      - 6644902fa7fd4ce8d437e264
+      - c59f6439dc1271324d800bc5
+      - 718df6b85eb9b4feff450b06
+  - draw_id: random_seed_260902
+    seed: 260902
+    shot_prefixes:
+      '0': []
+      '1':
+      - 6644902fa7fd4ce8d437e264
+      '3':
+      - 6644902fa7fd4ce8d437e264
+      - 634572a0651dbdadb81c8e50
+      - c59f6439dc1271324d800bc5
+      '5':
+      - 6644902fa7fd4ce8d437e264
+      - 634572a0651dbdadb81c8e50
+      - c59f6439dc1271324d800bc5
+      - 8f27403909a602ba6e26f2d1
+      - 718df6b85eb9b4feff450b06
+  - draw_id: random_seed_260903
+    seed: 260903
+    shot_prefixes:
+      '0': []
+      '1':
+      - 6644902fa7fd4ce8d437e264
+      '3':
+      - 6644902fa7fd4ce8d437e264
+      - 8f27403909a602ba6e26f2d1
+      - 634572a0651dbdadb81c8e50
+      '5':
+      - 6644902fa7fd4ce8d437e264
+      - 8f27403909a602ba6e26f2d1
+      - 634572a0651dbdadb81c8e50
+      - c59f6439dc1271324d800bc5
+      - 718df6b85eb9b4feff450b06
+  - draw_id: random_seed_260904
+    seed: 260904
+    shot_prefixes:
+      '0': []
+      '1':
+      - 634572a0651dbdadb81c8e50
+      '3':
+      - 634572a0651dbdadb81c8e50
+      - 6644902fa7fd4ce8d437e264
+      - 8f27403909a602ba6e26f2d1
+      '5':
+      - 634572a0651dbdadb81c8e50
+      - 6644902fa7fd4ce8d437e264
+      - 8f27403909a602ba6e26f2d1
+      - 718df6b85eb9b4feff450b06
+      - c59f6439dc1271324d800bc5
+  - draw_id: random_seed_260905
+    seed: 260905
+    shot_prefixes:
+      '0': []
+      '1':
+      - c59f6439dc1271324d800bc5
+      '3':
+      - c59f6439dc1271324d800bc5
+      - 8f27403909a602ba6e26f2d1
+      - 6644902fa7fd4ce8d437e264
+      '5':
+      - c59f6439dc1271324d800bc5
+      - 8f27403909a602ba6e26f2d1
+      - 6644902fa7fd4ce8d437e264
+      - 634572a0651dbdadb81c8e50
+      - 718df6b85eb9b4feff450b06
+- scenario_id: AS4
+  collection_run_id: perfloc-additional-as4-2017111601
+  device_id: LGE_VS986_lge
+  sequence_id: AS4_2017111601_LGE_VS986_lge
+  candidate_interval_ids:
+  - de62fe88f650680e9839668f
+  - ffef293a09d43b5869b9a2bf
+  - c12ad43805b9aa17c7310678
+  - eab3099ab92166849041dfa9
+  - 79e296c34ea6ebe932803313
+  main_draw:
+    draw_id: chronological_main
+    seed: null
+    shot_prefixes:
+      '0': []
+      '1':
+      - de62fe88f650680e9839668f
+      '3':
+      - de62fe88f650680e9839668f
+      - ffef293a09d43b5869b9a2bf
+      - c12ad43805b9aa17c7310678
+      '5':
+      - de62fe88f650680e9839668f
+      - ffef293a09d43b5869b9a2bf
+      - c12ad43805b9aa17c7310678
+      - eab3099ab92166849041dfa9
+      - 79e296c34ea6ebe932803313
+  sensitivity_draws:
+  - draw_id: random_seed_260901
+    seed: 260901
+    shot_prefixes:
+      '0': []
+      '1':
+      - de62fe88f650680e9839668f
+      '3':
+      - de62fe88f650680e9839668f
+      - 79e296c34ea6ebe932803313
+      - ffef293a09d43b5869b9a2bf
+      '5':
+      - de62fe88f650680e9839668f
+      - 79e296c34ea6ebe932803313
+      - ffef293a09d43b5869b9a2bf
+      - eab3099ab92166849041dfa9
+      - c12ad43805b9aa17c7310678
+  - draw_id: random_seed_260902
+    seed: 260902
+    shot_prefixes:
+      '0': []
+      '1':
+      - ffef293a09d43b5869b9a2bf
+      '3':
+      - ffef293a09d43b5869b9a2bf
+      - de62fe88f650680e9839668f
+      - eab3099ab92166849041dfa9
+      '5':
+      - ffef293a09d43b5869b9a2bf
+      - de62fe88f650680e9839668f
+      - eab3099ab92166849041dfa9
+      - 79e296c34ea6ebe932803313
+      - c12ad43805b9aa17c7310678
+  - draw_id: random_seed_260903
+    seed: 260903
+    shot_prefixes:
+      '0': []
+      '1':
+      - ffef293a09d43b5869b9a2bf
+      '3':
+      - ffef293a09d43b5869b9a2bf
+      - 79e296c34ea6ebe932803313
+      - de62fe88f650680e9839668f
+      '5':
+      - ffef293a09d43b5869b9a2bf
+      - 79e296c34ea6ebe932803313
+      - de62fe88f650680e9839668f
+      - eab3099ab92166849041dfa9
+      - c12ad43805b9aa17c7310678
+  - draw_id: random_seed_260904
+    seed: 260904
+    shot_prefixes:
+      '0': []
+      '1':
+      - de62fe88f650680e9839668f
+      '3':
+      - de62fe88f650680e9839668f
+      - ffef293a09d43b5869b9a2bf
+      - 79e296c34ea6ebe932803313
+      '5':
+      - de62fe88f650680e9839668f
+      - ffef293a09d43b5869b9a2bf
+      - 79e296c34ea6ebe932803313
+      - c12ad43805b9aa17c7310678
+      - eab3099ab92166849041dfa9
+  - draw_id: random_seed_260905
+    seed: 260905
+    shot_prefixes:
+      '0': []
+      '1':
+      - eab3099ab92166849041dfa9
+      '3':
+      - eab3099ab92166849041dfa9
+      - 79e296c34ea6ebe932803313
+      - ffef293a09d43b5869b9a2bf
+      '5':
+      - eab3099ab92166849041dfa9
+      - 79e296c34ea6ebe932803313
+      - ffef293a09d43b5869b9a2bf
+      - de62fe88f650680e9839668f
+      - c12ad43805b9aa17c7310678
+- scenario_id: AS4
+  collection_run_id: perfloc-additional-as4-2017111601
+  device_id: motorola_Nexus_6_google
+  sequence_id: AS4_2017111601_motorola_Nexus_6_google
+  candidate_interval_ids:
+  - dd8923cace0117993a1a89ee
+  - 275743cb9e924b73bb67ac12
+  - 0e95940165dc897c90af8bcd
+  - b113c4a71b76f50292ceb5ef
+  - 84aafc52d36a95fa2af85d1e
+  main_draw:
+    draw_id: chronological_main
+    seed: null
+    shot_prefixes:
+      '0': []
+      '1':
+      - dd8923cace0117993a1a89ee
+      '3':
+      - dd8923cace0117993a1a89ee
+      - 275743cb9e924b73bb67ac12
+      - 0e95940165dc897c90af8bcd
+      '5':
+      - dd8923cace0117993a1a89ee
+      - 275743cb9e924b73bb67ac12
+      - 0e95940165dc897c90af8bcd
+      - b113c4a71b76f50292ceb5ef
+      - 84aafc52d36a95fa2af85d1e
+  sensitivity_draws:
+  - draw_id: random_seed_260901
+    seed: 260901
+    shot_prefixes:
+      '0': []
+      '1':
+      - dd8923cace0117993a1a89ee
+      '3':
+      - dd8923cace0117993a1a89ee
+      - 84aafc52d36a95fa2af85d1e
+      - 275743cb9e924b73bb67ac12
+      '5':
+      - dd8923cace0117993a1a89ee
+      - 84aafc52d36a95fa2af85d1e
+      - 275743cb9e924b73bb67ac12
+      - b113c4a71b76f50292ceb5ef
+      - 0e95940165dc897c90af8bcd
+  - draw_id: random_seed_260902
+    seed: 260902
+    shot_prefixes:
+      '0': []
+      '1':
+      - 275743cb9e924b73bb67ac12
+      '3':
+      - 275743cb9e924b73bb67ac12
+      - dd8923cace0117993a1a89ee
+      - b113c4a71b76f50292ceb5ef
+      '5':
+      - 275743cb9e924b73bb67ac12
+      - dd8923cace0117993a1a89ee
+      - b113c4a71b76f50292ceb5ef
+      - 84aafc52d36a95fa2af85d1e
+      - 0e95940165dc897c90af8bcd
+  - draw_id: random_seed_260903
+    seed: 260903
+    shot_prefixes:
+      '0': []
+      '1':
+      - 275743cb9e924b73bb67ac12
+      '3':
+      - 275743cb9e924b73bb67ac12
+      - 84aafc52d36a95fa2af85d1e
+      - dd8923cace0117993a1a89ee
+      '5':
+      - 275743cb9e924b73bb67ac12
+      - 84aafc52d36a95fa2af85d1e
+      - dd8923cace0117993a1a89ee
+      - b113c4a71b76f50292ceb5ef
+      - 0e95940165dc897c90af8bcd
+  - draw_id: random_seed_260904
+    seed: 260904
+    shot_prefixes:
+      '0': []
+      '1':
+      - dd8923cace0117993a1a89ee
+      '3':
+      - dd8923cace0117993a1a89ee
+      - 275743cb9e924b73bb67ac12
+      - 84aafc52d36a95fa2af85d1e
+      '5':
+      - dd8923cace0117993a1a89ee
+      - 275743cb9e924b73bb67ac12
+      - 84aafc52d36a95fa2af85d1e
+      - 0e95940165dc897c90af8bcd
+      - b113c4a71b76f50292ceb5ef
+  - draw_id: random_seed_260905
+    seed: 260905
+    shot_prefixes:
+      '0': []
+      '1':
+      - b113c4a71b76f50292ceb5ef
+      '3':
+      - b113c4a71b76f50292ceb5ef
+      - 84aafc52d36a95fa2af85d1e
+      - 275743cb9e924b73bb67ac12
+      '5':
+      - b113c4a71b76f50292ceb5ef
+      - 84aafc52d36a95fa2af85d1e
+      - 275743cb9e924b73bb67ac12
+      - dd8923cace0117993a1a89ee
+      - 0e95940165dc897c90af8bcd
+- scenario_id: AS4
+  collection_run_id: perfloc-additional-as4-2017111601
+  device_id: samsung_SM_G920V_Verizon
+  sequence_id: AS4_2017111601_samsung_SM_G920V_Verizon
+  candidate_interval_ids:
+  - 24fb3dd5d72a118a9daac1ca
+  - 9f6ff023f0e1f4a3c8c045ab
+  - 02673770407b65496f152648
+  - 8aa1ca38d966182137eda970
+  - dee321d3d143ef71f4ef86c2
+  main_draw:
+    draw_id: chronological_main
+    seed: null
+    shot_prefixes:
+      '0': []
+      '1':
+      - 24fb3dd5d72a118a9daac1ca
+      '3':
+      - 24fb3dd5d72a118a9daac1ca
+      - 9f6ff023f0e1f4a3c8c045ab
+      - 02673770407b65496f152648
+      '5':
+      - 24fb3dd5d72a118a9daac1ca
+      - 9f6ff023f0e1f4a3c8c045ab
+      - 02673770407b65496f152648
+      - 8aa1ca38d966182137eda970
+      - dee321d3d143ef71f4ef86c2
+  sensitivity_draws:
+  - draw_id: random_seed_260901
+    seed: 260901
+    shot_prefixes:
+      '0': []
+      '1':
+      - 24fb3dd5d72a118a9daac1ca
+      '3':
+      - 24fb3dd5d72a118a9daac1ca
+      - dee321d3d143ef71f4ef86c2
+      - 9f6ff023f0e1f4a3c8c045ab
+      '5':
+      - 24fb3dd5d72a118a9daac1ca
+      - dee321d3d143ef71f4ef86c2
+      - 9f6ff023f0e1f4a3c8c045ab
+      - 8aa1ca38d966182137eda970
+      - 02673770407b65496f152648
+  - draw_id: random_seed_260902
+    seed: 260902
+    shot_prefixes:
+      '0': []
+      '1':
+      - 9f6ff023f0e1f4a3c8c045ab
+      '3':
+      - 9f6ff023f0e1f4a3c8c045ab
+      - 24fb3dd5d72a118a9daac1ca
+      - 8aa1ca38d966182137eda970
+      '5':
+      - 9f6ff023f0e1f4a3c8c045ab
+      - 24fb3dd5d72a118a9daac1ca
+      - 8aa1ca38d966182137eda970
+      - dee321d3d143ef71f4ef86c2
+      - 02673770407b65496f152648
+  - draw_id: random_seed_260903
+    seed: 260903
+    shot_prefixes:
+      '0': []
+      '1':
+      - 9f6ff023f0e1f4a3c8c045ab
+      '3':
+      - 9f6ff023f0e1f4a3c8c045ab
+      - dee321d3d143ef71f4ef86c2
+      - 24fb3dd5d72a118a9daac1ca
+      '5':
+      - 9f6ff023f0e1f4a3c8c045ab
+      - dee321d3d143ef71f4ef86c2
+      - 24fb3dd5d72a118a9daac1ca
+      - 8aa1ca38d966182137eda970
+      - 02673770407b65496f152648
+  - draw_id: random_seed_260904
+    seed: 260904
+    shot_prefixes:
+      '0': []
+      '1':
+      - 24fb3dd5d72a118a9daac1ca
+      '3':
+      - 24fb3dd5d72a118a9daac1ca
+      - 9f6ff023f0e1f4a3c8c045ab
+      - dee321d3d143ef71f4ef86c2
+      '5':
+      - 24fb3dd5d72a118a9daac1ca
+      - 9f6ff023f0e1f4a3c8c045ab
+      - dee321d3d143ef71f4ef86c2
+      - 02673770407b65496f152648
+      - 8aa1ca38d966182137eda970
+  - draw_id: random_seed_260905
+    seed: 260905
+    shot_prefixes:
+      '0': []
+      '1':
+      - 8aa1ca38d966182137eda970
+      '3':
+      - 8aa1ca38d966182137eda970
+      - dee321d3d143ef71f4ef86c2
+      - 9f6ff023f0e1f4a3c8c045ab
+      '5':
+      - 8aa1ca38d966182137eda970
+      - dee321d3d143ef71f4ef86c2
+      - 9f6ff023f0e1f4a3c8c045ab
+      - 24fb3dd5d72a118a9daac1ca
+      - 02673770407b65496f152648
+- scenario_id: AS5
+  collection_run_id: perfloc-additional-as5-2017111702
+  device_id: LGE_VS986_lge
+  sequence_id: AS5_2017111702_LGE_VS986_lge
+  candidate_interval_ids:
+  - 5127fbdf2b0804cf37340008
+  - b29ac8a5951b0d5dc404e39a
+  - ecfb9ac540ac578e4826e315
+  - 761783b6ad38db0feb813265
+  - 170317fe15998bb2f390d091
+  main_draw:
+    draw_id: chronological_main
+    seed: null
+    shot_prefixes:
+      '0': []
+      '1':
+      - 5127fbdf2b0804cf37340008
+      '3':
+      - 5127fbdf2b0804cf37340008
+      - b29ac8a5951b0d5dc404e39a
+      - ecfb9ac540ac578e4826e315
+      '5':
+      - 5127fbdf2b0804cf37340008
+      - b29ac8a5951b0d5dc404e39a
+      - ecfb9ac540ac578e4826e315
+      - 761783b6ad38db0feb813265
+      - 170317fe15998bb2f390d091
+  sensitivity_draws:
+  - draw_id: random_seed_260901
+    seed: 260901
+    shot_prefixes:
+      '0': []
+      '1':
+      - 5127fbdf2b0804cf37340008
+      '3':
+      - 5127fbdf2b0804cf37340008
+      - 170317fe15998bb2f390d091
+      - b29ac8a5951b0d5dc404e39a
+      '5':
+      - 5127fbdf2b0804cf37340008
+      - 170317fe15998bb2f390d091
+      - b29ac8a5951b0d5dc404e39a
+      - 761783b6ad38db0feb813265
+      - ecfb9ac540ac578e4826e315
+  - draw_id: random_seed_260902
+    seed: 260902
+    shot_prefixes:
+      '0': []
+      '1':
+      - b29ac8a5951b0d5dc404e39a
+      '3':
+      - b29ac8a5951b0d5dc404e39a
+      - 5127fbdf2b0804cf37340008
+      - 761783b6ad38db0feb813265
+      '5':
+      - b29ac8a5951b0d5dc404e39a
+      - 5127fbdf2b0804cf37340008
+      - 761783b6ad38db0feb813265
+      - 170317fe15998bb2f390d091
+      - ecfb9ac540ac578e4826e315
+  - draw_id: random_seed_260903
+    seed: 260903
+    shot_prefixes:
+      '0': []
+      '1':
+      - b29ac8a5951b0d5dc404e39a
+      '3':
+      - b29ac8a5951b0d5dc404e39a
+      - 170317fe15998bb2f390d091
+      - 5127fbdf2b0804cf37340008
+      '5':
+      - b29ac8a5951b0d5dc404e39a
+      - 170317fe15998bb2f390d091
+      - 5127fbdf2b0804cf37340008
+      - 761783b6ad38db0feb813265
+      - ecfb9ac540ac578e4826e315
+  - draw_id: random_seed_260904
+    seed: 260904
+    shot_prefixes:
+      '0': []
+      '1':
+      - 5127fbdf2b0804cf37340008
+      '3':
+      - 5127fbdf2b0804cf37340008
+      - b29ac8a5951b0d5dc404e39a
+      - 170317fe15998bb2f390d091
+      '5':
+      - 5127fbdf2b0804cf37340008
+      - b29ac8a5951b0d5dc404e39a
+      - 170317fe15998bb2f390d091
+      - ecfb9ac540ac578e4826e315
+      - 761783b6ad38db0feb813265
+  - draw_id: random_seed_260905
+    seed: 260905
+    shot_prefixes:
+      '0': []
+      '1':
+      - 761783b6ad38db0feb813265
+      '3':
+      - 761783b6ad38db0feb813265
+      - 170317fe15998bb2f390d091
+      - b29ac8a5951b0d5dc404e39a
+      '5':
+      - 761783b6ad38db0feb813265
+      - 170317fe15998bb2f390d091
+      - b29ac8a5951b0d5dc404e39a
+      - 5127fbdf2b0804cf37340008
+      - ecfb9ac540ac578e4826e315
+- scenario_id: AS5
+  collection_run_id: perfloc-additional-as5-2017111702
+  device_id: motorola_Nexus_6_google
+  sequence_id: AS5_2017111702_motorola_Nexus_6_google
+  candidate_interval_ids:
+  - 1718b163c99aea6b46eb30c9
+  - 33845dab841c7cdb00e4b3d0
+  - 60f6d3f594155c6242f99121
+  - 62e7ae3e6eaa619eae24c1f6
+  - 5ce02d81088b3c1b33c039c3
+  main_draw:
+    draw_id: chronological_main
+    seed: null
+    shot_prefixes:
+      '0': []
+      '1':
+      - 1718b163c99aea6b46eb30c9
+      '3':
+      - 1718b163c99aea6b46eb30c9
+      - 33845dab841c7cdb00e4b3d0
+      - 60f6d3f594155c6242f99121
+      '5':
+      - 1718b163c99aea6b46eb30c9
+      - 33845dab841c7cdb00e4b3d0
+      - 60f6d3f594155c6242f99121
+      - 62e7ae3e6eaa619eae24c1f6
+      - 5ce02d81088b3c1b33c039c3
+  sensitivity_draws:
+  - draw_id: random_seed_260901
+    seed: 260901
+    shot_prefixes:
+      '0': []
+      '1':
+      - 1718b163c99aea6b46eb30c9
+      '3':
+      - 1718b163c99aea6b46eb30c9
+      - 5ce02d81088b3c1b33c039c3
+      - 33845dab841c7cdb00e4b3d0
+      '5':
+      - 1718b163c99aea6b46eb30c9
+      - 5ce02d81088b3c1b33c039c3
+      - 33845dab841c7cdb00e4b3d0
+      - 62e7ae3e6eaa619eae24c1f6
+      - 60f6d3f594155c6242f99121
+  - draw_id: random_seed_260902
+    seed: 260902
+    shot_prefixes:
+      '0': []
+      '1':
+      - 33845dab841c7cdb00e4b3d0
+      '3':
+      - 33845dab841c7cdb00e4b3d0
+      - 1718b163c99aea6b46eb30c9
+      - 62e7ae3e6eaa619eae24c1f6
+      '5':
+      - 33845dab841c7cdb00e4b3d0
+      - 1718b163c99aea6b46eb30c9
+      - 62e7ae3e6eaa619eae24c1f6
+      - 5ce02d81088b3c1b33c039c3
+      - 60f6d3f594155c6242f99121
+  - draw_id: random_seed_260903
+    seed: 260903
+    shot_prefixes:
+      '0': []
+      '1':
+      - 33845dab841c7cdb00e4b3d0
+      '3':
+      - 33845dab841c7cdb00e4b3d0
+      - 5ce02d81088b3c1b33c039c3
+      - 1718b163c99aea6b46eb30c9
+      '5':
+      - 33845dab841c7cdb00e4b3d0
+      - 5ce02d81088b3c1b33c039c3
+      - 1718b163c99aea6b46eb30c9
+      - 62e7ae3e6eaa619eae24c1f6
+      - 60f6d3f594155c6242f99121
+  - draw_id: random_seed_260904
+    seed: 260904
+    shot_prefixes:
+      '0': []
+      '1':
+      - 1718b163c99aea6b46eb30c9
+      '3':
+      - 1718b163c99aea6b46eb30c9
+      - 33845dab841c7cdb00e4b3d0
+      - 5ce02d81088b3c1b33c039c3
+      '5':
+      - 1718b163c99aea6b46eb30c9
+      - 33845dab841c7cdb00e4b3d0
+      - 5ce02d81088b3c1b33c039c3
+      - 60f6d3f594155c6242f99121
+      - 62e7ae3e6eaa619eae24c1f6
+  - draw_id: random_seed_260905
+    seed: 260905
+    shot_prefixes:
+      '0': []
+      '1':
+      - 62e7ae3e6eaa619eae24c1f6
+      '3':
+      - 62e7ae3e6eaa619eae24c1f6
+      - 5ce02d81088b3c1b33c039c3
+      - 33845dab841c7cdb00e4b3d0
+      '5':
+      - 62e7ae3e6eaa619eae24c1f6
+      - 5ce02d81088b3c1b33c039c3
+      - 33845dab841c7cdb00e4b3d0
+      - 1718b163c99aea6b46eb30c9
+      - 60f6d3f594155c6242f99121
+- scenario_id: AS5
+  collection_run_id: perfloc-additional-as5-2017111702
+  device_id: samsung_SM_G920V_Verizon
+  sequence_id: AS5_2017111702_samsung_SM_G920V_Verizon
+  candidate_interval_ids:
+  - 7a83a989b306a7aabec67f52
+  - e0718d563b9e00e0b3d49872
+  - 5a37eb8efcc43e98ae2e95ee
+  - dcbfb2b240f65dc08b691603
+  - 9ad5f98b5551406b97cdf8a6
+  main_draw:
+    draw_id: chronological_main
+    seed: null
+    shot_prefixes:
+      '0': []
+      '1':
+      - 7a83a989b306a7aabec67f52
+      '3':
+      - 7a83a989b306a7aabec67f52
+      - e0718d563b9e00e0b3d49872
+      - 5a37eb8efcc43e98ae2e95ee
+      '5':
+      - 7a83a989b306a7aabec67f52
+      - e0718d563b9e00e0b3d49872
+      - 5a37eb8efcc43e98ae2e95ee
+      - dcbfb2b240f65dc08b691603
+      - 9ad5f98b5551406b97cdf8a6
+  sensitivity_draws:
+  - draw_id: random_seed_260901
+    seed: 260901
+    shot_prefixes:
+      '0': []
+      '1':
+      - 7a83a989b306a7aabec67f52
+      '3':
+      - 7a83a989b306a7aabec67f52
+      - 9ad5f98b5551406b97cdf8a6
+      - e0718d563b9e00e0b3d49872
+      '5':
+      - 7a83a989b306a7aabec67f52
+      - 9ad5f98b5551406b97cdf8a6
+      - e0718d563b9e00e0b3d49872
+      - dcbfb2b240f65dc08b691603
+      - 5a37eb8efcc43e98ae2e95ee
+  - draw_id: random_seed_260902
+    seed: 260902
+    shot_prefixes:
+      '0': []
+      '1':
+      - e0718d563b9e00e0b3d49872
+      '3':
+      - e0718d563b9e00e0b3d49872
+      - 7a83a989b306a7aabec67f52
+      - dcbfb2b240f65dc08b691603
+      '5':
+      - e0718d563b9e00e0b3d49872
+      - 7a83a989b306a7aabec67f52
+      - dcbfb2b240f65dc08b691603
+      - 9ad5f98b5551406b97cdf8a6
+      - 5a37eb8efcc43e98ae2e95ee
+  - draw_id: random_seed_260903
+    seed: 260903
+    shot_prefixes:
+      '0': []
+      '1':
+      - e0718d563b9e00e0b3d49872
+      '3':
+      - e0718d563b9e00e0b3d49872
+      - 9ad5f98b5551406b97cdf8a6
+      - 7a83a989b306a7aabec67f52
+      '5':
+      - e0718d563b9e00e0b3d49872
+      - 9ad5f98b5551406b97cdf8a6
+      - 7a83a989b306a7aabec67f52
+      - dcbfb2b240f65dc08b691603
+      - 5a37eb8efcc43e98ae2e95ee
+  - draw_id: random_seed_260904
+    seed: 260904
+    shot_prefixes:
+      '0': []
+      '1':
+      - 7a83a989b306a7aabec67f52
+      '3':
+      - 7a83a989b306a7aabec67f52
+      - e0718d563b9e00e0b3d49872
+      - 9ad5f98b5551406b97cdf8a6
+      '5':
+      - 7a83a989b306a7aabec67f52
+      - e0718d563b9e00e0b3d49872
+      - 9ad5f98b5551406b97cdf8a6
+      - 5a37eb8efcc43e98ae2e95ee
+      - dcbfb2b240f65dc08b691603
+  - draw_id: random_seed_260905
+    seed: 260905
+    shot_prefixes:
+      '0': []
+      '1':
+      - dcbfb2b240f65dc08b691603
+      '3':
+      - dcbfb2b240f65dc08b691603
+      - 9ad5f98b5551406b97cdf8a6
+      - e0718d563b9e00e0b3d49872
+      '5':
+      - dcbfb2b240f65dc08b691603
+      - 9ad5f98b5551406b97cdf8a6
+      - e0718d563b9e00e0b3d49872
+      - 7a83a989b306a7aabec67f52
+      - 5a37eb8efcc43e98ae2e95ee
+- scenario_id: AS5
+  collection_run_id: perfloc-additional-as5-2017111703
+  device_id: Google_Pixel_XL_google
+  sequence_id: AS5_2017111703_Google_Pixel_XL_google
+  candidate_interval_ids:
+  - 077354d477d6737231c17108
+  - 541c2f5f2974b142e81fa654
+  - 596b39b3788de2bbfd6577bf
+  - f4a5301105540213fed4a077
+  - c8ac417fb091f53e9fab54d3
+  main_draw:
+    draw_id: chronological_main
+    seed: null
+    shot_prefixes:
+      '0': []
+      '1':
+      - 077354d477d6737231c17108
+      '3':
+      - 077354d477d6737231c17108
+      - 541c2f5f2974b142e81fa654
+      - 596b39b3788de2bbfd6577bf
+      '5':
+      - 077354d477d6737231c17108
+      - 541c2f5f2974b142e81fa654
+      - 596b39b3788de2bbfd6577bf
+      - f4a5301105540213fed4a077
+      - c8ac417fb091f53e9fab54d3
+  sensitivity_draws:
+  - draw_id: random_seed_260901
+    seed: 260901
+    shot_prefixes:
+      '0': []
+      '1':
+      - 077354d477d6737231c17108
+      '3':
+      - 077354d477d6737231c17108
+      - c8ac417fb091f53e9fab54d3
+      - 541c2f5f2974b142e81fa654
+      '5':
+      - 077354d477d6737231c17108
+      - c8ac417fb091f53e9fab54d3
+      - 541c2f5f2974b142e81fa654
+      - f4a5301105540213fed4a077
+      - 596b39b3788de2bbfd6577bf
+  - draw_id: random_seed_260902
+    seed: 260902
+    shot_prefixes:
+      '0': []
+      '1':
+      - 541c2f5f2974b142e81fa654
+      '3':
+      - 541c2f5f2974b142e81fa654
+      - 077354d477d6737231c17108
+      - f4a5301105540213fed4a077
+      '5':
+      - 541c2f5f2974b142e81fa654
+      - 077354d477d6737231c17108
+      - f4a5301105540213fed4a077
+      - c8ac417fb091f53e9fab54d3
+      - 596b39b3788de2bbfd6577bf
+  - draw_id: random_seed_260903
+    seed: 260903
+    shot_prefixes:
+      '0': []
+      '1':
+      - 541c2f5f2974b142e81fa654
+      '3':
+      - 541c2f5f2974b142e81fa654
+      - c8ac417fb091f53e9fab54d3
+      - 077354d477d6737231c17108
+      '5':
+      - 541c2f5f2974b142e81fa654
+      - c8ac417fb091f53e9fab54d3
+      - 077354d477d6737231c17108
+      - f4a5301105540213fed4a077
+      - 596b39b3788de2bbfd6577bf
+  - draw_id: random_seed_260904
+    seed: 260904
+    shot_prefixes:
+      '0': []
+      '1':
+      - 077354d477d6737231c17108
+      '3':
+      - 077354d477d6737231c17108
+      - 541c2f5f2974b142e81fa654
+      - c8ac417fb091f53e9fab54d3
+      '5':
+      - 077354d477d6737231c17108
+      - 541c2f5f2974b142e81fa654
+      - c8ac417fb091f53e9fab54d3
+      - 596b39b3788de2bbfd6577bf
+      - f4a5301105540213fed4a077
+  - draw_id: random_seed_260905
+    seed: 260905
+    shot_prefixes:
+      '0': []
+      '1':
+      - f4a5301105540213fed4a077
+      '3':
+      - f4a5301105540213fed4a077
+      - c8ac417fb091f53e9fab54d3
+      - 541c2f5f2974b142e81fa654
+      '5':
+      - f4a5301105540213fed4a077
+      - c8ac417fb091f53e9fab54d3
+      - 541c2f5f2974b142e81fa654
+      - 077354d477d6737231c17108
+      - 596b39b3788de2bbfd6577bf

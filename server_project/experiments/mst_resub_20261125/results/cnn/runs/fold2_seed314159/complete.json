@@ -1,0 +1,39 @@
+{
+  "fold": 2,
+  "seed": 314159,
+  "epoch": 32,
+  "val_macro16_m": 0.41901029419609676,
+  "best": 0.3947844911008764,
+  "elapsed_s": 97.27419990999624,
+  "bad_epochs": 20,
+  "best_epoch": 12,
+  "checkpoint_sha256": "51b6eaac13d689418e83aa924077820f4375f5a2b75f293cf053a61c4a66a06d",
+  "parameter_count": 144353,
+  "train_windows": 8079,
+  "validation_windows": 636,
+  "train_groups": [
+    "advio-01",
+    "advio-04",
+    "advio-05",
+    "advio-06",
+    "advio-09",
+    "advio-10",
+    "advio-14",
+    "advio-15",
+    "advio-17",
+    "advio-19",
+    "advio-20",
+    "advio-22",
+    "advio-23"
+  ],
+  "validation_groups": [
+    "advio-03",
+    "advio-08",
+    "advio-11",
+    "advio-16",
+    "advio-18"
+  ],
+  "outer_test_used_for_training": false,
+  "selection": "inner-validation native 16-s sequence-macro RMSE",
+  "architecture": "archived CNN-BiLSTM plus 34 normalized PPN features on the first regression layer"
+}

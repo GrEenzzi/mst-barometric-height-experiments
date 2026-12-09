@@ -1,0 +1,397 @@
+schema_version: 1
+status: frozen_phase5
+advio_to_perfloc_zero_shot:
+- fold_id: advio_outer_0
+  source_normalizer_id: advio_outer_0
+  source_train_sequences:
+  - advio-02
+  - advio-03
+  - advio-07
+  - advio-08
+  - advio-09
+  - advio-10
+  - advio-11
+  - advio-12
+  - advio-13
+  - advio-16
+  - advio-17
+  - advio-18
+  - advio-19
+  - advio-21
+  - advio-23
+  source_validation_sequences:
+  - advio-04
+  - advio-06
+  - advio-14
+  - advio-20
+  unused_source_test_sequences:
+  - advio-01
+  - advio-05
+  - advio-15
+  - advio-22
+  zero_shot_test_collection_runs: &id001
+  - perfloc-additional-as4-2017101603
+  - perfloc-additional-as4-2017111601
+  - perfloc-additional-as5-2017111702
+  - perfloc-additional-as5-2017111703
+  normalizer_fit_domain: ADVIO_source_train_only
+  target_normalizer_fit: false
+  target_first_pressure_local_reference_allowed: true
+- fold_id: advio_outer_1
+  source_normalizer_id: advio_outer_1
+  source_train_sequences:
+  - advio-01
+  - advio-03
+  - advio-05
+  - advio-08
+  - advio-09
+  - advio-10
+  - advio-11
+  - advio-15
+  - advio-16
+  - advio-17
+  - advio-18
+  - advio-19
+  - advio-22
+  - advio-23
+  source_validation_sequences:
+  - advio-02
+  - advio-07
+  - advio-12
+  - advio-13
+  - advio-21
+  unused_source_test_sequences:
+  - advio-04
+  - advio-06
+  - advio-14
+  - advio-20
+  zero_shot_test_collection_runs: *id001
+  normalizer_fit_domain: ADVIO_source_train_only
+  target_normalizer_fit: false
+  target_first_pressure_local_reference_allowed: true
+- fold_id: advio_outer_2
+  source_normalizer_id: advio_outer_2
+  source_train_sequences:
+  - advio-01
+  - advio-04
+  - advio-05
+  - advio-06
+  - advio-09
+  - advio-10
+  - advio-14
+  - advio-15
+  - advio-17
+  - advio-19
+  - advio-20
+  - advio-22
+  - advio-23
+  source_validation_sequences:
+  - advio-03
+  - advio-08
+  - advio-11
+  - advio-16
+  - advio-18
+  unused_source_test_sequences:
+  - advio-02
+  - advio-07
+  - advio-12
+  - advio-13
+  - advio-21
+  zero_shot_test_collection_runs: *id001
+  normalizer_fit_domain: ADVIO_source_train_only
+  target_normalizer_fit: false
+  target_first_pressure_local_reference_allowed: true
+- fold_id: advio_outer_3
+  source_normalizer_id: advio_outer_3
+  source_train_sequences:
+  - advio-01
+  - advio-02
+  - advio-04
+  - advio-05
+  - advio-06
+  - advio-07
+  - advio-12
+  - advio-13
+  - advio-14
+  - advio-15
+  - advio-20
+  - advio-21
+  - advio-22
+  source_validation_sequences:
+  - advio-09
+  - advio-10
+  - advio-17
+  - advio-19
+  - advio-23
+  unused_source_test_sequences:
+  - advio-03
+  - advio-08
+  - advio-11
+  - advio-16
+  - advio-18
+  zero_shot_test_collection_runs: *id001
+  normalizer_fit_domain: ADVIO_source_train_only
+  target_normalizer_fit: false
+  target_first_pressure_local_reference_allowed: true
+- fold_id: advio_outer_4
+  source_normalizer_id: advio_outer_4
+  source_train_sequences:
+  - advio-02
+  - advio-03
+  - advio-04
+  - advio-06
+  - advio-07
+  - advio-08
+  - advio-11
+  - advio-12
+  - advio-13
+  - advio-14
+  - advio-16
+  - advio-18
+  - advio-20
+  - advio-21
+  source_validation_sequences:
+  - advio-01
+  - advio-05
+  - advio-15
+  - advio-22
+  unused_source_test_sequences:
+  - advio-09
+  - advio-10
+  - advio-17
+  - advio-19
+  - advio-23
+  zero_shot_test_collection_runs: *id001
+  normalizer_fit_domain: ADVIO_source_train_only
+  target_normalizer_fit: false
+  target_first_pressure_local_reference_allowed: true
+perfloc_to_advio_zero_shot:
+  source_rotations:
+  - source_normalizer_id: perfloc_cross_val_perfloc-additional-as4-2017101603
+    source_validation_run: perfloc-additional-as4-2017101603
+    source_train_runs:
+    - perfloc-additional-as4-2017111601
+    - perfloc-additional-as5-2017111702
+    - perfloc-additional-as5-2017111703
+    zero_shot_target: all_ADVIO_outer_test_folds
+    target_normalizer_fit: false
+    target_first_pressure_local_reference_allowed: true
+  - source_normalizer_id: perfloc_cross_val_perfloc-additional-as4-2017111601
+    source_validation_run: perfloc-additional-as4-2017111601
+    source_train_runs:
+    - perfloc-additional-as4-2017101603
+    - perfloc-additional-as5-2017111702
+    - perfloc-additional-as5-2017111703
+    zero_shot_target: all_ADVIO_outer_test_folds
+    target_normalizer_fit: false
+    target_first_pressure_local_reference_allowed: true
+  - source_normalizer_id: perfloc_cross_val_perfloc-additional-as5-2017111702
+    source_validation_run: perfloc-additional-as5-2017111702
+    source_train_runs:
+    - perfloc-additional-as4-2017101603
+    - perfloc-additional-as4-2017111601
+    - perfloc-additional-as5-2017111703
+    zero_shot_target: all_ADVIO_outer_test_folds
+    target_normalizer_fit: false
+    target_first_pressure_local_reference_allowed: true
+  - source_normalizer_id: perfloc_cross_val_perfloc-additional-as5-2017111703
+    source_validation_run: perfloc-additional-as5-2017111703
+    source_train_runs:
+    - perfloc-additional-as4-2017101603
+    - perfloc-additional-as4-2017111601
+    - perfloc-additional-as5-2017111702
+    zero_shot_target: all_ADVIO_outer_test_folds
+    target_normalizer_fit: false
+    target_first_pressure_local_reference_allowed: true
+  target_advio_folds:
+  - advio_outer_0
+  - advio_outer_1
+  - advio_outer_2
+  - advio_outer_3
+  - advio_outer_4
+  evaluation_grid_size: 20
+joint_dense_sparse:
+  mapping_rule: Cartesian product of 5 ADVIO outer folds and 4 PerfLoc run folds
+  fold_count: 20
+  folds:
+  - joint_fold_id: advio_outer_0__perfloc_test_perfloc-additional-as4-2017101603
+    advio_fold_id: advio_outer_0
+    perfloc_fold_id: perfloc_test_perfloc-additional-as4-2017101603
+    train_groups_are_union_of_component_train_roles: true
+    validation_groups_are_union_of_component_validation_roles: true
+    test_groups_are_union_of_component_test_roles: true
+    dataset_specific_labels:
+      ADVIO: dense_fixed_physics_event_residual
+      PerfLoc: sparse_anchor_residual_sum_only
+  - joint_fold_id: advio_outer_0__perfloc_test_perfloc-additional-as4-2017111601
+    advio_fold_id: advio_outer_0
+    perfloc_fold_id: perfloc_test_perfloc-additional-as4-2017111601
+    train_groups_are_union_of_component_train_roles: true
+    validation_groups_are_union_of_component_validation_roles: true
+    test_groups_are_union_of_component_test_roles: true
+    dataset_specific_labels:
+      ADVIO: dense_fixed_physics_event_residual
+      PerfLoc: sparse_anchor_residual_sum_only
+  - joint_fold_id: advio_outer_0__perfloc_test_perfloc-additional-as5-2017111702
+    advio_fold_id: advio_outer_0
+    perfloc_fold_id: perfloc_test_perfloc-additional-as5-2017111702
+    train_groups_are_union_of_component_train_roles: true
+    validation_groups_are_union_of_component_validation_roles: true
+    test_groups_are_union_of_component_test_roles: true
+    dataset_specific_labels:
+      ADVIO: dense_fixed_physics_event_residual
+      PerfLoc: sparse_anchor_residual_sum_only
+  - joint_fold_id: advio_outer_0__perfloc_test_perfloc-additional-as5-2017111703
+    advio_fold_id: advio_outer_0
+    perfloc_fold_id: perfloc_test_perfloc-additional-as5-2017111703
+    train_groups_are_union_of_component_train_roles: true
+    validation_groups_are_union_of_component_validation_roles: true
+    test_groups_are_union_of_component_test_roles: true
+    dataset_specific_labels:
+      ADVIO: dense_fixed_physics_event_residual
+      PerfLoc: sparse_anchor_residual_sum_only
+  - joint_fold_id: advio_outer_1__perfloc_test_perfloc-additional-as4-2017101603
+    advio_fold_id: advio_outer_1
+    perfloc_fold_id: perfloc_test_perfloc-additional-as4-2017101603
+    train_groups_are_union_of_component_train_roles: true
+    validation_groups_are_union_of_component_validation_roles: true
+    test_groups_are_union_of_component_test_roles: true
+    dataset_specific_labels:
+      ADVIO: dense_fixed_physics_event_residual
+      PerfLoc: sparse_anchor_residual_sum_only
+  - joint_fold_id: advio_outer_1__perfloc_test_perfloc-additional-as4-2017111601
+    advio_fold_id: advio_outer_1
+    perfloc_fold_id: perfloc_test_perfloc-additional-as4-2017111601
+    train_groups_are_union_of_component_train_roles: true
+    validation_groups_are_union_of_component_validation_roles: true
+    test_groups_are_union_of_component_test_roles: true
+    dataset_specific_labels:
+      ADVIO: dense_fixed_physics_event_residual
+      PerfLoc: sparse_anchor_residual_sum_only
+  - joint_fold_id: advio_outer_1__perfloc_test_perfloc-additional-as5-2017111702
+    advio_fold_id: advio_outer_1
+    perfloc_fold_id: perfloc_test_perfloc-additional-as5-2017111702
+    train_groups_are_union_of_component_train_roles: true
+    validation_groups_are_union_of_component_validation_roles: true
+    test_groups_are_union_of_component_test_roles: true
+    dataset_specific_labels:
+      ADVIO: dense_fixed_physics_event_residual
+      PerfLoc: sparse_anchor_residual_sum_only
+  - joint_fold_id: advio_outer_1__perfloc_test_perfloc-additional-as5-2017111703
+    advio_fold_id: advio_outer_1
+    perfloc_fold_id: perfloc_test_perfloc-additional-as5-2017111703
+    train_groups_are_union_of_component_train_roles: true
+    validation_groups_are_union_of_component_validation_roles: true
+    test_groups_are_union_of_component_test_roles: true
+    dataset_specific_labels:
+      ADVIO: dense_fixed_physics_event_residual
+      PerfLoc: sparse_anchor_residual_sum_only
+  - joint_fold_id: advio_outer_2__perfloc_test_perfloc-additional-as4-2017101603
+    advio_fold_id: advio_outer_2
+    perfloc_fold_id: perfloc_test_perfloc-additional-as4-2017101603
+    train_groups_are_union_of_component_train_roles: true
+    validation_groups_are_union_of_component_validation_roles: true
+    test_groups_are_union_of_component_test_roles: true
+    dataset_specific_labels:
+      ADVIO: dense_fixed_physics_event_residual
+      PerfLoc: sparse_anchor_residual_sum_only
+  - joint_fold_id: advio_outer_2__perfloc_test_perfloc-additional-as4-2017111601
+    advio_fold_id: advio_outer_2
+    perfloc_fold_id: perfloc_test_perfloc-additional-as4-2017111601
+    train_groups_are_union_of_component_train_roles: true
+    validation_groups_are_union_of_component_validation_roles: true
+    test_groups_are_union_of_component_test_roles: true
+    dataset_specific_labels:
+      ADVIO: dense_fixed_physics_event_residual
+      PerfLoc: sparse_anchor_residual_sum_only
+  - joint_fold_id: advio_outer_2__perfloc_test_perfloc-additional-as5-2017111702
+    advio_fold_id: advio_outer_2
+    perfloc_fold_id: perfloc_test_perfloc-additional-as5-2017111702
+    train_groups_are_union_of_component_train_roles: true
+    validation_groups_are_union_of_component_validation_roles: true
+    test_groups_are_union_of_component_test_roles: true
+    dataset_specific_labels:
+      ADVIO: dense_fixed_physics_event_residual
+      PerfLoc: sparse_anchor_residual_sum_only
+  - joint_fold_id: advio_outer_2__perfloc_test_perfloc-additional-as5-2017111703
+    advio_fold_id: advio_outer_2
+    perfloc_fold_id: perfloc_test_perfloc-additional-as5-2017111703
+    train_groups_are_union_of_component_train_roles: true
+    validation_groups_are_union_of_component_validation_roles: true
+    test_groups_are_union_of_component_test_roles: true
+    dataset_specific_labels:
+      ADVIO: dense_fixed_physics_event_residual
+      PerfLoc: sparse_anchor_residual_sum_only
+  - joint_fold_id: advio_outer_3__perfloc_test_perfloc-additional-as4-2017101603
+    advio_fold_id: advio_outer_3
+    perfloc_fold_id: perfloc_test_perfloc-additional-as4-2017101603
+    train_groups_are_union_of_component_train_roles: true
+    validation_groups_are_union_of_component_validation_roles: true
+    test_groups_are_union_of_component_test_roles: true
+    dataset_specific_labels:
+      ADVIO: dense_fixed_physics_event_residual
+      PerfLoc: sparse_anchor_residual_sum_only
+  - joint_fold_id: advio_outer_3__perfloc_test_perfloc-additional-as4-2017111601
+    advio_fold_id: advio_outer_3
+    perfloc_fold_id: perfloc_test_perfloc-additional-as4-2017111601
+    train_groups_are_union_of_component_train_roles: true
+    validation_groups_are_union_of_component_validation_roles: true
+    test_groups_are_union_of_component_test_roles: true
+    dataset_specific_labels:
+      ADVIO: dense_fixed_physics_event_residual
+      PerfLoc: sparse_anchor_residual_sum_only
+  - joint_fold_id: advio_outer_3__perfloc_test_perfloc-additional-as5-2017111702
+    advio_fold_id: advio_outer_3
+    perfloc_fold_id: perfloc_test_perfloc-additional-as5-2017111702
+    train_groups_are_union_of_component_train_roles: true
+    validation_groups_are_union_of_component_validation_roles: true
+    test_groups_are_union_of_component_test_roles: true
+    dataset_specific_labels:
+      ADVIO: dense_fixed_physics_event_residual
+      PerfLoc: sparse_anchor_residual_sum_only
+  - joint_fold_id: advio_outer_3__perfloc_test_perfloc-additional-as5-2017111703
+    advio_fold_id: advio_outer_3
+    perfloc_fold_id: perfloc_test_perfloc-additional-as5-2017111703
+    train_groups_are_union_of_component_train_roles: true
+    validation_groups_are_union_of_component_validation_roles: true
+    test_groups_are_union_of_component_test_roles: true
+    dataset_specific_labels:
+      ADVIO: dense_fixed_physics_event_residual
+      PerfLoc: sparse_anchor_residual_sum_only
+  - joint_fold_id: advio_outer_4__perfloc_test_perfloc-additional-as4-2017101603
+    advio_fold_id: advio_outer_4
+    perfloc_fold_id: perfloc_test_perfloc-additional-as4-2017101603
+    train_groups_are_union_of_component_train_roles: true
+    validation_groups_are_union_of_component_validation_roles: true
+    test_groups_are_union_of_component_test_roles: true
+    dataset_specific_labels:
+      ADVIO: dense_fixed_physics_event_residual
+      PerfLoc: sparse_anchor_residual_sum_only
+  - joint_fold_id: advio_outer_4__perfloc_test_perfloc-additional-as4-2017111601
+    advio_fold_id: advio_outer_4
+    perfloc_fold_id: perfloc_test_perfloc-additional-as4-2017111601
+    train_groups_are_union_of_component_train_roles: true
+    validation_groups_are_union_of_component_validation_roles: true
+    test_groups_are_union_of_component_test_roles: true
+    dataset_specific_labels:
+      ADVIO: dense_fixed_physics_event_residual
+      PerfLoc: sparse_anchor_residual_sum_only
+  - joint_fold_id: advio_outer_4__perfloc_test_perfloc-additional-as5-2017111702
+    advio_fold_id: advio_outer_4
+    perfloc_fold_id: perfloc_test_perfloc-additional-as5-2017111702
+    train_groups_are_union_of_component_train_roles: true
+    validation_groups_are_union_of_component_validation_roles: true
+    test_groups_are_union_of_component_test_roles: true
+    dataset_specific_labels:
+      ADVIO: dense_fixed_physics_event_residual
+      PerfLoc: sparse_anchor_residual_sum_only
+  - joint_fold_id: advio_outer_4__perfloc_test_perfloc-additional-as5-2017111703
+    advio_fold_id: advio_outer_4
+    perfloc_fold_id: perfloc_test_perfloc-additional-as5-2017111703
+    train_groups_are_union_of_component_train_roles: true
+    validation_groups_are_union_of_component_validation_roles: true
+    test_groups_are_union_of_component_test_roles: true
+    dataset_specific_labels:
+      ADVIO: dense_fixed_physics_event_residual
+      PerfLoc: sparse_anchor_residual_sum_only
+shared_network_target: fixed_physics_residual_not_dataset_calibrated_residual

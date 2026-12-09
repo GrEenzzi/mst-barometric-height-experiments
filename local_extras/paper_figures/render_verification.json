@@ -1,0 +1,55 @@
+{
+  "render_comparison": "Poppler pdftoppm, 144 DPI default PPM, byte-for-byte equality of original and rebuilt rasters",
+  "tested_plot_environment": {
+    "python": "3.13.5",
+    "matplotlib": "3.11.1",
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "tikz_engine": "XeLaTeX"
+  },
+  "additional": "The manuscript Figure 1 PDF names Matplotlib 3.11.2. A separate rebuild with this version also had the same PPM SHA-256. Dates, PDF IDs and compression can change PDF hashes on rebuilding.",
+  "figures": [
+    {
+      "pdf": "fig02a_initial_rate_heatmap.pdf",
+      "original_pdf_sha256": "e9f8b2989b304d193299bd5174f51eead2e77cce98608ae0a64424df27e3548a",
+      "width_px": 1048,
+      "height_px": 389,
+      "sha256_of_matching_ppm": "b41d22a06c674b11f2d0fd1017ad2cb8939bf1ddc566b57aea20514f64407966"
+    },
+    {
+      "pdf": "fig02b_matched_ablation.pdf",
+      "original_pdf_sha256": "407c1622685ba845fcd514bf8f86b2aca26ed23f5ac524819016df4b8101de43",
+      "width_px": 1035,
+      "height_px": 373,
+      "sha256_of_matching_ppm": "2c77e08ac6bfb0da9f6fd0ceeb11bb44fe5bf00a43b28618f7bc807408ba268d"
+    },
+    {
+      "pdf": "fig03_local_horizons.pdf",
+      "original_pdf_sha256": "8e2a3ab92fc8742e82d4389197f13e6da2d8e6860537afb6647de48309eebe9f",
+      "width_px": 686,
+      "height_px": 429,
+      "sha256_of_matching_ppm": "2f77fbf0ff24cd3b202d855531afd6eaaf7cc1ce15d65b9afaf87635788a8f4f"
+    },
+    {
+      "pdf": "fig04_sampling_view_stability.pdf",
+      "original_pdf_sha256": "6ca6dc2553f6ed2b557ab3b6cbe9f732d771eb641c86e90a1c5e720216b9bb2d",
+      "width_px": 593,
+      "height_px": 267,
+      "sha256_of_matching_ppm": "2b9efbd8ac9ba9e20c0529d701519b23f6ebab8e83c6141ffa25592dcba8ab33"
+    },
+    {
+      "pdf": "fig05_sequence_pairs.pdf",
+      "original_pdf_sha256": "569d0045cb8851287a07b3012facb120bd800cf573a13ba3751fac6533fac904",
+      "width_px": 1519,
+      "height_px": 713,
+      "sha256_of_matching_ppm": "e1f4cc2bb921612203e32bf07656309ab07f25b0d84dfe064ea6ac124c751ee2"
+    },
+    {
+      "pdf": "figure1_ppn_affine_overview.pdf",
+      "original_pdf_sha256": "0d878bd784a5224faf82d93f69cf8414c5f0312918ea8fb109c113a9c8f84a16",
+      "width_px": 1061,
+      "height_px": 670,
+      "sha256_of_matching_ppm": "0e9cb73088264b40362c7a2cf93710dc7da1cddf08bf2720ad10265f37a31beb"
+    }
+  ]
+}

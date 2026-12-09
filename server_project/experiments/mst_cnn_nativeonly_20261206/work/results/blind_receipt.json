@@ -1,0 +1,9 @@
+{
+  "archived_comparison_read_before_prediction": false,
+  "blind_sha256": "f26c82bbcfa8530ed61a39331da0866d19e9e7d76db8f5082ee623c6d576a1ac",
+  "device": "cuda",
+  "freeze_sha256": "47fe76278f395a59a63d9cc1d270227f405a75c7461ad392860c8af10a790466",
+  "n_rows": 9771,
+  "outer_labels_read_before_prediction": false,
+  "torch_version": "2.5.1+cu124"
+}

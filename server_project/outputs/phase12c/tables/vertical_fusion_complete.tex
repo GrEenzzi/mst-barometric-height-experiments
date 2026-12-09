@@ -1,0 +1,17 @@
+\begin{tabular}{lrrrr}
+\toprule
+Method & Seeds & Vertical ATE (m) & Better/VIO & $\Delta$ vs. physics (m) \\
+\midrule
+VIO only & -- & 1.1567 & -- & +0.3805 \\
+Fixed physics/static & -- & 0.7763 & 18/22 & +0.0000 \\
+Direct baseline/static & 3 & 0.8455 $\pm$ 0.0575 & 14/22 & +0.0692 \\
+Direct-Unbounded/static & 3 & 0.8455 $\pm$ 0.0575 & 14/22 & +0.0692 \\
+Direct-Bounded/static & 3 & 0.8784 $\pm$ 0.0602 & 13/22 & +0.1021 \\
+Rate-Unbounded/static & 3 & 0.8621 $\pm$ 0.0563 & 14/22 & +0.0792 \\
+Rate-Bounded/static & 3 & 0.8767 $\pm$ 0.0592 & 13/22 & +0.1005 \\
+Full TCN+GRU/static & 3 & 0.8494 $\pm$ 0.0776 & 15/22 & +0.0732 \\
+Full/dynamic & 3 & 0.8945 $\pm$ 0.0991 & 14/22 & +0.1202 \\
+Full/shuffled & 3 & 0.8898 $\pm$ 0.1043 & 14/22 & +0.1135 \\
+Full/constant & 3 & 0.8468 $\pm$ 0.0887 & 15/22 & +0.0705 \\
+\bottomrule
+\end{tabular}

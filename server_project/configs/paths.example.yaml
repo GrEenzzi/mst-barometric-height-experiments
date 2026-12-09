@@ -1,0 +1,20 @@
+# Copy this file to configs/paths.yaml and edit the ignored copy.
+# Raw roots are inputs and must be treated as read-only by every command.
+advio_root: /path/to/read_only_datasets/ADVIO
+perfloc_root: /path/to/read_only_datasets/PerfLoc
+ipin2025_root: /path/to/read_only_datasets/IPIN2025_Track3/raw
+advio_annotations_file: /path/to/read_only_annotations/ADVIO/annotations.csv
+
+# Derived artifacts may use project storage or a separate persistent volume.
+interim_root: /path/to/project_storage/interim
+processed_root: /path/to/project_storage/processed
+annotations_root: /path/to/project_storage/annotations
+output_root: /path/to/project_storage/outputs
+
+access_policy:
+  raw_roots: read_only
+  derived_roots: write_allowed
+  never_copy_raw_into_git: true
+  never_download_large_data_automatically: true
+
+schema_version: 1

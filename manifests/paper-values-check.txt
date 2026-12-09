@@ -1,0 +1,12 @@
+PASS  Fig 2b, factorial rate-minus-direct contrasts
+PASS  Figs 3-4, native sequence means and original ensemble stability
+PASS  Table 5, standard native fits
+PASS  Table S8, original CNN invariance in 9,771 pairs
+PASS  Table S5, four-view scalar PPN
+PASS  Table S7, four-view augmented CNN
+PASS  Table S8, native-only CNN with 34 features
+PASS  Table S9, temporal PPN
+PASS  Table 7 and Fig 5, component and fusion errors
+PASS  Table S6, PerfLoc run and interval weighting
+PASS  Table 6, propagated uncertainty and convergence
+11/11 result groups passed.

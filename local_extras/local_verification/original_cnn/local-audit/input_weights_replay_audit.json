@@ -1,0 +1,60 @@
+{
+  "local_freeze_and_transfer_hashes_valid": true,
+  "n_local_identical_checkpoints": 15,
+  "n_local_identical_normalizers": 5,
+  "native_forward_batches": 84,
+  "withheld_forward_batches": 84,
+  "distinct_physical_windows": 3257,
+  "n_windows_with_actual_pressure_timestamps_and_values_removed": 3257,
+  "aggregate_native_events": 52158,
+  "aggregate_withheld_events": 45598,
+  "source_indices_monotone_both_endpoints_preserved": true,
+  "all_imu_inputs_and_endpoint_calculations_identical_between_views": true,
+  "archived_native_float32_equal_pairs": 9726,
+  "archived_native_float32_different_pairs": 45,
+  "archived_native_discrepancy_by_batch": [
+    {
+      "fold": 1,
+      "seed": 260730,
+      "batch_index": 5,
+      "n": 15,
+      "max_abs_replay_m": 1.528898620606345e-05
+    },
+    {
+      "fold": 1,
+      "seed": 314159,
+      "batch_index": 5,
+      "n": 15,
+      "max_abs_replay_m": 2.0203623504633228e-05
+    },
+    {
+      "fold": 1,
+      "seed": 20260731,
+      "batch_index": 5,
+      "n": 15,
+      "max_abs_replay_m": 1.24578584289603e-05
+    }
+  ],
+  "native_abs_replay_max_m": 2.0203623504633228e-05,
+  "native_abs_replay_mean_m": 4.315443612687391e-08,
+  "native_abs_replay_p99_m": 1.4193115216442918e-07,
+  "archived_20um_bound_passed": false,
+  "n_archived_native_differences_over_20um": 1,
+  "primary": {
+    "native_rmse_m": 0.4266793423810788,
+    "withheld_0p75_rmse_m": 0.4266793423810788,
+    "paired_rmse_change_m": 0.0,
+    "mean_abs_shift_m": 0.0,
+    "native_minus_historical_rmse_m": -1.8270868900355633e-08,
+    "max_abs_shift_m": 0.0,
+    "max_abs_native_vs_historical_m": 2.0203623504633228e-05,
+    "exact_equal_pairs": 9771,
+    "n_pairs": 9771
+  },
+  "files_sha256": {
+    "original_code": "314aecb082b7107797232ae710c0dd814f846d7a9f6ce38dd5e335ad5594a353",
+    "frozen_manifest": "7112496329f5469959edbbf173eff8cd24db6ddc80fea47ff69577555a4d9281",
+    "predictions": "86b939e8e9ec328bd2cbbc180f33f58159892257b22898ebda2f3cf209b376e8",
+    "audit_code": "7f675246b38760557e233fe3677e347a0fd9662897e1ee1978a10a62b0fc2ae8"
+  }
+}

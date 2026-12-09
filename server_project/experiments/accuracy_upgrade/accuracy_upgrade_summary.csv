@@ -1,0 +1,6 @@
+dataset,metric,value
+ADVIO,16s_sequence_macro_rmse_m,0.3741466058227179
+ADVIO,terminal_sequence_macro_mae_m,0.7860178872060315
+ADVIO,fusion_22_sequence_ate_m,0.8025391820057556
+PerfLoc,native_interval_pooled_mae_m,0.26465256033431317
+PerfLoc,native_four_run_macro_mae_m,0.3415183384938857

@@ -1,0 +1,55 @@
+schema_version: 1
+status: frozen_phase5
+protocol: leave_one_collection_run_out_4fold
+group_column: collection_run_id
+all_devices_inherit_run_role: true
+oneplus_inherits_split_but_core_barometer_eligible: false
+folds:
+- fold_id: perfloc_test_perfloc-additional-as4-2017101603
+  train_groups:
+  - perfloc-additional-as4-2017111601
+  - perfloc-additional-as5-2017111703
+  validation_groups:
+  - perfloc-additional-as5-2017111702
+  test_groups:
+  - perfloc-additional-as4-2017101603
+  group_column: collection_run_id
+  test_scenario: AS4
+  independent_run_generalization: true
+  all_devices_inherit_run_role: true
+- fold_id: perfloc_test_perfloc-additional-as4-2017111601
+  train_groups:
+  - perfloc-additional-as4-2017101603
+  - perfloc-additional-as5-2017111702
+  validation_groups:
+  - perfloc-additional-as5-2017111703
+  test_groups:
+  - perfloc-additional-as4-2017111601
+  group_column: collection_run_id
+  test_scenario: AS4
+  independent_run_generalization: true
+  all_devices_inherit_run_role: true
+- fold_id: perfloc_test_perfloc-additional-as5-2017111702
+  train_groups:
+  - perfloc-additional-as4-2017111601
+  - perfloc-additional-as5-2017111703
+  validation_groups:
+  - perfloc-additional-as4-2017101603
+  test_groups:
+  - perfloc-additional-as5-2017111702
+  group_column: collection_run_id
+  test_scenario: AS5
+  independent_run_generalization: true
+  all_devices_inherit_run_role: true
+- fold_id: perfloc_test_perfloc-additional-as5-2017111703
+  train_groups:
+  - perfloc-additional-as4-2017101603
+  - perfloc-additional-as5-2017111702
+  validation_groups:
+  - perfloc-additional-as4-2017111601
+  test_groups:
+  - perfloc-additional-as5-2017111703
+  group_column: collection_run_id
+  test_scenario: AS5
+  independent_run_generalization: true
+  all_devices_inherit_run_role: true

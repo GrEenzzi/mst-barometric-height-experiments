@@ -1,0 +1,19 @@
+{
+  "complete": true,
+  "foldwise_best_method": "bounded_cumulative_anchor",
+  "foldwise_eligible_fold_count": 5,
+  "foldwise_mean_validation_composite_score": 0.7720096213500354,
+  "loss_set": "L0",
+  "model": "ppn_affine",
+  "outer_test_loaded": false,
+  "perfloc_loaded": false,
+  "phase": "bounded",
+  "safe_fusion_summary_modified": false,
+  "shared_best_beta": 0.75,
+  "shared_best_config_id": "beta=0.75__tau=inf__dmax=0.25__bound=hard",
+  "shared_best_max_deviation_m": 0.25,
+  "shared_best_method": "bounded_cumulative_anchor",
+  "shared_best_tau_seconds": "inf",
+  "shared_eligible_fold_count": 5,
+  "shared_mean_validation_composite_score": 0.7903435378820978
+}

@@ -1,0 +1,47 @@
+{
+  "source_metrics": {
+    "advio": {
+      "path": "/root/autodl-tmp/baro_height_fusion/outputs/metrics/phase11_advio_multiseed.csv",
+      "sha256": "93c25edb81b64f2e79006ca24ce2125d9b4ba9e8dc34963b7b65930bbbd2b56a"
+    },
+    "perfloc": {
+      "path": "/root/autodl-tmp/baro_height_fusion/outputs/metrics/phase11_perfloc_zero_shot_multiseed.csv",
+      "sha256": "db03066d5b346ad4c4c9a74f7c018ac4b164197fbaac8e2aabeaab3c192f94a7"
+    },
+    "fusion": {
+      "path": "/root/autodl-tmp/baro_height_fusion/outputs/metrics/phase11_fusion_multiseed.csv",
+      "sha256": "13a0e2e25fab4046ed07f3dfce53e90268c213a177351717e8b61866497ebc3c"
+    },
+    "statistics": {
+      "path": "/root/autodl-tmp/baro_height_fusion/outputs/metrics/phase11_paired_statistics.csv",
+      "sha256": "e92e5759a0b439f11b81a288de3667145604e8f5de97f5bae4d5d60c6802d965"
+    }
+  },
+  "tables": [
+    {
+      "table": "phase11_table1_advio_height",
+      "rows": 5,
+      "csv_sha256": "3ca91c4c153a833d3a5b451b55d37e6c8540216f22cfaaa54b009fe112d9ca8f",
+      "tex_sha256": "8496609ba56d9fefaaf3d14f394401d08c03064c56be47a54d24c3d303b7fd3a"
+    },
+    {
+      "table": "phase11_table2_perfloc_zero_shot",
+      "rows": 20,
+      "csv_sha256": "037906ae991d9cf63c8b40e0d4f6c16111dc0047c5edd3668bd4bb9c2d973940",
+      "tex_sha256": "e0bbb97f016e62543cebc44429908c840e5c9b636fe6d109ce5326e26c06e0b8"
+    },
+    {
+      "table": "phase11_table3_fusion",
+      "rows": 8,
+      "csv_sha256": "ac75f7f25a9a7070c9e73e7b0283035488dd9bd9ee976769e2caae5cc9d1eff7",
+      "tex_sha256": "018f199ab5072b73ccff1b7716817a506eaa79d996bd714ebd702dd35109e8b9"
+    },
+    {
+      "table": "phase11_table4_statistics",
+      "rows": 7,
+      "csv_sha256": "1367a5bf43e77b11a205340dd2931a318e57ffca178de3da59783ce0566fe6d4",
+      "tex_sha256": "5523676044dab5aa73d27bc3f552fc4905f315ab3c10299ff0191e9cc2fe95a5"
+    }
+  ],
+  "generated_only_from_source_metrics": true
+}

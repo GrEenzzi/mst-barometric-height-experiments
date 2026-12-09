@@ -1,0 +1,94 @@
+schema_version: 1
+phase: 11
+protocol: final_multiseed_rate_robustness_sequence_statistics
+required_start_commit: 2a5bb0ee7255a33914648612d3857300ae0c5275
+source_screening_seed: 260730
+seeds: [260730, 20260731, 314159]
+folds: [advio_outer_0, advio_outer_1, advio_outer_2, advio_outer_3, advio_outer_4]
+frozen_split: splits/advio_grouped_cv.yaml
+frozen_split_sha256: 2f4413579815f4a5ed3769a98ff0df63d561246c38cb430b5ba8d343fb466012
+source_configs:
+  phase6: configs/experiments/phase6_advio_cv.yaml
+  phase7: configs/experiments/phase7_uncertainty.yaml
+  phase8_5: configs/experiments/phase8_5_domain_diagnostics.yaml
+  phase10a: configs/experiments/phase10a_advio_fusion.yaml
+  residual_model: configs/models/residual_mean.yaml
+source_config_sha256:
+  phase6: 4166875528961d5df1a9b9055defd4297a26e755f43d4e32f04a3f1a4927debb
+  phase7: ee7026c78536e80a902bc1198c48a6a32763bfcead71961fedc34dbf6ae59a74
+  phase8_5: 5abc6ef176c7c7d108d8af47b98f32560838246062ad882b4a9dd0659a16e6d6
+  residual_model: 86685812e1d47f8f81fc2fba57ed034cbb317f259a6a694321994f736628541c
+mean_models:
+  - {name: barometer_mlp, trainer: phase6, variant: barometer_mlp}
+  - {name: independent_event, trainer: phase6, variant: independent_event}
+  - {name: full, trainer: phase6, variant: full}
+  - {name: bounded_residual_rate, trainer: phase8_5, variant: bounded_residual_rate}
+uncertainty_models:
+  - {name: barometer_mlp, variance_type: heteroscedastic, strategy: frozen_mean}
+  - {name: full, variance_type: heteroscedastic, strategy: frozen_mean}
+training_budget:
+  logical_mean_runs: 60
+  reusable_mean_runs: 20
+  maximum_new_mean_runs: 40
+  logical_uncertainty_runs: 30
+  reusable_uncertainty_runs: 10
+  maximum_new_uncertainty_runs: 20
+sampling_rate_sweep:
+  target_rates_hz: [native, 0.5, 1.0, 2.0, 5.0, 10.0]
+  strategies: [causal_last_observation, causal_interval_aggregation]
+  primary_interval_type: non_overlapping_eval_interval
+  scenarios: [AS4, AS5]
+  models:
+    - fixed_physics
+    - barometer_mlp_direct
+    - independent_event_direct
+    - full_direct
+    - bounded_residual_rate
+    - bounded_residual_rate_ood_gate
+    - bounded_residual_rate_disagreement_gate
+  catastrophic_error_threshold_m: 2.0
+  negative_transfer_relative_threshold: 0.10
+  fixed_physics_endpoint_definition: anchor_start_end_pressure
+fusion:
+  excluded_main_sequences: [advio-23]
+  methods:
+    - physics_static
+    - mlp_static
+    - full_static
+    - full_dynamic_calibrated
+    - full_dynamic_shuffled
+    - full_dynamic_constant
+    - bounded_rate_static
+  source_config: configs/experiments/phase10a_advio_fusion.yaml
+statistics:
+  sequence_bootstrap_repetitions: 10000
+  hierarchical_bootstrap_repetitions: 10000
+  bootstrap_seed: 1100314
+  equality_tolerance: 1.0e-12
+  holm_family: phase11_primary_sequence_comparisons
+  primary_unit: complete_sequence
+  event_bootstrap_primary: false
+representative_sequences:
+  rules:
+    - largest_physics_fusion_improvement
+    - median_physics_fusion_improvement
+    - largest_physics_fusion_degradation
+    - largest_valid_vertical_range
+    - tracking_failure_stress_advio_23
+integrity:
+  phase5_index_manifest: outputs/audits/phase5_index_manifest.csv
+  phase5_integrity: outputs/audits/phase5_canonical_source_integrity.json
+  processed_manifest: outputs/audits/processed_manifest.json
+  advio_manifest: outputs/audits/advio_audit_manifest.json
+  perfloc_manifest: outputs/audits/perfloc_audit_manifest.json
+forbidden:
+  - split_modification
+  - normalizer_modification
+  - canonical_processed_data_write
+  - test_tuning
+  - new_network_architecture
+  - phase9b
+  - phase9c
+  - phase12
+  - automatic_next_phase
+

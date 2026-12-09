@@ -1,0 +1,4 @@
+method,vertical_ate_m,sequence_count,sequences_better_than_vio,delta_vs_physics_m
+candidate,0.8025391820057556,22,16,0.02627163938350791
+physics,0.7762675426222475,22,18,0.0
+vio_only,1.156734079759958,22,0,0.3804665371377103

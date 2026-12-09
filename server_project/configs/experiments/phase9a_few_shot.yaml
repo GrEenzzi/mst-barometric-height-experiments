@@ -1,0 +1,60 @@
+schema_version: 1
+phase: 9A
+protocol: perfloc_sparse_anchor_safe_few_shot
+seed: 260730
+device: cuda
+source_git_commit: beea5e33ba6a706e91e7c64c4e234589a6c0f03b
+source_folds: [advio_outer_0, advio_outer_1, advio_outer_2, advio_outer_3, advio_outer_4]
+source_experiment: bounded_residual_rate
+source_checkpoint: outputs/checkpoints/phase8_5/{experiment}/{fold}/seed_{seed}/best_checkpoint.pt
+source_normalizer: outputs/audits/normalizers/{fold}.json
+protocol_file: splits/phase9_few_shot_protocol.yaml
+shots: [0, 1, 3, 5]
+primary_query_interval_type: non_overlapping_eval_interval
+auxiliary_query_interval_type: adjacent_anchor_interval
+support_interval_type: all_valid_anchor_pair
+outer_evaluation: leave_one_collection_run_out
+negative_transfer_relative_threshold: 0.10
+catastrophic_error_threshold_m: 2.0
+
+source_only_safety:
+  # Maximum of the five source-fold b_max values; never target-tuned.
+  q_max_mps: 0.19861630110634354
+  ood_score_q95: 0.3108665672833146
+  disagreement_q95_m: 0.012428309122210005
+  c_abs_m: 0.25
+  c_rel: 0.50
+  max_condition_number: 100000000.0
+  adapted_method_gate: source_fold_disagreement
+
+regularization:
+  selection: macro_mae_on_other_perfloc_collection_runs_only
+  physical_grid: [0.01, 0.1, 1.0, 10.0, 100.0]
+  residual_rate_grid: [0.01, 0.1, 1.0, 10.0, 100.0]
+  safe_priors: {a: 1.0, b: 0.0, gamma: 1.0, beta: 0.0}
+
+support_draws:
+  primary: chronological_main
+  sensitivity_seeds: [260901, 260902, 260903, 260904, 260905]
+  nested_prefixes: true
+  select_best_draw: false
+
+methods:
+  k0: [fixed_physics, source_bounded_rate, source_ood_gate, source_disagreement_gate]
+  k1: [fixed_physics, source_bounded_rate, source_ood_gate, source_disagreement_gate,
+       target_scale_only, target_drift_only, target_rate_bias]
+  k3_k5: [fixed_physics, source_bounded_rate, source_ood_gate, source_disagreement_gate,
+          target_scale_only, target_drift_only, target_scale_drift,
+          target_rate_bias, target_rate_affine]
+  tiny_adapter_enabled: false
+
+forbidden:
+  - direct_event_residual_as_cross_domain_main
+  - dynamic_scale_as_main_model
+  - uncertainty_only_gate_as_main_model
+  - per_target_query_calibration
+  - all_pairs_as_query_units
+  - oneplus_barometer_imputation
+  - phase9b
+  - phase9c
+  - phase10

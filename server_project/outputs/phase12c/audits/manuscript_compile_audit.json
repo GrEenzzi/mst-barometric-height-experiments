@@ -1,0 +1,19 @@
+{
+  "compiled_successfully": true,
+  "main_pdf_pages": 11,
+  "supplement_pdf_pages": 4,
+  "undefined_citations": 0,
+  "undefined_references": 0,
+  "missing_figures": 0,
+  "duplicate_labels": 0,
+  "overfull_boxes": 0,
+  "latex_errors": 0,
+  "placeholders": 0,
+  "visual_pages_inspected": 15,
+  "visual_defects": 0,
+  "main_tex_sha256": "6e0f11bec14e377122b514952b6937e50b06b02e6b7dc8c60037665ad60dc32a",
+  "main_pdf_sha256": "1fad78ed14e8926e230c2f0824158b71a146b072a34506aa2d2576595249d43f",
+  "supplement_tex_sha256": "4ac78bf0ee75820a7f3d69cc9f0566f7750670ae03c022ccd1213b8e16915428",
+  "supplement_pdf_sha256": "6b7d4afc2f7897b4f945c4f214c89364fda9edde51dce4c2ac1092cda1825262",
+  "submission_readiness": "ready for formal submission after author review"
+}

@@ -1,0 +1,52 @@
+{
+  "approximate_macs_per_window": 6851.0,
+  "eligible_hard_constraints": true,
+  "family": "ppn_affine",
+  "fold": "advio_outer_0",
+  "fusion_candidate_fit_event_count": 711,
+  "fusion_candidate_static_variance_m2": 0.008290336302436772,
+  "fusion_physics_fit_event_count": 711,
+  "fusion_physics_static_variance_m2": 0.009127649615075471,
+  "fusion_vio_fit_event_count": 707,
+  "fusion_vio_variance_m2": 0.06706547251332373,
+  "h1_latency_ms_per_window": 0.003642883314194391,
+  "h1_rmse_m": 0.09777881426034384,
+  "h8_rmse_m": 0.4066806214200359,
+  "half_to_native_penalty_m": -0.016426484023150723,
+  "hard_constraints": {
+    "finite": true,
+    "fusion": true,
+    "half_to_native_mismatch": true,
+    "native_to_half_mismatch": true,
+    "terminal": true
+  },
+  "inference_latency_ms_per_window": {
+    "causal_0p25hz": 0.002543579070196207,
+    "causal_0p5hz": 0.002796300103122222,
+    "native": 0.053171136310601025
+  },
+  "loss_set": "L0",
+  "mac_estimation_rule": "parameter_count_single_scalar_pass",
+  "mean_absolute_mismatch_penalty_m": 0.016426484023150723,
+  "model": "ppn_affine",
+  "native_half_prediction_consistency_m": 0.043497002596849126,
+  "native_to_half_penalty_m": 0.016426484023150723,
+  "outer_test_loaded": false,
+  "parameter_count": 6851,
+  "perfloc_loaded": false,
+  "physical_parameter_boundary_hit_rates": {
+    "drift_rate_mps": 0.0,
+    "scale_delta": 0.0
+  },
+  "physics_quarter_rate_stress_rmse_m": 0.479539754962978,
+  "physics_rmse_16s_m": 0.479539754962978,
+  "physics_terminal_absolute_error_m": 0.5623177615548229,
+  "physics_validation_fusion_ate_m": 0.8689071945938998,
+  "quarter_rate_stress_rmse_m": 0.4691832853017865,
+  "rmse_16s_m": 0.4438029071998194,
+  "seed": 260730,
+  "stage": "focused_r2",
+  "terminal_absolute_error_m": 0.5614443715162452,
+  "validation_composite_score": 0.861088451031097,
+  "validation_fusion_ate_m": 0.9225875596896866
+}

@@ -1,0 +1,27 @@
+schema_version: 1
+amendment_type: execution-only Monte Carlo convergence extension
+parent_protocol_sha256: 4dcc99ed6a660afdd9646e4f151c7e035affc7e3dd16b3503928180c6a3f0df7
+reason: >-
+  The frozen 5000-to-10000 comparison met the standard-uncertainty criterion
+  for 99.4% of originally sampled rows but did not meet the deliberately strict
+  0.5-mm endpoint criterion. The original implementation also sampled three
+  windows per sequence rather than the protocol-specified three windows per
+  fold and horizon. This amendment corrects the subset implementation and
+  extends, without changing any uncertainty assumption, the nested Monte Carlo
+  sequence to 20000 and 50000 draws.
+scientific_assumptions_changed: false
+model_or_checkpoint_changed: false
+outer_reference_used: false
+selection_rule: >-
+  Within each fold and horizon, sort native held-out windows by sequence_id,
+  window_start, and window_id; select the first, central, and last rows.
+sample_sizes: [2000, 5000, 10000, 20000, 50000]
+comparison_for_extended_check: 20000-to-50000
+criteria_preserved:
+  standard_uncertainty: relative change <= 0.02
+  lower_endpoint: absolute change <= 0.0005 m
+  upper_endpoint: absolute change <= 0.0005 m
+reporting_rule: >-
+  Preserve the original pass/fail result, report the corrected and extended
+  result separately, and do not relax a threshold after observing propagation.
+

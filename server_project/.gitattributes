@@ -1,0 +1,2 @@
+# Preserve the official PerfLoc schemas byte for byte, including CRLF content.
+src/barofusion/datasets/perfloc_proto/schema/*.proto binary
